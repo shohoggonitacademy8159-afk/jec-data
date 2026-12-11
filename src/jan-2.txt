@@ -1,0 +1,39 @@
+B|এক কথায় প্রকাশ|এক কথায় প্রকাশ করুন: অক্ষির অভিমুখে।|প্রত্যক্ষ|পরোক্ষ|সমক্ষ|চাক্ষুষ|1|অক্ষির অভিমুখে = প্রত্যক্ষ।
+B|বিপরীত শব্দ|'প্রত্যয়' -এর বিপরীত শব্দ কী?|উপচয়|অপচয়|সংশয়|সন্দেহ|3|প্রত্যয় (বিশ্বাস) ↔ সংশয়।
+B|পদ|'সে এখন যাবে না।' -এই বাক্যে 'না' কোন পদ?|বিশেষণ|অব্যয়|ক্রিয়া বিশেষণ|অনুসর্গ|3|এখানে 'না' ক্রিয়াকে নেতিবাচক করেছে, তাই ক্রিয়া বিশেষণ।
+B|বানান|শুদ্ধ বানান গুচ্ছ-|পরিস্কার, পুরস্কার|বিকৃত, বিক্রীত|স্বিকার, শীকার|ধরণ, ধারনা|2|শুদ্ধ: বিকৃত, বিক্রীত।
+B|সমাস|'কানে-কলম' কোন সমাসের উদাহরণ?|উপপদ তৎপুরুষ|অলুক দ্বন্দ্ব|প্রত্যয়ান্ত বহুব্রীহি|অলুক বহুব্রীহি|4|কানে কলম আছে যার = অলুক বহুব্রীহি।
+B|বর্ণ|'তীক্ষ্ণ' শব্দের যুক্তব্যঞ্জনের সঠিক বিশ্লেষণ কোনটি?|ক্ + ষ্ + ণ|ক্ + ষ্ + ন|ক্ + ষ্ + ম|ক্ + হ্ + ণ|1|ক্ষ্ণ = ক্ + ষ্ + ণ।
+B|বাগধারা|'Empty vessels sound much' -এর সঠিক বঙ্গানুবাদ কোনটি?|যত কথা তত কাজ।|অসারের তর্জন গর্জনই সার।|মুখে বুলি লম্বা, কাজে অষ্টরম্ভা।|এক মাঘে শীত যায় না।|2|Empty vessels sound much = অসারের তর্জন-গর্জনই সার।
+I|Voice|Pluck me a flower. The correct passive voice form is-|Let a flower be plucked by me.|Let a flower be plucked for me.|Let me a flower be plucked to me.|A flower is plucked by me.|2|Imperative বাক্যের passive: Let + object + be + V3।
+I|Clause|The man who came here yesterday has applied for the post. The underlined clause is a/an ___ clause.|Noun|Adjective|Adverbial|Principal|2|Who came here yesterday — man-কে বর্ণনা করছে, তাই Adjective clause।
+I|Preposition|______ opportunity comes responsibility.|From|Before|Without|With|4|With opportunity comes responsibility।
+I|Tense|Are you sure that you ______ the killer before?|will have seen|had seen|would have seen|must have seen|2|Past Perfect (had seen) অতীতের আগের ঘটনা বোঝায়।
+I|Antonym|What is the antonym of 'segregate'?|isolate|combine|divide|sever|2|Segregate (আলাদা করা) ↔ combine।
+I|Conditional|______ I bought you a new dress, would you be happy?|If|When|As|Since|1|Conditional বাক্যে 'If' বসে।
+I|Article|I want you to understand that worldly gains cannot guarantee ____ everlasting happiness?|the|an|No article|a|3|guarantee-এর পর everlasting happiness-এ কোনো article বসে না।
+I|Spelling|Which of the following words is spelt wrong?|Commitment|Disciplinary|Jewelery|Absorption|3|সঠিক বানান Jewellery/Jewelry।
+M|বীজগণিত|The factor of 4x⁴ + 1 is:|(2x² + 2x − 1)(2x² − 2x + 1)|(2x² + 2x + 1)(2x² − 2x − 1)|(2x² + 2x − 1)(2x² − 2x − 1)|(2x² + 2x + 1)(2x² − 2x + 1)|4|4x⁴ + 1 = (2x² + 1)² − (2x)² = (2x²+2x+1)(2x²−2x+1)।
+M|গতি ও দূরত্ব|একটি ট্রেন ২২০ মিটার লম্বা এবং ঘণ্টায় ৪৫ কিমি বেগে চলছে। ২৬০ মিটার লম্বা একটি টানেল অতিক্রম করতে ট্রেনটির কত সময় লাগবে?|২৫.৪ সেকেন্ড|৩৫.৪ সেকেন্ড|৩৮.৪ সেকেন্ড|৪০.৪ সেকেন্ড|3|মোট দূরত্ব ৪৮০ মি; বেগ ১২.৫ মি/সে; সময় = ৪৮০ ÷ ১২.৫ = ৩৮.৪ সেকেন্ড।
+M|শতকরা|একটি রেস্টুরেন্ট সেট মেনু ২০% ছাড়ে বিক্রি করে ২০% লাভ করে। ক্রয়মূল্যের তুলনায় তালিকা মূল্য শতকরা কত বেশি?|৩০%|২০%|৪০%|৫০%|4|ক্রয়মূল্য ১০০ হলে বিক্রয়মূল্য ১২০; তালিকা মূল্য = ১২০ ÷ ০.৮ = ১৫০; বেশি ৫০%।
+M|পিথাগোরাস|একটি মই মাটির সাথে লম্ব একটি দেয়ালে হেলান দিয়ে আছে। মইয়ের গোড়া দেয়াল থেকে ৪ মিটার দূরে এবং মইয়ের মাথা ৩ মিটার উচ্চতায় থাকলে মইয়ের দৈর্ঘ্য কত?|৭ মি|৩৫ মি|৫ মি|২৫ মি|3|√(৪² + ৩²) = ৫ মিটার।
+M|পরিমিতি|২ মিটার উচ্চতা, ১০ মিটার দৈর্ঘ্য ও ৭ মিটার প্রস্থের একটি বাক্সের ঢাকনা খোলা। বাক্সটির মোট পৃষ্ঠতলের ক্ষেত্রফল কত?|১৩৮|১১৮|১০৪|২০৮|1|১০×৭ + ২(১০×২) + ২(৭×২) = ৭০ + ৪০ + ২৮ = ১৩৮।
+M|বীজগণিত|x − 1/x = 7 হলে x² + 1/x² এর মান কত?|১৪|২১|৫১|৪৯|3|x² + 1/x² = (x − 1/x)² + ২ = ৪৯ + ২ = ৫১।
+M|সমীকরণ|(x + 3)² = x + 5 সমীকরণকে সিদ্ধ করে x এর কোন দুইটি মান?|১, ৪|১, −৪|−১, −৪|−১, ৪|3|x² + 5x + 4 = 0 ⇒ x = −1, −4।
+M|ল.সা.গু ও গ.সা.গু|দুইটি সংখ্যার গ.সা.গু ও ল.সা.গু যথাক্রমে ১২ ও ২৮৮। একটি সংখ্যা ৯৬ হলে অপরটি কত?|৩৪|৩৬|৩৮|৪০|2|দুই সংখ্যার গুণফল = গ.সা.গু × ল.সা.গু = ৩৪৫৬; অপরটি = ৩৪৫৬ ÷ ৯৬ = ৩৬।
+IN|ভূগোল|Which of the following is a buffer state?|Bangladesh|Pakistan|Maldives|Bhutan|4|ভুটান ভারত ও চীনের মধ্যবর্তী বাফার স্টেট।
+BD|নৃগোষ্ঠী|Where is the Ethnic Cultural Academy Birisiri situated?|Rangamati|Habiganj|Netrakona|Mymensingh|3|বিরিশিরি ক্ষুদ্র নৃগোষ্ঠী সাংস্কৃতিক একাডেমি নেত্রকোনায় অবস্থিত।
+BD|বিজ্ঞান|Which Bengali scientist is famous for inventing Mercurous Nitrite?|Satyendra Nath Bose|Jagadish Chandra Bose|Muhammad Qudrat-i-Khuda|Prafulla Chandra Roy|4|আচার্য প্রফুল্লচন্দ্র রায় মারকিউরাস নাইট্রাইট আবিষ্কার করেন।
+BD|ভাষা আন্দোলন|Which organization led the Language Movement first?|East Pakistan Muslim League|Tamaddun Majlish|All-Party Central Language Action Committee|Dhaka University Language Action Committee|2|ভাষা আন্দোলনে প্রথম নেতৃত্ব দেয় তমদ্দুন মজলিস।
+BD|ব্যাংকিং|What does NPSB stand for in Bangladesh's banking sector?|National Payment System of Banks|National Payment Switch Bangladesh|National Processing Service Bureau|Network Payment and Settlement Board|2|NPSB = National Payment Switch Bangladesh।
+IN|সমসাময়িক|Which country introduced the AI-powered, document-free immigration corridor?|United States|United Kingdom|United Arab Emirates|Singapore|3|সংযুক্ত আরব আমিরাত এআই-চালিত ডকুমেন্টবিহীন ইমিগ্রেশন করিডর চালু করে।
+BD|সীমান্ত|In which district the 'Tin Bigha Corridor' is located?|Nilphamari|Lalmonirhat|Rangpur|Kurigram|2|তিনবিঘা করিডর লালমনিরহাট জেলায় অবস্থিত।
+IN|দিবস|The International Literacy Day-|4 October|4 September|8 September|8 November|3|আন্তর্জাতিক সাক্ষরতা দিবস ৮ সেপ্টেম্বর।
+IT|কম্পিউটারের ইতিহাস|First Computer in Bangladesh was installed at the ______.|Dhaka University Science Library|ICDDRB|Atomic Energy Center|BCSIR|3|বাংলাদেশের প্রথম কম্পিউটার পরমাণু শক্তি কেন্দ্রে স্থাপিত হয়।
+IT|প্রোগ্রামিং|OOP stands for:|Object Oriented Programming|Open Office Protocol|Object Operating Program|Output Oriented Process|1|OOP = Object Oriented Programming।
+IT|নিরাপত্তা|Which attack floods a system with traffic?|Phishing|DoS|Spoofing|Sniffing|2|DoS হামলায় সিস্টেমকে ট্রাফিকে প্লাবিত করা হয়।
+IT|নিরাপত্তা|HTTPS is more secure than HTTP because it uses:|IP|Encryption|Cookies|Proxy|2|HTTPS ডেটা এনক্রিপ্ট করে।
+IT|নিরাপত্তা|Firewall is used to:|Store data|Monitor network traffic|Compile programs|Create backups|2|ফায়ারওয়াল নেটওয়ার্ক ট্রাফিক পর্যবেক্ষণ ও নিয়ন্ত্রণ করে।
+IT|সফটওয়্যার ইঞ্জিনিয়ারিং|Which model is known as linear sequential model?|Agile|Spiral|Waterfall|V-Model|3|Waterfall মডেলকে linear sequential model বলে।
+IT|ইন্টারনেট|Cloud computing provides:|Hardware only|Software only|On-demand resources|Offline services|3|ক্লাউড কম্পিউটিং চাহিদামতো রিসোর্স সরবরাহ করে।
+IT|নেটওয়ার্ক|Which protocol is used for file transfer?|SMTP|FTP|SNMP|TELNET|2|ফাইল ট্রান্সফারের প্রোটোকল FTP।

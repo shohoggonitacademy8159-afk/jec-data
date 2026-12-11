@@ -1,5 +1,5 @@
 import json,re,glob,collections
-SRC=['qx/jsol-oct-4.json','qx/jsol-oct-5.json','qx/jsol-sep-6.json','qx/jsol-2.json','qx/jsol-3.json']
+SRC=['qx/jsol-oct-4.json','qx/jsol-oct-5.json','qx/jsol-sep-6.json','qx/jsol-2.json','qx/jsol-3.json']+sorted(glob.glob('qx/jsol-jan-*.json'))+sorted(glob.glob('qx/jsol-nov-*.json'))
 def has(t,*ks):return any(k in t for k in ks)
 def mp(sj,t):
     # returns (s,ch) or None
