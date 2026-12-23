@@ -1,0 +1,527 @@
+Sentence|What kind of sentence is this? 'Dhaka is the capital of Bangladesh.'|Assertive|Exclamatory|Imperative|Interrogative|1|এটি Assertive sentence।
+Sentence|What kind of sentence is this? 'We do not like lies.'|Assertive|Interrogative|Exclamatory|Optative|1|এটি Assertive sentence।
+Sentence|What kind of sentence is this? 'Where do you live?'|Interrogative|Imperative|Optative|Exclamatory|1|এটি Interrogative sentence।
+Sentence|What kind of sentence is this? 'Did he come yesterday?'|Interrogative|Assertive|Exclamatory|Optative|1|এটি Interrogative sentence।
+Sentence|What kind of sentence is this? 'Shut the door.'|Imperative|Interrogative|Exclamatory|Assertive|1|এটি Imperative sentence।
+Sentence|What kind of sentence is this? 'Please help me.'|Imperative|Optative|Exclamatory|Assertive|1|এটি Imperative sentence।
+Sentence|What kind of sentence is this? 'Do not make a noise.'|Imperative|Assertive|Optative|Exclamatory|1|এটি Imperative sentence।
+Sentence|What kind of sentence is this? 'May you live long!'|Optative|Exclamatory|Imperative|Assertive|1|এটি Optative sentence।
+Sentence|What kind of sentence is this? 'May Allah bless you!'|Optative|Imperative|Interrogative|Exclamatory|1|এটি Optative sentence।
+Sentence|What kind of sentence is this? 'Long live Bangladesh!'|Optative|Assertive|Imperative|Exclamatory|1|এটি Optative sentence।
+Sentence|What kind of sentence is this? 'What a beautiful flower it is!'|Exclamatory|Imperative|Interrogative|Optative|1|এটি Exclamatory sentence।
+Sentence|What kind of sentence is this? 'How sweet the song is!'|Exclamatory|Assertive|Interrogative|Optative|1|এটি Exclamatory sentence।
+Sentence|What kind of sentence is this? 'Alas! He is dead.'|Exclamatory|Optative|Imperative|Assertive|1|এটি Exclamatory sentence।
+Sentence|What kind of sentence is this? 'Let us go out.'|Imperative|Assertive|Exclamatory|Interrogative|1|এটি Imperative sentence।
+Sentence|What kind of sentence is this? 'The sun sets in the west.'|Assertive|Optative|Imperative|Exclamatory|1|এটি Assertive sentence।
+Sentence|What kind of sentence is this? 'Who is your English teacher?'|Interrogative|Exclamatory|Imperative|Optative|1|এটি Interrogative sentence।
+Sentence|What kind of sentence is this? 'Hurrah! We have won the match.'|Exclamatory|Optative|Assertive|Imperative|1|এটি Exclamatory sentence।
+Sentence|What kind of sentence is this? 'Be honest.'|Imperative|Assertive|Optative|Interrogative|1|এটি Imperative sentence।
+Sentence|What kind of sentence is this? 'Can you swim?'|Interrogative|Imperative|Exclamatory|Assertive|1|এটি Interrogative sentence।
+Sentence|What kind of sentence is this? 'Would that I were a child again!'|Optative|Interrogative|Exclamatory|Assertive|1|এটি Optative sentence।
+Sentence|Identify the sentence structure: 'He is too weak to walk.'|Simple|Complex|Compound|Optative|1|একটি মাত্র finite verb — simple sentence।
+Sentence|Identify the sentence structure: 'Seeing the police, the thief ran away.'|Simple|Complex|Compound|Optative|1|একটি মাত্র finite verb — simple sentence।
+Sentence|Identify the sentence structure: 'In spite of his poverty, he is honest.'|Simple|Complex|Compound|Optative|1|একটি মাত্র finite verb — simple sentence।
+Sentence|Identify the sentence structure: 'He went to the market to buy fish.'|Simple|Complex|Compound|Optative|1|একটি মাত্র finite verb — simple sentence।
+Sentence|Identify the sentence structure: 'I know the man.'|Simple|Complex|Compound|Optative|1|একটি মাত্র finite verb — simple sentence।
+Sentence|Identify the sentence structure: 'He is so weak that he cannot walk.'|Complex|Simple|Compound|Optative|1|principal clause + subordinate clause — complex sentence।
+Sentence|Identify the sentence structure: 'When the thief saw the police, he ran away.'|Complex|Simple|Compound|Optative|1|principal clause + subordinate clause — complex sentence।
+Sentence|Identify the sentence structure: 'Though he is poor, he is honest.'|Complex|Simple|Compound|Optative|1|principal clause + subordinate clause — complex sentence।
+Sentence|Identify the sentence structure: 'I know the man who came here.'|Complex|Simple|Compound|Optative|1|principal clause + subordinate clause — complex sentence।
+Sentence|Identify the sentence structure: 'If you work hard, you will succeed.'|Complex|Simple|Compound|Optative|1|principal clause + subordinate clause — complex sentence।
+Sentence|Identify the sentence structure: 'He said that he was ill.'|Complex|Simple|Compound|Optative|1|principal clause + subordinate clause — complex sentence।
+Sentence|Identify the sentence structure: 'As he was ill, he could not come.'|Complex|Simple|Compound|Optative|1|principal clause + subordinate clause — complex sentence।
+Sentence|Identify the sentence structure: 'He is poor but he is honest.'|Compound|Simple|Complex|Optative|1|একাধিক স্বাধীন clause coordinating conjunction দিয়ে যুক্ত — compound sentence।
+Sentence|Identify the sentence structure: 'The thief saw the police and ran away.'|Compound|Simple|Complex|Optative|1|একাধিক স্বাধীন clause coordinating conjunction দিয়ে যুক্ত — compound sentence।
+Sentence|Identify the sentence structure: 'Work hard or you will fail.'|Compound|Simple|Complex|Optative|1|একাধিক স্বাধীন clause coordinating conjunction দিয়ে যুক্ত — compound sentence।
+Sentence|Identify the sentence structure: 'He was ill, so he could not come.'|Compound|Simple|Complex|Optative|1|একাধিক স্বাধীন clause coordinating conjunction দিয়ে যুক্ত — compound sentence।
+Sentence|Identify the sentence structure: 'She is rich, yet she is not happy.'|Compound|Simple|Complex|Optative|1|একাধিক স্বাধীন clause coordinating conjunction দিয়ে যুক্ত — compound sentence।
+Sentence|Identify the sentence structure: 'He came, saw and conquered.'|Compound|Simple|Complex|Optative|1|একাধিক স্বাধীন clause coordinating conjunction দিয়ে যুক্ত — compound sentence।
+Sentence|Transform the sentence as directed: He is too weak to walk. (Complex)|He is so weak that he cannot walk.|He is very weak and cannot walk.|He is so weak to walk.|He is too weak that he cannot walk.|1|সঠিক রূপান্তর: He is so weak that he cannot walk.
+Sentence|Transform the sentence as directed: Seeing the police, the thief ran away. (Compound)|The thief saw the police and ran away.|When the thief saw the police, he ran away.|The thief seeing the police and ran away.|The thief saw the police so ran away.|1|সঠিক রূপান্তর: The thief saw the police and ran away.
+Sentence|Transform the sentence as directed: Seeing the police, the thief ran away. (Complex)|When the thief saw the police, he ran away.|The thief saw the police and ran away.|The thief ran away seeing the police.|As soon the thief saw the police, ran away.|1|সঠিক রূপান্তর: When the thief saw the police, he ran away.
+Sentence|Transform the sentence as directed: Though he is poor, he is honest. (Simple)|In spite of his poverty, he is honest.|He is poor but he is honest.|In spite of poor, he is honest.|Though poverty, he is honest.|1|সঠিক রূপান্তর: In spite of his poverty, he is honest.
+Sentence|Transform the sentence as directed: Though he is poor, he is honest. (Compound)|He is poor but he is honest.|In spite of his poverty, he is honest.|He is poor and so he is honest.|He is poor or he is honest.|1|সঠিক রূপান্তর: He is poor but he is honest.
+Sentence|Transform the sentence as directed: Work hard or you will fail. (Complex)|If you do not work hard, you will fail.|If you work hard, you will fail.|Unless you do not work hard, you will fail.|Working hard, you will fail.|1|সঠিক রূপান্তর: If you do not work hard, you will fail.
+Sentence|Transform the sentence as directed: Work hard or you will fail. (Simple)|Without working hard, you will fail.|By working hard, you will fail.|If you do not work hard, you will fail.|Work hard and you will fail.|1|সঠিক রূপান্তর: Without working hard, you will fail.
+Sentence|Transform the sentence as directed: I know the man who came here. (Simple)|I know the man coming here.|I know the man and he came here.|I know that the man came here.|I know the man who coming here.|1|সঠিক রূপান্তর: I know the man coming here.
+Sentence|Transform the sentence as directed: As he was ill, he could not come. (Simple)|Because of his illness, he could not come.|He was ill, so he could not come.|Because he ill, he could not come.|Being ill, so he could not come.|1|সঠিক রূপান্তর: Because of his illness, he could not come.
+Sentence|Transform the sentence as directed: As he was ill, he could not come. (Compound)|He was ill, so he could not come.|Because of his illness, he could not come.|He was ill but he could not come.|He was ill or he could not come.|1|সঠিক রূপান্তর: He was ill, so he could not come.
+Sentence|Transform the sentence as directed: He is a good boy. (Negative)|He is not a bad boy.|He is not a good boy.|He is a not good boy.|He is never a bad boy.|1|সঠিক রূপান্তর: He is not a bad boy.
+Sentence|Transform the sentence as directed: Only Allah can help us. (Negative)|None but Allah can help us.|Nobody can help us.|Not only Allah can help us.|Allah cannot help us.|1|সঠিক রূপান্তর: None but Allah can help us.
+Sentence|Transform the sentence as directed: He is always punctual. (Negative)|He is never late.|He is not punctual.|He is always not late.|He is never punctual.|1|সঠিক রূপান্তর: He is never late.
+Sentence|Transform the sentence as directed: Everybody loves flowers. (Negative)|There is nobody who does not love flowers.|Nobody loves flowers.|Everybody does not love flowers.|None loves flowers.|1|সঠিক রূপান্তর: There is nobody who does not love flowers.
+Sentence|Transform the sentence as directed: He was very glad. (Exclamatory)|How glad he was!|What glad he was!|How glad was he!|What a glad he was!|1|সঠিক রূপান্তর: How glad he was!
+Sentence|Transform the sentence as directed: It is a very beautiful bird. (Exclamatory)|What a beautiful bird it is!|How a beautiful bird it is!|What beautiful a bird it is!|What a beautiful bird is it!|1|সঠিক রূপান্তর: What a beautiful bird it is!
+Sentence|Transform the sentence as directed: Everybody wants to be happy. (Interrogative)|Who does not want to be happy?|Does everybody want to be happy?|Who wants not to be happy?|Who wants to be happy?|1|সঠিক রূপান্তর: Who does not want to be happy?
+Sentence|Transform the sentence as directed: Nobody can do it. (Interrogative)|Who can do it?|Who cannot do it?|Can nobody do it?|Can anybody not do it?|1|সঠিক রূপান্তর: Who can do it?
+Sentence|Transform the sentence as directed: He is a fool. (Interrogative)|Is he not a fool?|Is he a fool?|Is not he a wise?|Was he not a fool?|1|সঠিক রূপান্তর: Is he not a fool?
+Sentence|Transform the sentence as directed: Open the door. (Assertive)|You are requested to open the door.|You opened the door.|The door is opened.|You are to opened the door.|1|সঠিক রূপান্তর: You are requested to open the door.
+Tag Question|Add a suitable tag question: He had left before noon, ___|hadn't he?|had he?|hadn't she?|doesn't he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: He was at home yesterday, ___|wasn't he?|was he?|wasn't they?|doesn't he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: He will not come tomorrow, ___|will he?|won't he?|will you?|does he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: She should help them, ___|shouldn't she?|should she?|shouldn't we?|doesn't she?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: She was at home yesterday, ___|wasn't she?|was she?|wasn't we?|doesn't she?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: She has not finished the work, ___|has she?|hasn't she?|has they?|does she?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: They should help them, ___|shouldn't they?|should they?|shouldn't it?|don't they?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: They are busy now, ___|aren't they?|are they?|aren't it?|don't they?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: They cannot swim, ___|can they?|can't they?|can we?|do they?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: We are busy now, ___|aren't we?|are we?|aren't it?|don't we?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: We have not finished the work, ___|have we?|haven't we?|have she?|do we?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: We will come tomorrow, ___|won't we?|will we?|won't they?|don't we?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: You are busy now, ___|aren't you?|are you?|aren't they?|don't you?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: You were at home yesterday, ___|weren't you?|were you?|weren't we?|don't you?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: You will not come tomorrow, ___|will you?|won't you?|will they?|do you?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Rina is not busy now, ___|is she?|isn't she?|is it?|does she?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Rina can swim, ___|can't she?|can she?|can't you?|doesn't she?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Rina has not finished the work, ___|has she?|hasn't she?|has it?|does she?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Karim has not finished the work, ___|has he?|hasn't he?|has you?|does he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Karim had left before noon, ___|hadn't he?|had he?|hadn't we?|doesn't he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Karim was not at home yesterday, ___|was he?|wasn't he?|was they?|does he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: The boys are not busy now, ___|are they?|aren't they?|are you?|do they?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: The boys have not finished the work, ___|have they?|haven't they?|have we?|do they?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: The boys will come tomorrow, ___|won't they?|will they?|won't you?|don't they?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Your brother can swim, ___|can't he?|can he?|can't we?|doesn't he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Your brother had not left before noon, ___|had he?|hadn't he?|had we?|does he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: Your brother has not finished the work, ___|has he?|hasn't he?|has she?|does he?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: It will come tomorrow, ___|won't it?|will it?|won't he?|doesn't it?|1|বাক্য হ্যাঁ-বোধক হলে tag না-বোধক, না-বোধক হলে হ্যাঁ-বোধক; tag-এ কর্তার সর্বনাম ও একই সাহায্যকারী ক্রিয়া বসে।
+Tag Question|Add a suitable tag question: He goes to school every day, ___|doesn't he?|does he?|doesn't it?|isn't he?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: They play football, ___|don't they?|do they?|don't we?|aren't they?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: Rina sings well, ___|doesn't she?|does she?|doesn't they?|isn't she?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: You like tea, ___|don't you?|do you?|don't he?|aren't you?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: Karim went home early, ___|didn't he?|did he?|didn't it?|isn't he?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: We saw the film, ___|didn't we?|did we?|didn't they?|aren't we?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: She bought a new dress, ___|didn't she?|did she?|didn't they?|isn't she?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: The boys know the answer, ___|don't they?|do they?|don't she?|aren't they?|1|মূল ক্রিয়ায় সাহায্যকারী ক্রিয়া না থাকলে tag-এ do/does/did বসে।
+Tag Question|Add a suitable tag question: I am right, ___|aren't I?|am not I?|isn't I?|don't I?|1|I am-এর tag: aren't I?
+Tag Question|Add a suitable tag question: Let's go for a walk, ___|shall we?|will you?|don't we?|shan't we?|1|Let's-এর tag: shall we?
+Tag Question|Add a suitable tag question: Open the window, ___|will you?|shall we?|don't you?|won't we?|1|আদেশসূচক বাক্যে tag: will you?
+Tag Question|Add a suitable tag question: Don't make a noise, ___|will you?|do you?|shall we?|don't you?|1|নিষেধসূচকেও will you?
+Tag Question|Add a suitable tag question: Everybody likes him, ___|don't they?|doesn't he?|doesn't everybody?|do they?|1|Everybody/Somebody-র tag-এ they।
+Tag Question|Add a suitable tag question: Nobody came, ___|did they?|didn't they?|did he?|didn't he?|1|Nobody না-বোধক, তাই tag হ্যাঁ-বোধক এবং they।
+Tag Question|Add a suitable tag question: He never tells a lie, ___|does he?|doesn't he?|did he?|isn't he?|1|never না-বোধক, tag হ্যাঁ-বোধক।
+Tag Question|Add a suitable tag question: She hardly eats rice, ___|does she?|doesn't she?|is she?|did she?|1|hardly না-বোধক অর্থ দেয়।
+Tag Question|Add a suitable tag question: There is a pond near the house, ___|isn't there?|isn't it?|is there?|doesn't there?|1|There is-এর tag: isn't there?
+Tag Question|Add a suitable tag question: Nothing is impossible, ___|is it?|isn't it?|is there?|isn't nothing?|1|Nothing না-বোধক, tag-এ it।
+Tag Question|Add a suitable tag question: Few people know him, ___|do they?|don't they?|does he?|doesn't they?|1|Few (প্রায় কেউ না) না-বোধক, tag হ্যাঁ-বোধক।
+Tag Question|Add a suitable tag question: A few people know him, ___|don't they?|do they?|doesn't he?|do he?|1|A few হ্যাঁ-বোধক অর্থ দেয়।
+Tag Question|Add a suitable tag question: This is your pen, ___|isn't it?|isn't this?|is it?|doesn't it?|1|this/that-এর tag-এ it।
+Tag Question|Add a suitable tag question: These are your books, ___|aren't they?|aren't these?|are they?|isn't it?|1|these/those-এর tag-এ they।
+Tag Question|Add a suitable tag question: He used to live here, ___|didn't he?|usedn't he?|doesn't he?|did he?|1|used to-এর tag: didn't।
+Tag Question|Add a suitable tag question: You had better go now, ___|hadn't you?|didn't you?|had you?|wouldn't you?|1|had better-এর tag: hadn't।
+Tag Question|Add a suitable tag question: I would rather stay home, ___|wouldn't I?|didn't I?|would I?|hadn't I?|1|would rather-এর tag: wouldn't।
+Tag Question|Add a suitable tag question: One should do one's duty, ___|shouldn't one?|should one?|shouldn't he?|doesn't one?|1|One-এর tag-এ one।
+Connectors|Fill in the blank with a suitable connector: ___ he was ill, he went to school.|Although|Because|Since|So|1|বিপরীত ভাব — Although।
+Connectors|Fill in the blank with a suitable connector: He did not come ___ he was ill.|because|although|but|unless|1|কারণ — because।
+Connectors|Fill in the blank with a suitable connector: He worked hard; ___, he failed.|however|therefore|moreover|because|1|বিপরীত ফল — however।
+Connectors|Fill in the blank with a suitable connector: He was ill; ___, he could not attend.|therefore|however|although|moreover|1|ফল — therefore।
+Connectors|Fill in the blank with a suitable connector: She is intelligent; ___, she is hardworking.|moreover|however|therefore|unless|1|অতিরিক্ত তথ্য — moreover।
+Connectors|Fill in the blank with a suitable connector: ___ his poverty, he is honest.|In spite of|Although|Because|Unless|1|noun phrase-এর আগে In spite of।
+Connectors|Fill in the blank with a suitable connector: You will fail ___ you work hard.|unless|if|because|so|1|unless = if not।
+Connectors|Fill in the blank with a suitable connector: Wait here ___ I come back.|until|unless|since|though|1|যতক্ষণ না — until।
+Connectors|Fill in the blank with a suitable connector: ___ he saw me, he ran away.|As soon as|Unless|Although|Despite|1|সঙ্গে সঙ্গে — As soon as।
+Connectors|Fill in the blank with a suitable connector: He is rich, ___ he is not happy.|but|and|so|because|1|বিপরীত — but।
+Connectors|Fill in the blank with a suitable connector: He ran fast ___ he could catch the train.|so that|unless|although|because of|1|উদ্দেশ্য — so that।
+Connectors|Fill in the blank with a suitable connector: ___ the rain, the match was held.|Despite|Although|Because|Unless|1|noun-এর আগে Despite।
+Connectors|Fill in the blank with a suitable connector: Walk fast ___ you will miss the bus.|or|and|but|so|1|না হলে — or।
+Connectors|Fill in the blank with a suitable connector: He is not only a poet ___ a singer.|but also|and also|or|nor|1|not only ... but also।
+Connectors|Fill in the blank with a suitable connector: Neither he ___ his brother came.|nor|or|and|but|1|neither ... nor।
+Connectors|Fill in the blank with a suitable connector: Either you ___ Rahim must go.|or|nor|and|but|1|either ... or।
+Connectors|Fill in the blank with a suitable connector: It rained heavily, ___ we stayed at home.|so|but|though|unless|1|ফল — so।
+Connectors|Fill in the blank with a suitable connector: ___ you study, you will pass.|If|Unless|Though|Despite|1|শর্ত — If।
+Connectors|Fill in the blank with a suitable connector: He has been ill ___ last week.|since|for|from|until|1|since + নির্দিষ্ট সময়।
+Connectors|Fill in the blank with a suitable connector: I will go ___ it rains or not.|whether|if|unless|though|1|whether ... or not।
+Connectors|Fill in the blank with a suitable connector: ___ the teacher entered, the students stood up.|When|Unless|Although|Despite|1|সময় — When।
+Connectors|Fill in the blank with a suitable connector: No sooner had he left ___ it started raining.|than|when|then|that|1|No sooner ... than।
+Connectors|Fill in the blank with a suitable connector: Hardly had he reached ___ the train left.|when|than|then|so|1|Hardly ... when।
+Connectors|Fill in the blank with a suitable connector: He is as tall ___ his brother.|as|than|so|like|1|as ... as।
+Connectors|Fill in the blank with a suitable connector: Take an umbrella ___ it rains.|in case|unless|although|despite|1|সম্ভাবনার প্রস্তুতি — in case।
+Introductory 'it' and 'there'|Fill in the blank: ___ is raining outside.|It|There|This|That|1|আবহাওয়া বোঝাতে It।
+Introductory 'it' and 'there'|Fill in the blank: ___ is a book on the table.|There|It|This|Here|1|অস্তিত্ব বোঝাতে There।
+Introductory 'it' and 'there'|Fill in the blank: ___ is ten o'clock now.|It|There|That|This|1|সময় বোঝাতে It।
+Introductory 'it' and 'there'|Fill in the blank: ___ are many students in the class.|There|It|They|Those|1|There are + plural noun।
+Introductory 'it' and 'there'|Fill in the blank: ___ is difficult to learn a language.|It|There|This|That|1|to-infinitive কর্তা হলে It দিয়ে শুরু।
+Introductory 'it' and 'there'|Fill in the blank: ___ was once a king.|There|It|He|That|1|গল্পের শুরু — There was।
+Introductory 'it' and 'there'|Fill in the blank: ___ is no use crying.|It|There|This|That|1|It is no use + -ing।
+Introductory 'it' and 'there'|Fill in the blank: ___ is no point in waiting.|There|It|That|This|1|There is no point in + -ing।
+Introductory 'it' and 'there'|Fill in the blank: ___ is five kilometres to the station.|It|There|That|This|1|দূরত্ব বোঝাতে It।
+Introductory 'it' and 'there'|Fill in the blank: ___ seems that he is ill.|It|There|This|He|1|It seems that ...।
+Introductory 'it' and 'there'|Fill in the blank: ___ is said that he is rich.|It|There|That|This|1|It is said that ...।
+Introductory 'it' and 'there'|Fill in the blank: ___ were twenty people at the meeting.|There|It|They|These|1|There were + plural।
+Introductory 'it' and 'there'|Fill in the blank: ___ is Monday today.|It|There|This|That|1|দিন বোঝাতে It।
+Introductory 'it' and 'there'|Fill in the blank: ___ is no water in the glass.|There|It|This|That|1|কিছু নেই — There is no।
+Introductory 'it' and 'there'|Fill in the blank: ___ was Rahim who helped me.|It|There|That|He|1|জোর দিতে It was ... who।
+Conditionals|Choose the correct form: If you ___, you will pass the exam. (study)|study|studied|had studied|will study|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If you ___, you would pass the exam. (study)|studied|had studied|study|will study|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If you ___, you would have passed the exam. (study)|had studied|studied|study|would study|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If it ___ , we will stay at home. (rain)|rains|rained|had rained|will rain|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If it ___ , we would stay at home. (rain)|rained|had rained|rains|will rain|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If it ___ , we would have stayed at home. (rain)|had rained|rained|rains|would rain|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If you ___, you will catch the train. (hurry)|hurry|hurried|had hurried|will hurry|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If you ___, you would catch the train. (hurry)|hurried|had hurried|hurry|will hurry|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If you ___, you would have caught the train. (hurry)|had hurried|hurried|hurry|would hurry|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If he ___, he will succeed. (work)|works|worked|had worked|will work|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If he ___, he would succeed. (work)|worked|had worked|works|will work|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If he ___, he would have succeeded. (work)|had worked|worked|works|would work|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If you ___, I will come to the party. (invite)|invite|invited|had invited|will invite|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If you ___, I would come to the party. (invite)|invited|had invited|invite|will invite|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If you ___, I would have come to the party. (invite)|had invited|invited|invite|would invite|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If I ___, I will buy a car. (have)|have|had|had had|will have|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If I ___, I would buy a car. (have)|had|had had|have|will have|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If I ___, I would have bought a car. (have)|had had|had|have|would have|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If I ___, I will tell you. (know)|know|knew|had known|will know|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If I ___, I would tell you. (know)|knew|had known|know|will know|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If I ___, I would have told you. (know)|had known|knew|know|would know|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If I ___, I will give him the message. (see)|see|saw|had seen|will see|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If I ___, I would give him the message. (see)|saw|had seen|see|will see|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If I ___, I would have given him the message. (see)|had seen|saw|see|would see|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If we ___, we will reach on time. (leave)|leave|left|had left|will leave|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If we ___, we would reach on time. (leave)|left|had left|leave|will leave|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If we ___, we would have reached on time. (leave)|had left|left|leave|would leave|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Choose the correct form: If she ___, she will win the prize. (practise)|practises|practised|had practised|will practise|1|First conditional: If + present, main clause-এ will + base।
+Conditionals|Choose the correct form: If she ___, she would win the prize. (practise)|practised|had practised|practises|will practise|1|Second conditional: If + past, main clause-এ would + base।
+Conditionals|Choose the correct form: If she ___, she would have won the prize. (practise)|had practised|practised|practises|would practise|1|Third conditional: If + past perfect, main clause-এ would have + pp।
+Conditionals|Identify the type: 'If you heat ice, it melts.'|Zero conditional|First conditional|Second conditional|Third conditional|1|এটি Zero conditional।
+Conditionals|Identify the type: 'If it rains, we will stay home.'|First conditional|Zero conditional|Second conditional|Third conditional|1|এটি First conditional।
+Conditionals|Identify the type: 'If I were a bird, I would fly.'|Second conditional|Zero conditional|First conditional|Third conditional|1|এটি Second conditional।
+Conditionals|Identify the type: 'If he had worked hard, he would have passed.'|Third conditional|Zero conditional|First conditional|Second conditional|1|এটি Third conditional।
+Conditionals|Identify the type: 'If you mix red and white, you get pink.'|Zero conditional|First conditional|Second conditional|Third conditional|1|এটি Zero conditional।
+Conditionals|Identify the type: 'If she comes, I will tell her.'|First conditional|Zero conditional|Second conditional|Third conditional|1|এটি First conditional।
+Conditionals|Identify the type: 'If I had money, I would buy a car.'|Second conditional|Zero conditional|First conditional|Third conditional|1|এটি Second conditional।
+Conditionals|Identify the type: 'If they had left early, they would have caught the bus.'|Third conditional|Zero conditional|First conditional|Second conditional|1|এটি Third conditional।
+Conditionals|Identify the type: 'Had I known it, I would have helped you.'|Third conditional|Zero conditional|First conditional|Second conditional|1|এটি Third conditional।
+Conditionals|Identify the type: 'Were I rich, I would help the poor.'|Second conditional|Zero conditional|First conditional|Third conditional|1|এটি Second conditional।
+Conditionals|'If I were you' expresses ___.|an unreal/imaginary situation|a real future possibility|a general truth|a past fact|1|অবাস্তব কল্পনা — second conditional।
+Conditionals|'Unless you work hard, you will fail.' means ___|If you do not work hard, you will fail.|If you work hard, you will fail.|Though you work hard, you will fail.|As you work hard, you will fail.|1|unless = if not।
+Voice|Change the voice: They were writing a letter.|A letter was being written by them.|A letter has been written by them.|A letter was being wrote by them.|A letter were being written by them.|1|Passive: object + was being + past participle (written) + by + agent।
+Voice|Change the voice: We had written a letter.|A letter had been written by us.|A letter was being written by us.|A letter had been wrote by us.|A letter had been written by We.|1|Passive: object + had been + past participle (written) + by + agent।
+Voice|Change the voice: They wrote a letter.|A letter was written by them.|A letter is written by them.|A letter was wrote by them.|A letter were written by them.|1|Passive: object + was + past participle (written) + by + agent।
+Voice|Change the voice: She writes a letter.|A letter is written by her.|A letter was written by her.|A letter is wrote by her.|A letter are written by her.|1|Passive: object + is + past participle (written) + by + agent।
+Voice|Change the voice: She is writing a letter.|A letter is being written by her.|A letter is written by her.|A letter is being wrote by her.|A letter are being written by her.|1|Passive: object + is being + past participle (written) + by + agent।
+Voice|Change the voice: I have written letters.|Letters have been written by me.|Letters were being written by me.|Letters have been wrote by me.|Letters has been written by me.|1|Passive: object + have been + past participle (written) + by + agent।
+Voice|Change the voice: They will write letters.|Letters will be written by them.|Letters had been written by them.|Letters will be wrote by them.|Letters will be written by They.|1|Passive: object + will be + past participle (written) + by + agent।
+Voice|Change the voice: They can write letters.|Letters can be written by them.|Letters were written by them.|Letters can be wrote by them.|Letters can be written by They.|1|Passive: object + can be + past participle (written) + by + agent।
+Voice|Change the voice: My sister sings a song.|A song is sung by my sister.|A song was sung by my sister.|A song is sang by my sister.|A song are sung by my sister.|1|Passive: object + is + past participle (sung) + by + agent।
+Voice|Change the voice: I can sing a song.|A song can be sung by me.|A song will be sung by me.|A song can be sang by me.|A song can be sung by I.|1|Passive: object + can be + past participle (sung) + by + agent।
+Voice|Change the voice: We have sung a song.|A song has been sung by us.|A song can be sung by us.|A song has been sang by us.|A song have been sung by us.|1|Passive: object + has been + past participle (sung) + by + agent।
+Voice|Change the voice: He is singing a song.|A song is being sung by him.|A song had been sung by him.|A song is being sang by him.|A song are being sung by him.|1|Passive: object + is being + past participle (sung) + by + agent।
+Voice|Change the voice: He was singing a song.|A song was being sung by him.|A song had been sung by him.|A song was being sang by him.|A song were being sung by him.|1|Passive: object + was being + past participle (sung) + by + agent।
+Voice|Change the voice: I had sung a song.|A song had been sung by me.|A song is sung by me.|A song had been sang by me.|A song had been sung by I.|1|Passive: object + had been + past participle (sung) + by + agent।
+Voice|Change the voice: They will sing songs.|Songs will be sung by them.|Songs have been sung by them.|Songs will be sang by them.|Songs will be sung by They.|1|Passive: object + will be + past participle (sung) + by + agent।
+Voice|Change the voice: He sang a song.|A song was sung by him.|A song has been sung by him.|A song was sang by him.|A song were sung by him.|1|Passive: object + was + past participle (sung) + by + agent।
+Voice|Change the voice: We were drawing a picture.|A picture was being drawn by us.|A picture is drawn by us.|A picture was being drew by us.|A picture were being drawn by us.|1|Passive: object + was being + past participle (drawn) + by + agent।
+Voice|Change the voice: I will draw a picture.|A picture will be drawn by me.|A picture can be drawn by me.|A picture will be drew by me.|A picture will be drawn by I.|1|Passive: object + will be + past participle (drawn) + by + agent।
+Voice|Change the voice: I am drawing a picture.|A picture is being drawn by me.|A picture is drawn by me.|A picture is being drew by me.|A picture are being drawn by me.|1|Passive: object + is being + past participle (drawn) + by + agent।
+Voice|Change the voice: I had drawn a picture.|A picture had been drawn by me.|A picture was being drawn by me.|A picture had been drew by me.|A picture had been drawn by I.|1|Passive: object + had been + past participle (drawn) + by + agent।
+Voice|Change the voice: She draws pictures.|Pictures are drawn by her.|Pictures had been drawn by her.|Pictures are drew by her.|Pictures is drawn by her.|1|Passive: object + are + past participle (drawn) + by + agent।
+Voice|Change the voice: Rahim can draw a picture.|A picture can be drawn by Rahim.|A picture has been drawn by Rahim.|A picture can be drew by Rahim.|A picture can be being drawn by Rahim.|1|Passive: object + can be + past participle (drawn) + by + agent।
+Voice|Change the voice: He has drawn a picture.|A picture has been drawn by him.|A picture is being drawn by him.|A picture has been drew by him.|A picture have been drawn by him.|1|Passive: object + has been + past participle (drawn) + by + agent।
+Voice|Change the voice: My sister drew pictures.|Pictures were drawn by my sister.|Pictures will be drawn by my sister.|Pictures were drew by my sister.|Pictures was drawn by my sister.|1|Passive: object + were + past participle (drawn) + by + agent।
+Voice|Change the voice: We will eat a mango.|A mango will be eaten by us.|A mango can be eaten by us.|A mango will be ate by us.|A mango will be eaten by We.|1|Passive: object + will be + past participle (eaten) + by + agent।
+Voice|Change the voice: My sister can eat a mango.|A mango can be eaten by my sister.|A mango is being eaten by my sister.|A mango can be ate by my sister.|A mango can be eaten by My sister.|1|Passive: object + can be + past participle (eaten) + by + agent।
+Voice|Change the voice: He was eating mangoes.|Mangoes were being eaten by him.|Mangoes are eaten by him.|Mangoes were being ate by him.|Mangoes was being eaten by him.|1|Passive: object + were being + past participle (eaten) + by + agent।
+Voice|Change the voice: She ate a mango.|A mango was eaten by her.|A mango was being eaten by her.|A mango was ate by her.|A mango were eaten by her.|1|Passive: object + was + past participle (eaten) + by + agent।
+Voice|Change the voice: I eat a mango.|A mango is eaten by me.|A mango can be eaten by me.|A mango is ate by me.|A mango are eaten by me.|1|Passive: object + is + past participle (eaten) + by + agent।
+Voice|Change the voice: They had eaten mangoes.|Mangoes had been eaten by them.|Mangoes can be eaten by them.|Mangoes had been ate by them.|Mangoes had been eaten by They.|1|Passive: object + had been + past participle (eaten) + by + agent।
+Voice|Change the voice: We are eating a mango.|A mango is being eaten by us.|A mango was eaten by us.|A mango is being ate by us.|A mango are being eaten by us.|1|Passive: object + is being + past participle (eaten) + by + agent।
+Voice|Change the voice: She has eaten mangoes.|Mangoes have been eaten by her.|Mangoes were eaten by her.|Mangoes have been ate by her.|Mangoes has been eaten by her.|1|Passive: object + have been + past participle (eaten) + by + agent।
+Voice|Change the voice: They are taking a photo.|A photo is being taken by them.|A photo will be taken by them.|A photo is being took by them.|A photo are being taken by them.|1|Passive: object + is being + past participle (taken) + by + agent।
+Voice|Change the voice: Rahim took a photo.|A photo was taken by Rahim.|A photo is being taken by Rahim.|A photo was took by Rahim.|A photo were taken by Rahim.|1|Passive: object + was + past participle (taken) + by + agent।
+Voice|Change the voice: I had taken a photo.|A photo had been taken by me.|A photo was being taken by me.|A photo had been took by me.|A photo had been taken by I.|1|Passive: object + had been + past participle (taken) + by + agent।
+Voice|Change the voice: I have taken photos.|Photos have been taken by me.|Photos are taken by me.|Photos have been took by me.|Photos has been taken by me.|1|Passive: object + have been + past participle (taken) + by + agent।
+Voice|Change the voice: We can take a photo.|A photo can be taken by us.|A photo was taken by us.|A photo can be took by us.|A photo can be taken by We.|1|Passive: object + can be + past participle (taken) + by + agent।
+Voice|Change the voice: My sister was taking photos.|Photos were being taken by my sister.|Photos can be taken by my sister.|Photos were being took by my sister.|Photos was being taken by my sister.|1|Passive: object + were being + past participle (taken) + by + agent।
+Voice|Change the voice: She takes a photo.|A photo is taken by her.|A photo is being taken by her.|A photo is took by her.|A photo are taken by her.|1|Passive: object + is + past participle (taken) + by + agent।
+Voice|Change the voice: They will take photos.|Photos will be taken by them.|Photos have been taken by them.|Photos will be took by them.|Photos will be taken by They.|1|Passive: object + will be + past participle (taken) + by + agent।
+Voice|Change the voice: I was giving gifts.|Gifts were being given by me.|Gifts will be given by me.|Gifts were being gave by me.|Gifts was being given by me.|1|Passive: object + were being + past participle (given) + by + agent।
+Voice|Change the voice: My sister is giving gifts.|Gifts are being given by my sister.|Gifts had been given by my sister.|Gifts are being gave by my sister.|Gifts is being given by my sister.|1|Passive: object + are being + past participle (given) + by + agent।
+Voice|Change the voice: She had given a gift.|A gift had been given by her.|A gift will be given by her.|A gift had been gave by her.|A gift had been given by She.|1|Passive: object + had been + past participle (given) + by + agent।
+Voice|Change the voice: She can give a gift.|A gift can be given by her.|A gift is given by her.|A gift can be gave by her.|A gift can be given by She.|1|Passive: object + can be + past participle (given) + by + agent।
+Voice|Change the voice: I give a gift.|A gift is given by me.|A gift had been given by me.|A gift is gave by me.|A gift are given by me.|1|Passive: object + is + past participle (given) + by + agent।
+Voice|Change the voice: He will give gifts.|Gifts will be given by him.|Gifts are being given by him.|Gifts will be gave by him.|Gifts will be given by He.|1|Passive: object + will be + past participle (given) + by + agent।
+Voice|Change the voice: My sister has given gifts.|Gifts have been given by my sister.|Gifts were being given by my sister.|Gifts have been gave by my sister.|Gifts has been given by my sister.|1|Passive: object + have been + past participle (given) + by + agent।
+Voice|Change the voice: She gave a gift.|A gift was given by her.|A gift is given by her.|A gift was gave by her.|A gift were given by her.|1|Passive: object + was + past participle (given) + by + agent।
+Voice|Change the voice: He can speak the truth.|The truth can be spoken by him.|The truth is spoken by him.|The truth can be spoke by him.|The truth can be spoken by He.|1|Passive: object + can be + past participle (spoken) + by + agent।
+Voice|Change the voice: He has spoken the truth.|The truth has been spoken by him.|The truth was being spoken by him.|The truth has been spoke by him.|The truth have been spoken by him.|1|Passive: object + has been + past participle (spoken) + by + agent।
+Voice|Change the voice: I am speaking the truth.|The truth is being spoken by me.|The truth had been spoken by me.|The truth is being spoke by me.|The truth are being spoken by me.|1|Passive: object + is being + past participle (spoken) + by + agent।
+Voice|Change the voice: I will speak the truth.|The truth will be spoken by me.|The truth has been spoken by me.|The truth will be spoke by me.|The truth will be spoken by I.|1|Passive: object + will be + past participle (spoken) + by + agent।
+Voice|Change the voice: We spoke the truth.|The truth was spoken by us.|The truth had been spoken by us.|The truth was spoke by us.|The truth were spoken by us.|1|Passive: object + was + past participle (spoken) + by + agent।
+Voice|Change the voice: She was speaking the truth.|The truth was being spoken by her.|The truth is spoken by her.|The truth was being spoke by her.|The truth were being spoken by her.|1|Passive: object + was being + past participle (spoken) + by + agent।
+Voice|Change the voice: I speak the truth.|The truth is spoken by me.|The truth will be spoken by me.|The truth is spoke by me.|The truth are spoken by me.|1|Passive: object + is + past participle (spoken) + by + agent।
+Voice|Change the voice: My sister had spoken the truth.|The truth had been spoken by my sister.|The truth has been spoken by my sister.|The truth had been spoke by my sister.|The truth had been spoken by My sister.|1|Passive: object + had been + past participle (spoken) + by + agent।
+Voice|Change the voice: I am choosing a leader.|A leader is being chosen by me.|A leader was being chosen by me.|A leader is being chose by me.|A leader are being chosen by me.|1|Passive: object + is being + past participle (chosen) + by + agent।
+Voice|Change the voice: They can choose leaders.|Leaders can be chosen by them.|Leaders have been chosen by them.|Leaders can be chose by them.|Leaders can be chosen by They.|1|Passive: object + can be + past participle (chosen) + by + agent।
+Voice|Change the voice: We have chosen leaders.|Leaders have been chosen by us.|Leaders were chosen by us.|Leaders have been chose by us.|Leaders has been chosen by us.|1|Passive: object + have been + past participle (chosen) + by + agent।
+Voice|Change the voice: I will choose a leader.|A leader will be chosen by me.|A leader can be chosen by me.|A leader will be chose by me.|A leader will be chosen by I.|1|Passive: object + will be + past participle (chosen) + by + agent।
+Voice|Change the voice: My sister chose a leader.|A leader was chosen by my sister.|A leader is chosen by my sister.|A leader was chose by my sister.|A leader were chosen by my sister.|1|Passive: object + was + past participle (chosen) + by + agent।
+Voice|Change the voice: They choose a leader.|A leader is chosen by them.|A leader is being chosen by them.|A leader is chose by them.|A leader are chosen by them.|1|Passive: object + is + past participle (chosen) + by + agent।
+Voice|Change the voice: I had chosen leaders.|Leaders had been chosen by me.|Leaders are chosen by me.|Leaders had been chose by me.|Leaders had been chosen by I.|1|Passive: object + had been + past participle (chosen) + by + agent।
+Voice|Change the voice: My sister was choosing a leader.|A leader was being chosen by my sister.|A leader is being chosen by my sister.|A leader was being chose by my sister.|A leader were being chosen by my sister.|1|Passive: object + was being + past participle (chosen) + by + agent।
+Voice|Change the voice: She is driving the car.|The car is being driven by her.|The car can be driven by her.|The car is being drove by her.|The car are being driven by her.|1|Passive: object + is being + past participle (driven) + by + agent।
+Voice|Change the voice: They were driving cars.|Cars were being driven by them.|Cars will be driven by them.|Cars were being drove by them.|Cars was being driven by them.|1|Passive: object + were being + past participle (driven) + by + agent।
+Voice|Change the voice: I drove cars.|Cars were driven by me.|Cars had been driven by me.|Cars were drove by me.|Cars was driven by me.|1|Passive: object + were + past participle (driven) + by + agent।
+Voice|Change the voice: Rahim can drive the car.|The car can be driven by Rahim.|The car is being driven by Rahim.|The car can be drove by Rahim.|The car can be being driven by Rahim.|1|Passive: object + can be + past participle (driven) + by + agent।
+Voice|Change the voice: I have driven cars.|Cars have been driven by me.|Cars had been driven by me.|Cars have been drove by me.|Cars has been driven by me.|1|Passive: object + have been + past participle (driven) + by + agent।
+Voice|Change the voice: She had driven cars.|Cars had been driven by her.|Cars can be driven by her.|Cars had been drove by her.|Cars had been driven by She.|1|Passive: object + had been + past participle (driven) + by + agent।
+Voice|Change the voice: We drive cars.|Cars are driven by us.|Cars can be driven by us.|Cars are drove by us.|Cars is driven by us.|1|Passive: object + are + past participle (driven) + by + agent।
+Voice|Change the voice: He will drive the car.|The car will be driven by him.|The car has been driven by him.|The car will be drove by him.|The car will be driven by He.|1|Passive: object + will be + past participle (driven) + by + agent।
+Voice|Change the voice: My sister is breaking the window.|The window is being broken by my sister.|The window has been broken by my sister.|The window is being broke by my sister.|The window are being broken by my sister.|1|Passive: object + is being + past participle (broken) + by + agent।
+Voice|Change the voice: Rahim has broken the window.|The window has been broken by Rahim.|The window will be broken by Rahim.|The window has been broke by Rahim.|The window have been broken by Rahim.|1|Passive: object + has been + past participle (broken) + by + agent।
+Voice|Change the voice: My sister had broken windows.|Windows had been broken by my sister.|Windows can be broken by my sister.|Windows had been broke by my sister.|Windows had been broken by My sister.|1|Passive: object + had been + past participle (broken) + by + agent।
+Voice|Change the voice: She will break windows.|Windows will be broken by her.|Windows were being broken by her.|Windows will be broke by her.|Windows will be broken by She.|1|Passive: object + will be + past participle (broken) + by + agent।
+Voice|Change the voice: We broke the window.|The window was broken by us.|The window had been broken by us.|The window was broke by us.|The window were broken by us.|1|Passive: object + was + past participle (broken) + by + agent।
+Voice|Change the voice: Rahim was breaking the window.|The window was being broken by Rahim.|The window is being broken by Rahim.|The window was being broke by Rahim.|The window were being broken by Rahim.|1|Passive: object + was being + past participle (broken) + by + agent।
+Voice|Change the voice: They can break windows.|Windows can be broken by them.|Windows will be broken by them.|Windows can be broke by them.|Windows can be broken by They.|1|Passive: object + can be + past participle (broken) + by + agent।
+Voice|Change the voice: Rahim breaks the window.|The window is broken by Rahim.|The window can be broken by Rahim.|The window is broke by Rahim.|The window are broken by Rahim.|1|Passive: object + is + past participle (broken) + by + agent।
+Voice|Change the voice: He will see a tiger.|A tiger will be seen by him.|A tiger is seen by him.|A tiger will be saw by him.|A tiger will be seen by He.|1|Passive: object + will be + past participle (seen) + by + agent।
+Voice|Change the voice: They can see a tiger.|A tiger can be seen by them.|A tiger is seen by them.|A tiger can be saw by them.|A tiger can be seen by They.|1|Passive: object + can be + past participle (seen) + by + agent।
+Voice|Change the voice: I have seen tigers.|Tigers have been seen by me.|Tigers were being seen by me.|Tigers have been saw by me.|Tigers has been seen by me.|1|Passive: object + have been + past participle (seen) + by + agent।
+Voice|Change the voice: They were seeing a tiger.|A tiger was being seen by them.|A tiger will be seen by them.|A tiger was being saw by them.|A tiger were being seen by them.|1|Passive: object + was being + past participle (seen) + by + agent।
+Voice|Change the voice: I saw tigers.|Tigers were seen by me.|Tigers are seen by me.|Tigers were saw by me.|Tigers was seen by me.|1|Passive: object + were + past participle (seen) + by + agent।
+Voice|Change the voice: My sister sees tigers.|Tigers are seen by my sister.|Tigers can be seen by my sister.|Tigers are saw by my sister.|Tigers is seen by my sister.|1|Passive: object + are + past participle (seen) + by + agent।
+Voice|Change the voice: I am seeing tigers.|Tigers are being seen by me.|Tigers are seen by me.|Tigers are being saw by me.|Tigers is being seen by me.|1|Passive: object + are being + past participle (seen) + by + agent।
+Voice|Change the voice: My sister had seen a tiger.|A tiger had been seen by my sister.|A tiger was being seen by my sister.|A tiger had been saw by my sister.|A tiger had been seen by My sister.|1|Passive: object + had been + past participle (seen) + by + agent।
+Voice|Change the voice: My sister was doing the work.|The work was being done by my sister.|The work is being done by my sister.|The work was being did by my sister.|The work were being done by my sister.|1|Passive: object + was being + past participle (done) + by + agent।
+Voice|Change the voice: We can do the work.|The work can be done by us.|The work has been done by us.|The work can be did by us.|The work can be done by We.|1|Passive: object + can be + past participle (done) + by + agent।
+Voice|Change the voice: Rahim will do the work.|The work will be done by Rahim.|The work is being done by Rahim.|The work will be did by Rahim.|The work will be being done by Rahim.|1|Passive: object + will be + past participle (done) + by + agent।
+Voice|Change the voice: They have done the work.|The work has been done by them.|The work was done by them.|The work has been did by them.|The work have been done by them.|1|Passive: object + has been + past participle (done) + by + agent।
+Voice|Change the voice: Rahim does the work.|The work is done by Rahim.|The work had been done by Rahim.|The work is did by Rahim.|The work are done by Rahim.|1|Passive: object + is + past participle (done) + by + agent।
+Voice|Change the voice: Rahim is doing the work.|The work is being done by Rahim.|The work was being done by Rahim.|The work is being did by Rahim.|The work are being done by Rahim.|1|Passive: object + is being + past participle (done) + by + agent।
+Voice|Change the voice: My sister did the work.|The work was done by my sister.|The work is being done by my sister.|The work was did by my sister.|The work were done by my sister.|1|Passive: object + was + past participle (done) + by + agent।
+Voice|Change the voice: We had done the work.|The work had been done by us.|The work is being done by us.|The work had been did by us.|The work had been done by We.|1|Passive: object + had been + past participle (done) + by + agent।
+Voice|Change the voice: Who wrote this letter?|By whom was this letter written?|Who was written this letter?|By whom this letter was written?|Whom was this letter written by him?|1|সঠিক passive: By whom was this letter written?
+Voice|Change the voice: Open the door.|Let the door be opened.|The door is opened.|Let the door opened.|Let open the door.|1|সঠিক passive: Let the door be opened.
+Voice|Change the voice: Do not insult the poor.|Let not the poor be insulted.|Let the poor be not insult.|The poor are not insulted.|Do not let the poor insulted.|1|সঠিক passive: Let not the poor be insulted.
+Voice|Change the voice: Everybody loves him.|He is loved by everybody.|He was loved by everybody.|Him is loved by everybody.|He is love by everybody.|1|সঠিক passive: He is loved by everybody.
+Voice|Change the voice: The news surprised me.|I was surprised at the news.|I was surprised by news.|I am surprised at the news.|Me was surprised at the news.|1|সঠিক passive: I was surprised at the news.
+Voice|Change the voice: I know him.|He is known to me.|He is known by me.|He was known to me.|Him is known to me.|1|সঠিক passive: He is known to me.
+Voice|Change the voice: The box contains toys.|Toys are contained in the box.|Toys are contained by the box.|Toys is contained in the box.|The box is contained toys.|1|সঠিক passive: Toys are contained in the box.
+Voice|Change the voice: They made him captain.|He was made captain by them.|Captain was made him by them.|He is made captain by them.|He was make captain by them.|1|সঠিক passive: He was made captain by them.
+Voice|Change the voice: People speak English all over the world.|English is spoken all over the world.|English was spoken all over the world.|English is speak all over the world.|English are spoken all over the world.|1|সঠিক passive: English is spoken all over the world.
+Voice|Change the voice: We should respect our teachers.|Our teachers should be respected by us.|Our teachers should respected by us.|Our teachers should be respect by us.|Our teachers are respected by us.|1|সঠিক passive: Our teachers should be respected by us.
+Narration|Change the narration: He said, "I am busy."|He said that he was busy.|He said that I was busy.|He said that he is busy.|He told that he was busy.|1|সঠিক indirect speech: He said that he was busy.
+Narration|Change the narration: She said to me, "I like you."|She told me that she liked me.|She told me that I liked her.|She said me that she liked me.|She told me that she likes you.|1|সঠিক indirect speech: She told me that she liked me.
+Narration|Change the narration: Rahim said, "I will go home tomorrow."|Rahim said that he would go home the next day.|Rahim said that he will go home tomorrow.|Rahim said that I would go home the next day.|Rahim said that he would go home yesterday.|1|সঠিক indirect speech: Rahim said that he would go home the next day.
+Narration|Change the narration: He said, "I have finished the work."|He said that he had finished the work.|He said that he has finished the work.|He said that he finished the work.|He said that I had finished the work.|1|সঠিক indirect speech: He said that he had finished the work.
+Narration|Change the narration: She said, "I am reading a book now."|She said that she was reading a book then.|She said that she is reading a book now.|She said that she was reading a book now.|She said that she had read a book then.|1|সঠিক indirect speech: She said that she was reading a book then.
+Narration|Change the narration: He said, "I saw a tiger yesterday."|He said that he had seen a tiger the previous day.|He said that he saw a tiger yesterday.|He said that he had seen a tiger the next day.|He said that he has seen a tiger the previous day.|1|সঠিক indirect speech: He said that he had seen a tiger the previous day.
+Narration|Change the narration: The teacher said, "The earth moves round the sun."|The teacher said that the earth moves round the sun.|The teacher said that the earth moved round the sun.|The teacher said that the earth had moved round the sun.|The teacher told that the earth is moving round the sun.|1|সঠিক indirect speech: The teacher said that the earth moves round the sun.
+Narration|Change the narration: He said to me, "Where do you live?"|He asked me where I lived.|He asked me where did I live.|He asked me where do you live.|He told me where I lived.|1|সঠিক indirect speech: He asked me where I lived.
+Narration|Change the narration: She said to him, "Are you ill?"|She asked him if he was ill.|She asked him that he was ill.|She asked him if was he ill.|She told him if he is ill.|1|সঠিক indirect speech: She asked him if he was ill.
+Narration|Change the narration: He said to me, "What is your name?"|He asked me what my name was.|He asked me what was my name.|He asked me what is your name.|He told me what my name was.|1|সঠিক indirect speech: He asked me what my name was.
+Narration|Change the narration: The teacher said to us, "Do your homework."|The teacher told us to do our homework.|The teacher told us that do our homework.|The teacher said us to do our homework.|The teacher told us to do your homework.|1|সঠিক indirect speech: The teacher told us to do our homework.
+Narration|Change the narration: Mother said to me, "Don't go out."|Mother told me not to go out.|Mother told me to not go out.|Mother told me don't go out.|Mother said me not to go out.|1|সঠিক indirect speech: Mother told me not to go out.
+Narration|Change the narration: He said, "Let us go home."|He proposed that they should go home.|He told let us go home.|He proposed that we should go home.|He said that let them go home.|1|সঠিক indirect speech: He proposed that they should go home.
+Narration|Change the narration: He said, "Alas! I am undone."|He exclaimed with sorrow that he was undone.|He exclaimed with joy that he was undone.|He said alas that he was undone.|He exclaimed with sorrow that I was undone.|1|সঠিক indirect speech: He exclaimed with sorrow that he was undone.
+Narration|Change the narration: She said, "May you be happy!"|She wished that I might be happy.|She wished that I may be happy.|She said that may I be happy.|She prayed that I be happy.|1|সঠিক indirect speech: She wished that I might be happy.
+Narration|Change the narration: He said to me, "Please help me."|He requested me to help him.|He requested me to help me.|He ordered me to help him.|He requested me that help him.|1|সঠিক indirect speech: He requested me to help him.
+Narration|Change the narration: He said, "I can swim."|He said that he could swim.|He said that he can swim.|He said that I could swim.|He told that he could swim.|1|সঠিক indirect speech: He said that he could swim.
+Narration|Change the narration: She said, "I may go there."|She said that she might go there.|She said that she may go there.|She said that she might go here.|She said that I might go there.|1|সঠিক indirect speech: She said that she might go there.
+Narration|Change the narration: He said, "I came here two days ago."|He said that he had come there two days before.|He said that he came here two days ago.|He said that he had come here two days ago.|He said that he had come there two days after.|1|সঠিক indirect speech: He said that he had come there two days before.
+Narration|Change the narration: He said to me, "Did you see him?"|He asked me if I had seen him.|He asked me if I saw him.|He asked me did I see him.|He asked me if you had seen him.|1|সঠিক indirect speech: He asked me if I had seen him.
+Narration|Change the narration: She said, "What a beautiful scene it is!"|She exclaimed that it was a very beautiful scene.|She exclaimed that what a beautiful scene it was.|She said that it is a very beautiful scene.|She exclaimed what a beautiful scene it is.|1|সঠিক indirect speech: She exclaimed that it was a very beautiful scene.
+Narration|Change the narration: He said, "This is my book."|He said that that was his book.|He said that this was his book.|He said that that is my book.|He said that that was my book.|1|সঠিক indirect speech: He said that that was his book.
+Narration|In indirect speech, 'now' usually changes to ___.|then|there|that|that day|1|Indirect speech-এ 'now' → 'then'।
+Narration|In indirect speech, 'today' usually changes to ___.|that day|the following week|that night|before|1|Indirect speech-এ 'today' → 'that day'।
+Narration|In indirect speech, 'tomorrow' usually changes to ___.|the next day|go|the previous day|then|1|Indirect speech-এ 'tomorrow' → 'the next day'।
+Narration|In indirect speech, 'yesterday' usually changes to ___.|the previous day|the next day|that|that day|1|Indirect speech-এ 'yesterday' → 'the previous day'।
+Narration|In indirect speech, 'here' usually changes to ___.|there|that day|so|the following week|1|Indirect speech-এ 'here' → 'there'।
+Narration|In indirect speech, 'this' usually changes to ___.|that|the previous day|the next day|the previous night|1|Indirect speech-এ 'this' → 'that'।
+Narration|In indirect speech, 'these' usually changes to ___.|those|before|the previous night|the next day|1|Indirect speech-এ 'these' → 'those'।
+Narration|In indirect speech, 'ago' usually changes to ___.|before|there|the previous night|that night|1|Indirect speech-এ 'ago' → 'before'।
+Narration|In indirect speech, 'tonight' usually changes to ___.|that night|so|that day|there|1|Indirect speech-এ 'tonight' → 'that night'।
+Narration|In indirect speech, 'last night' usually changes to ___.|the previous night|that day|those|then|1|Indirect speech-এ 'last night' → 'the previous night'।
+Narration|In indirect speech, 'next week' usually changes to ___.|the following week|that night|the previous night|that day|1|Indirect speech-এ 'next week' → 'the following week'।
+Narration|In indirect speech, 'come' usually changes to ___.|go|then|there|that|1|Indirect speech-এ 'come' → 'go'।
+Narration|In indirect speech, 'thus' usually changes to ___.|so|that night|then|that|1|Indirect speech-এ 'thus' → 'so'।
+Narration|When the reporting verb is in the past tense, 'am/is' in the reported speech changes to ___.|was|had|past perfect|past continuous|1|am/is → was।
+Narration|When the reporting verb is in the past tense, 'are' in the reported speech changes to ___.|were|was|past perfect|should|1|are → were।
+Narration|When the reporting verb is in the past tense, 'has/have' in the reported speech changes to ___.|had|had + past participle|past continuous|might|1|has/have → had।
+Narration|When the reporting verb is in the past tense, 'will' in the reported speech changes to ___.|would|should|past perfect|had + past participle|1|will → would।
+Narration|When the reporting verb is in the past tense, 'can' in the reported speech changes to ___.|could|past perfect|would|had|1|can → could।
+Narration|When the reporting verb is in the past tense, 'may' in the reported speech changes to ___.|might|was|should|had|1|may → might।
+Narration|When the reporting verb is in the past tense, 'shall (future)' in the reported speech changes to ___.|should|would|was|had|1|shall (future) → should।
+Narration|When the reporting verb is in the past tense, 'did (past simple)' in the reported speech changes to ___.|had + past participle|were|could|was|1|did (past simple) → had + past participle।
+Narration|When the reporting verb is in the past tense, 'present continuous' in the reported speech changes to ___.|past continuous|had|might|were|1|present continuous → past continuous।
+Narration|When the reporting verb is in the past tense, 'present perfect' in the reported speech changes to ___.|past perfect|should|might|past continuous|1|present perfect → past perfect।
+Narration|Which reporting verb is used for a question in indirect speech?|asked|told|said|exclaimed|1|প্রশ্নবোধক বাক্যে said to → asked।
+Narration|Which linker is used for a yes/no question in indirect speech?|if/whether|that|to|what|1|হ্যাঁ/না প্রশ্নে if বা whether।
+Narration|Which linker is used in indirect speech for an assertive sentence?|that|if|to|whether|1|বিবৃতিমূলক বাক্যে that।
+Narration|Universal truth in reported speech keeps its ___ tense.|present|past|past perfect|future|1|চিরন্তন সত্যের tense বদলায় না।
+Word Formation|What is the noun form of 'able'?|ability|enable|able|ably|1|'able' — noun: ability, verb: enable, adjective: able, adverb: ably।
+Word Formation|What is the verb form of 'able'?|enable|ability|able|ably|1|'able' — noun: ability, verb: enable, adjective: able, adverb: ably।
+Word Formation|What is the adverb form of 'able'?|ably|ability|enable|able|1|'able' — noun: ability, verb: enable, adjective: able, adverb: ably।
+Word Formation|What is the verb form of 'nation'?|nationalise|nation|national|nationally|1|'nation' — noun: nation, verb: nationalise, adjective: national, adverb: nationally।
+Word Formation|What is the adjective form of 'nation'?|national|nation|nationalise|nationally|1|'nation' — noun: nation, verb: nationalise, adjective: national, adverb: nationally।
+Word Formation|What is the adverb form of 'nation'?|nationally|nation|nationalise|national|1|'nation' — noun: nation, verb: nationalise, adjective: national, adverb: nationally।
+Word Formation|What is the noun form of 'strong'?|strength|strengthen|strong|strongly|1|'strong' — noun: strength, verb: strengthen, adjective: strong, adverb: strongly।
+Word Formation|What is the verb form of 'strong'?|strengthen|strength|strong|strongly|1|'strong' — noun: strength, verb: strengthen, adjective: strong, adverb: strongly।
+Word Formation|What is the adverb form of 'strong'?|strongly|strength|strengthen|strong|1|'strong' — noun: strength, verb: strengthen, adjective: strong, adverb: strongly।
+Word Formation|What is the verb form of 'beauty'?|beautify|beauty|beautiful|beautifully|1|'beauty' — noun: beauty, verb: beautify, adjective: beautiful, adverb: beautifully।
+Word Formation|What is the adjective form of 'beauty'?|beautiful|beauty|beautify|beautifully|1|'beauty' — noun: beauty, verb: beautify, adjective: beautiful, adverb: beautifully।
+Word Formation|What is the adverb form of 'beauty'?|beautifully|beauty|beautify|beautiful|1|'beauty' — noun: beauty, verb: beautify, adjective: beautiful, adverb: beautifully।
+Word Formation|What is the verb form of 'success'?|succeed|success|successful|successfully|1|'success' — noun: success, verb: succeed, adjective: successful, adverb: successfully।
+Word Formation|What is the adjective form of 'success'?|successful|success|succeed|successfully|1|'success' — noun: success, verb: succeed, adjective: successful, adverb: successfully।
+Word Formation|What is the adverb form of 'success'?|successfully|success|succeed|successful|1|'success' — noun: success, verb: succeed, adjective: successful, adverb: successfully।
+Word Formation|What is the verb form of 'danger'?|endanger|danger|dangerous|dangerously|1|'danger' — noun: danger, verb: endanger, adjective: dangerous, adverb: dangerously।
+Word Formation|What is the adjective form of 'danger'?|dangerous|danger|endanger|dangerously|1|'danger' — noun: danger, verb: endanger, adjective: dangerous, adverb: dangerously।
+Word Formation|What is the adverb form of 'danger'?|dangerously|danger|endanger|dangerous|1|'danger' — noun: danger, verb: endanger, adjective: dangerous, adverb: dangerously।
+Word Formation|What is the noun form of 'wide'?|width|widen|wide|widely|1|'wide' — noun: width, verb: widen, adjective: wide, adverb: widely।
+Word Formation|What is the verb form of 'wide'?|widen|width|wide|widely|1|'wide' — noun: width, verb: widen, adjective: wide, adverb: widely।
+Word Formation|What is the adverb form of 'wide'?|widely|width|widen|wide|1|'wide' — noun: width, verb: widen, adjective: wide, adverb: widely।
+Word Formation|What is the noun form of 'deep'?|depth|deepen|deep|deeply|1|'deep' — noun: depth, verb: deepen, adjective: deep, adverb: deeply।
+Word Formation|What is the verb form of 'deep'?|deepen|depth|deep|deeply|1|'deep' — noun: depth, verb: deepen, adjective: deep, adverb: deeply।
+Word Formation|What is the adverb form of 'deep'?|deeply|depth|deepen|deep|1|'deep' — noun: depth, verb: deepen, adjective: deep, adverb: deeply।
+Word Formation|What is the verb form of 'courage'?|encourage|courage|courageous|courageously|1|'courage' — noun: courage, verb: encourage, adjective: courageous, adverb: courageously।
+Word Formation|What is the adjective form of 'courage'?|courageous|courage|encourage|courageously|1|'courage' — noun: courage, verb: encourage, adjective: courageous, adverb: courageously।
+Word Formation|What is the adverb form of 'courage'?|courageously|courage|encourage|courageous|1|'courage' — noun: courage, verb: encourage, adjective: courageous, adverb: courageously।
+Word Formation|What is the noun form of 'create'?|creation|create|creative|creatively|1|'create' — noun: creation, verb: create, adjective: creative, adverb: creatively।
+Word Formation|What is the adjective form of 'create'?|creative|creation|create|creatively|1|'create' — noun: creation, verb: create, adjective: creative, adverb: creatively।
+Word Formation|What is the adverb form of 'create'?|creatively|creation|create|creative|1|'create' — noun: creation, verb: create, adjective: creative, adverb: creatively।
+Word Formation|What is the noun form of 'describe'?|description|describe|descriptive|descriptively|1|'describe' — noun: description, verb: describe, adjective: descriptive, adverb: descriptively।
+Word Formation|What is the adjective form of 'describe'?|descriptive|description|describe|descriptively|1|'describe' — noun: description, verb: describe, adjective: descriptive, adverb: descriptively।
+Word Formation|What is the adverb form of 'describe'?|descriptively|description|describe|descriptive|1|'describe' — noun: description, verb: describe, adjective: descriptive, adverb: descriptively।
+Word Formation|What is the verb form of 'economy'?|economise|economy|economic|economically|1|'economy' — noun: economy, verb: economise, adjective: economic, adverb: economically।
+Word Formation|What is the adjective form of 'economy'?|economic|economy|economise|economically|1|'economy' — noun: economy, verb: economise, adjective: economic, adverb: economically।
+Word Formation|What is the adverb form of 'economy'?|economically|economy|economise|economic|1|'economy' — noun: economy, verb: economise, adjective: economic, adverb: economically।
+Word Formation|What is the verb form of 'industry'?|industrialise|industry|industrial|industrially|1|'industry' — noun: industry, verb: industrialise, adjective: industrial, adverb: industrially।
+Word Formation|What is the adjective form of 'industry'?|industrial|industry|industrialise|industrially|1|'industry' — noun: industry, verb: industrialise, adjective: industrial, adverb: industrially।
+Word Formation|What is the adverb form of 'industry'?|industrially|industry|industrialise|industrial|1|'industry' — noun: industry, verb: industrialise, adjective: industrial, adverb: industrially।
+Word Formation|What is the verb form of 'glory'?|glorify|glory|glorious|gloriously|1|'glory' — noun: glory, verb: glorify, adjective: glorious, adverb: gloriously।
+Word Formation|What is the adjective form of 'glory'?|glorious|glory|glorify|gloriously|1|'glory' — noun: glory, verb: glorify, adjective: glorious, adverb: gloriously।
+Word Formation|What is the adverb form of 'glory'?|gloriously|glory|glorify|glorious|1|'glory' — noun: glory, verb: glorify, adjective: glorious, adverb: gloriously।
+Word Formation|What is the noun form of 'pure'?|purity|purify|pure|purely|1|'pure' — noun: purity, verb: purify, adjective: pure, adverb: purely।
+Word Formation|What is the verb form of 'pure'?|purify|purity|pure|purely|1|'pure' — noun: purity, verb: purify, adjective: pure, adverb: purely।
+Word Formation|What is the adverb form of 'pure'?|purely|purity|purify|pure|1|'pure' — noun: purity, verb: purify, adjective: pure, adverb: purely।
+Word Formation|What is the noun form of 'simple'?|simplicity|simplify|simple|simply|1|'simple' — noun: simplicity, verb: simplify, adjective: simple, adverb: simply।
+Word Formation|What is the verb form of 'simple'?|simplify|simplicity|simple|simply|1|'simple' — noun: simplicity, verb: simplify, adjective: simple, adverb: simply।
+Word Formation|What is the adverb form of 'simple'?|simply|simplicity|simplify|simple|1|'simple' — noun: simplicity, verb: simplify, adjective: simple, adverb: simply।
+Word Formation|What is the noun form of 'clear'?|clarity|clarify|clear|clearly|1|'clear' — noun: clarity, verb: clarify, adjective: clear, adverb: clearly।
+Word Formation|What is the verb form of 'clear'?|clarify|clarity|clear|clearly|1|'clear' — noun: clarity, verb: clarify, adjective: clear, adverb: clearly।
+Word Formation|What is the adverb form of 'clear'?|clearly|clarity|clarify|clear|1|'clear' — noun: clarity, verb: clarify, adjective: clear, adverb: clearly।
+Word Formation|What is the noun form of 'just'?|justice|justify|just|justly|1|'just' — noun: justice, verb: justify, adjective: just, adverb: justly।
+Word Formation|What is the verb form of 'just'?|justify|justice|just|justly|1|'just' — noun: justice, verb: justify, adjective: just, adverb: justly।
+Word Formation|What is the adverb form of 'just'?|justly|justice|justify|just|1|'just' — noun: justice, verb: justify, adjective: just, adverb: justly।
+Word Formation|What is the noun form of 'real'?|reality|realise|real|really|1|'real' — noun: reality, verb: realise, adjective: real, adverb: really।
+Word Formation|What is the verb form of 'real'?|realise|reality|real|really|1|'real' — noun: reality, verb: realise, adjective: real, adverb: really।
+Word Formation|What is the adverb form of 'real'?|really|reality|realise|real|1|'real' — noun: reality, verb: realise, adjective: real, adverb: really।
+Word Formation|What is the noun form of 'regular'?|regularity|regularise|regular|regularly|1|'regular' — noun: regularity, verb: regularise, adjective: regular, adverb: regularly।
+Word Formation|What is the verb form of 'regular'?|regularise|regularity|regular|regularly|1|'regular' — noun: regularity, verb: regularise, adjective: regular, adverb: regularly।
+Word Formation|What is the adverb form of 'regular'?|regularly|regularity|regularise|regular|1|'regular' — noun: regularity, verb: regularise, adjective: regular, adverb: regularly।
+Word Formation|What is the noun form of 'familiar'?|familiarity|familiarise|familiar|familiarly|1|'familiar' — noun: familiarity, verb: familiarise, adjective: familiar, adverb: familiarly।
+Word Formation|What is the verb form of 'familiar'?|familiarise|familiarity|familiar|familiarly|1|'familiar' — noun: familiarity, verb: familiarise, adjective: familiar, adverb: familiarly।
+Word Formation|What is the adverb form of 'familiar'?|familiarly|familiarity|familiarise|familiar|1|'familiar' — noun: familiarity, verb: familiarise, adjective: familiar, adverb: familiarly।
+Word Formation|What is the verb form of 'sympathy'?|sympathise|sympathy|sympathetic|sympathetically|1|'sympathy' — noun: sympathy, verb: sympathise, adjective: sympathetic, adverb: sympathetically।
+Word Formation|What is the adjective form of 'sympathy'?|sympathetic|sympathy|sympathise|sympathetically|1|'sympathy' — noun: sympathy, verb: sympathise, adjective: sympathetic, adverb: sympathetically।
+Word Formation|What is the adverb form of 'sympathy'?|sympathetically|sympathy|sympathise|sympathetic|1|'sympathy' — noun: sympathy, verb: sympathise, adjective: sympathetic, adverb: sympathetically।
+Word Formation|What is the verb form of 'memory'?|memorise|memory|memorable|memorably|1|'memory' — noun: memory, verb: memorise, adjective: memorable, adverb: memorably।
+Word Formation|What is the adjective form of 'memory'?|memorable|memory|memorise|memorably|1|'memory' — noun: memory, verb: memorise, adjective: memorable, adverb: memorably।
+Word Formation|What is the adverb form of 'memory'?|memorably|memory|memorise|memorable|1|'memory' — noun: memory, verb: memorise, adjective: memorable, adverb: memorably।
+Word Formation|What is the noun form of 'critic'?|criticism|criticise|critical|critically|1|'critic' — noun: criticism, verb: criticise, adjective: critical, adverb: critically।
+Word Formation|What is the verb form of 'critic'?|criticise|criticism|critical|critically|1|'critic' — noun: criticism, verb: criticise, adjective: critical, adverb: critically।
+Word Formation|What is the adjective form of 'critic'?|critical|criticism|criticise|critically|1|'critic' — noun: criticism, verb: criticise, adjective: critical, adverb: critically।
+Word Formation|What is the adverb form of 'critic'?|critically|criticism|criticise|critical|1|'critic' — noun: criticism, verb: criticise, adjective: critical, adverb: critically।
+Word Formation|What is the verb form of 'origin'?|originate|origin|original|originally|1|'origin' — noun: origin, verb: originate, adjective: original, adverb: originally।
+Word Formation|What is the adjective form of 'origin'?|original|origin|originate|originally|1|'origin' — noun: origin, verb: originate, adjective: original, adverb: originally।
+Word Formation|What is the adverb form of 'origin'?|originally|origin|originate|original|1|'origin' — noun: origin, verb: originate, adjective: original, adverb: originally।
+Word Formation|What is the noun form of 'special'?|speciality|specialise|special|specially|1|'special' — noun: speciality, verb: specialise, adjective: special, adverb: specially।
+Word Formation|What is the verb form of 'special'?|specialise|speciality|special|specially|1|'special' — noun: speciality, verb: specialise, adjective: special, adverb: specially।
+Word Formation|What is the adverb form of 'special'?|specially|speciality|specialise|special|1|'special' — noun: speciality, verb: specialise, adjective: special, adverb: specially।
+Word Formation|What is the verb form of 'person'?|personify|person|personal|personally|1|'person' — noun: person, verb: personify, adjective: personal, adverb: personally।
+Word Formation|What is the adjective form of 'person'?|personal|person|personify|personally|1|'person' — noun: person, verb: personify, adjective: personal, adverb: personally।
+Word Formation|What is the adverb form of 'person'?|personally|person|personify|personal|1|'person' — noun: person, verb: personify, adjective: personal, adverb: personally।
+Word Formation|What is the verb form of 'terror'?|terrify|terror|terrible|terribly|1|'terror' — noun: terror, verb: terrify, adjective: terrible, adverb: terribly।
+Word Formation|What is the adjective form of 'terror'?|terrible|terror|terrify|terribly|1|'terror' — noun: terror, verb: terrify, adjective: terrible, adverb: terribly।
+Word Formation|What is the adverb form of 'terror'?|terribly|terror|terrify|terrible|1|'terror' — noun: terror, verb: terrify, adjective: terrible, adverb: terribly।
+Word Formation|What is the verb form of 'horror'?|horrify|horror|horrible|horribly|1|'horror' — noun: horror, verb: horrify, adjective: horrible, adverb: horribly।
+Word Formation|What is the adjective form of 'horror'?|horrible|horror|horrify|horribly|1|'horror' — noun: horror, verb: horrify, adjective: horrible, adverb: horribly।
+Word Formation|What is the adverb form of 'horror'?|horribly|horror|horrify|horrible|1|'horror' — noun: horror, verb: horrify, adjective: horrible, adverb: horribly।
+Word Formation|What is the adjective form of 'sense'?|sensible|sense|sensibly|senseous|1|'sense' — noun: sense, verb: sense, adjective: sensible, adverb: sensibly।
+Word Formation|What is the adverb form of 'sense'?|sensibly|sense|sensible|senseally|1|'sense' — noun: sense, verb: sense, adjective: sensible, adverb: sensibly।
+Word Formation|What is the verb form of 'power'?|empower|power|powerful|powerfully|1|'power' — noun: power, verb: empower, adjective: powerful, adverb: powerfully।
+Word Formation|What is the adjective form of 'power'?|powerful|power|empower|powerfully|1|'power' — noun: power, verb: empower, adjective: powerful, adverb: powerfully।
+Word Formation|What is the adverb form of 'power'?|powerfully|power|empower|powerful|1|'power' — noun: power, verb: empower, adjective: powerful, adverb: powerfully।
+Word Formation|What is the noun form of 'rich'?|richness|enrich|rich|richly|1|'rich' — noun: richness, verb: enrich, adjective: rich, adverb: richly।
+Word Formation|What is the verb form of 'rich'?|enrich|richness|rich|richly|1|'rich' — noun: richness, verb: enrich, adjective: rich, adverb: richly।
+Word Formation|What is the adverb form of 'rich'?|richly|richness|enrich|rich|1|'rich' — noun: richness, verb: enrich, adjective: rich, adverb: richly।
+Word Formation|What is the adjective form of 'hope'?|hopeful|hope|hopefully|hopeous|1|'hope' — noun: hope, verb: hope, adjective: hopeful, adverb: hopefully।
+Word Formation|What is the adverb form of 'hope'?|hopefully|hope|hopeful|hopeally|1|'hope' — noun: hope, verb: hope, adjective: hopeful, adverb: hopefully।
+Word Formation|What is the adjective form of 'care'?|careful|care|carefully|careous|1|'care' — noun: care, verb: care, adjective: careful, adverb: carefully।
+Word Formation|What is the adverb form of 'care'?|carefully|care|careful|careally|1|'care' — noun: care, verb: care, adjective: careful, adverb: carefully।
+Word Formation|What is the verb form of 'peace'?|pacify|peace|peaceful|peacefully|1|'peace' — noun: peace, verb: pacify, adjective: peaceful, adverb: peacefully।
+Word Formation|What is the adjective form of 'peace'?|peaceful|peace|pacify|peacefully|1|'peace' — noun: peace, verb: pacify, adjective: peaceful, adverb: peacefully।
+Word Formation|What is the adverb form of 'peace'?|peacefully|peace|pacify|peaceful|1|'peace' — noun: peace, verb: pacify, adjective: peaceful, adverb: peacefully।
+Word Formation|What is the adjective form of 'honour'?|honourable|honour|honourably|honourous|1|'honour' — noun: honour, verb: honour, adjective: honourable, adverb: honourably।
+Word Formation|What is the adverb form of 'honour'?|honourably|honour|honourable|honourally|1|'honour' — noun: honour, verb: honour, adjective: honourable, adverb: honourably।
+Word Formation|What is the noun form of 'child'?|childhood|childish|childishly|childism|1|'child' — noun: childhood, verb: —, adjective: childish, adverb: childishly।
+Word Formation|What is the adjective form of 'child'?|childish|childhood|childishly|childous|1|'child' — noun: childhood, verb: —, adjective: childish, adverb: childishly।
+Word Formation|What is the adverb form of 'child'?|childishly|childhood|childish|childally|1|'child' — noun: childhood, verb: —, adjective: childish, adverb: childishly।
+Word Formation|What is the noun form of 'friend'?|friendship|befriend|friendly|friendism|1|'friend' — noun: friendship, verb: befriend, adjective: friendly, adverb: —।
+Word Formation|What is the verb form of 'friend'?|befriend|friendship|friendly|friendify|1|'friend' — noun: friendship, verb: befriend, adjective: friendly, adverb: —।
+Word Formation|What is the adjective form of 'friend'?|friendly|friendship|befriend|friendous|1|'friend' — noun: friendship, verb: befriend, adjective: friendly, adverb: —।
+Word Formation|What is the noun form of 'attract'?|attraction|attract|attractive|attractively|1|'attract' — noun: attraction, verb: attract, adjective: attractive, adverb: attractively।
+Word Formation|What is the adjective form of 'attract'?|attractive|attraction|attract|attractively|1|'attract' — noun: attraction, verb: attract, adjective: attractive, adverb: attractively।
+Word Formation|What is the adverb form of 'attract'?|attractively|attraction|attract|attractive|1|'attract' — noun: attraction, verb: attract, adjective: attractive, adverb: attractively।
+Word Formation|What is the noun form of 'act'?|action|act|active|actively|1|'act' — noun: action, verb: act, adjective: active, adverb: actively।
+Word Formation|What is the adjective form of 'act'?|active|action|act|actively|1|'act' — noun: action, verb: act, adjective: active, adverb: actively।
+Word Formation|What is the adverb form of 'act'?|actively|action|act|active|1|'act' — noun: action, verb: act, adjective: active, adverb: actively।
+Word Formation|What is the noun form of 'educate'?|education|educate|educational|educationally|1|'educate' — noun: education, verb: educate, adjective: educational, adverb: educationally।
+Word Formation|What is the adjective form of 'educate'?|educational|education|educate|educationally|1|'educate' — noun: education, verb: educate, adjective: educational, adverb: educationally।
+Word Formation|What is the adverb form of 'educate'?|educationally|education|educate|educational|1|'educate' — noun: education, verb: educate, adjective: educational, adverb: educationally।
+Word Formation|What is the noun form of 'inform'?|information|inform|informative|informatively|1|'inform' — noun: information, verb: inform, adjective: informative, adverb: informatively।
+Word Formation|What is the adjective form of 'inform'?|informative|information|inform|informatively|1|'inform' — noun: information, verb: inform, adjective: informative, adverb: informatively।
+Word Formation|What is the adverb form of 'inform'?|informatively|information|inform|informative|1|'inform' — noun: information, verb: inform, adjective: informative, adverb: informatively।
+Word Formation|What is the noun form of 'prosper'?|prosperity|prosper|prosperous|prosperously|1|'prosper' — noun: prosperity, verb: prosper, adjective: prosperous, adverb: prosperously।
+Word Formation|What is the adjective form of 'prosper'?|prosperous|prosperity|prosper|prosperously|1|'prosper' — noun: prosperity, verb: prosper, adjective: prosperous, adverb: prosperously।
+Word Formation|What is the adverb form of 'prosper'?|prosperously|prosperity|prosper|prosperous|1|'prosper' — noun: prosperity, verb: prosper, adjective: prosperous, adverb: prosperously।
+Word Formation|What is the noun form of 'humble'?|humility|humble|humbly|humbleism|1|'humble' — noun: humility, verb: humble, adjective: humble, adverb: humbly।
+Word Formation|What is the adverb form of 'humble'?|humbly|humility|humble|humbleally|1|'humble' — noun: humility, verb: humble, adjective: humble, adverb: humbly।
+Word Formation|What is the noun form of 'wise'?|wisdom|wise|wisely|wiseism|1|'wise' — noun: wisdom, verb: —, adjective: wise, adverb: wisely।
+Word Formation|What is the adverb form of 'wise'?|wisely|wisdom|wise|wiseally|1|'wise' — noun: wisdom, verb: —, adjective: wise, adverb: wisely।
+Word Formation|What is the noun form of 'free'?|freedom|free|freely|freeism|1|'free' — noun: freedom, verb: free, adjective: free, adverb: freely।
+Word Formation|What is the adverb form of 'free'?|freely|freedom|free|freeally|1|'free' — noun: freedom, verb: free, adjective: free, adverb: freely।
+Word Formation|What is the noun form of 'high'?|height|heighten|high|highly|1|'high' — noun: height, verb: heighten, adjective: high, adverb: highly।
+Word Formation|What is the verb form of 'high'?|heighten|height|high|highly|1|'high' — noun: height, verb: heighten, adjective: high, adverb: highly।
+Word Formation|What is the adverb form of 'high'?|highly|height|heighten|high|1|'high' — noun: height, verb: heighten, adjective: high, adverb: highly।
+Word Formation|What is the noun form of 'long'?|length|lengthen|long|longism|1|'long' — noun: length, verb: lengthen, adjective: long, adverb: —।
+Word Formation|What is the verb form of 'long'?|lengthen|length|long|longify|1|'long' — noun: length, verb: lengthen, adjective: long, adverb: —।
+Word Formation|What is the noun form of 'broad'?|breadth|broaden|broad|broadly|1|'broad' — noun: breadth, verb: broaden, adjective: broad, adverb: broadly।
+Word Formation|What is the verb form of 'broad'?|broaden|breadth|broad|broadly|1|'broad' — noun: breadth, verb: broaden, adjective: broad, adverb: broadly।
+Word Formation|What is the adverb form of 'broad'?|broadly|breadth|broaden|broad|1|'broad' — noun: breadth, verb: broaden, adjective: broad, adverb: broadly।
+Word Formation|What is the noun form of 'fertile'?|fertility|fertilise|fertile|fertileism|1|'fertile' — noun: fertility, verb: fertilise, adjective: fertile, adverb: —।
+Word Formation|What is the verb form of 'fertile'?|fertilise|fertility|fertile|fertileify|1|'fertile' — noun: fertility, verb: fertilise, adjective: fertile, adverb: —।
+Word Formation|What is the noun form of 'apply'?|application|apply|applicable|applyism|1|'apply' — noun: application, verb: apply, adjective: applicable, adverb: —।
+Word Formation|What is the adjective form of 'apply'?|applicable|application|apply|applyous|1|'apply' — noun: application, verb: apply, adjective: applicable, adverb: —।
+Word Formation|What is the noun form of 'compare'?|comparison|compare|comparative|comparatively|1|'compare' — noun: comparison, verb: compare, adjective: comparative, adverb: comparatively।
+Word Formation|What is the adjective form of 'compare'?|comparative|comparison|compare|comparatively|1|'compare' — noun: comparison, verb: compare, adjective: comparative, adverb: comparatively।
+Word Formation|What is the adverb form of 'compare'?|comparatively|comparison|compare|comparative|1|'compare' — noun: comparison, verb: compare, adjective: comparative, adverb: comparatively।
+Word Formation|What is the noun form of 'necessary'?|necessity|necessitate|necessary|necessarily|1|'necessary' — noun: necessity, verb: necessitate, adjective: necessary, adverb: necessarily।
+Word Formation|What is the verb form of 'necessary'?|necessitate|necessity|necessary|necessarily|1|'necessary' — noun: necessity, verb: necessitate, adjective: necessary, adverb: necessarily।
+Word Formation|What is the adverb form of 'necessary'?|necessarily|necessity|necessitate|necessary|1|'necessary' — noun: necessity, verb: necessitate, adjective: necessary, adverb: necessarily।
+Word Formation|What is the noun form of 'please'?|pleasure|please|pleasant|pleasantly|1|'please' — noun: pleasure, verb: please, adjective: pleasant, adverb: pleasantly।
+Word Formation|What is the adjective form of 'please'?|pleasant|pleasure|please|pleasantly|1|'please' — noun: pleasure, verb: please, adjective: pleasant, adverb: pleasantly।
+Word Formation|What is the adverb form of 'please'?|pleasantly|pleasure|please|pleasant|1|'please' — noun: pleasure, verb: please, adjective: pleasant, adverb: pleasantly।
+Word Formation|Which word is the correct negative (opposite) form of 'honest'?|dishonest|inhonest|ilhonest|nonhonest|1|'honest'-এর বিপরীত 'dishonest' (prefix 'dis-')।
+Word Formation|Which word is the correct negative (opposite) form of 'possible'?|impossible|irpossible|nonpossible|unpossible|1|'possible'-এর বিপরীত 'impossible' (prefix 'im-')।
+Word Formation|Which word is the correct negative (opposite) form of 'legal'?|illegal|mislegal|imlegal|dislegal|1|'legal'-এর বিপরীত 'illegal' (prefix 'il-')।
+Word Formation|Which word is the correct negative (opposite) form of 'regular'?|irregular|disregular|imregular|ilregular|1|'regular'-এর বিপরীত 'irregular' (prefix 'ir-')।
+Word Formation|Which word is the correct negative (opposite) form of 'happy'?|unhappy|dishappy|irhappy|imhappy|1|'happy'-এর বিপরীত 'unhappy' (prefix 'un-')।
+Word Formation|Which word is the correct negative (opposite) form of 'literate'?|illiterate|imliterate|misliterate|disliterate|1|'literate'-এর বিপরীত 'illiterate' (prefix 'il-')।
+Word Formation|Which word is the correct negative (opposite) form of 'patient'?|impatient|ilpatient|mispatient|inpatient|1|'patient'-এর বিপরীত 'impatient' (prefix 'im-')।
+Word Formation|Which word is the correct negative (opposite) form of 'responsible'?|irresponsible|disresponsible|imresponsible|nonresponsible|1|'responsible'-এর বিপরীত 'irresponsible' (prefix 'ir-')।
+Word Formation|Which word is the correct negative (opposite) form of 'like'?|dislike|inlike|mislike|nonlike|1|'like'-এর বিপরীত 'dislike' (prefix 'dis-')।
+Word Formation|Which word is the correct negative (opposite) form of 'agree'?|disagree|nonagree|ilagree|inagree|1|'agree'-এর বিপরীত 'disagree' (prefix 'dis-')।
+Word Formation|Which word is the correct negative (opposite) form of 'polite'?|impolite|dispolite|unpolite|inpolite|1|'polite'-এর বিপরীত 'impolite' (prefix 'im-')।
+Word Formation|Which word is the correct negative (opposite) form of 'logical'?|illogical|inlogical|nonlogical|irlogical|1|'logical'-এর বিপরীত 'illogical' (prefix 'il-')।
+Word Formation|Which word is the correct negative (opposite) form of 'mature'?|immature|inmature|unmature|nonmature|1|'mature'-এর বিপরীত 'immature' (prefix 'im-')।
+Word Formation|Which word is the correct negative (opposite) form of 'relevant'?|irrelevant|misrelevant|ilrelevant|disrelevant|1|'relevant'-এর বিপরীত 'irrelevant' (prefix 'ir-')।
+Word Formation|Which word is the correct negative (opposite) form of 'appear'?|disappear|inappear|misappear|nonappear|1|'appear'-এর বিপরীত 'disappear' (prefix 'dis-')।
+Word Formation|Which word is the correct negative (opposite) form of 'able'?|unable|misable|irable|inable|1|'able'-এর বিপরীত 'unable' (prefix 'un-')।
+Word Formation|Which word is the correct negative (opposite) form of 'known'?|unknown|nonknown|disknown|imknown|1|'known'-এর বিপরীত 'unknown' (prefix 'un-')।
+Word Formation|Which word is the correct negative (opposite) form of 'perfect'?|imperfect|ilperfect|misperfect|inperfect|1|'perfect'-এর বিপরীত 'imperfect' (prefix 'im-')।
+Word Formation|Which word is the correct negative (opposite) form of 'moral'?|immoral|mismoral|unmoral|ilmoral|1|'moral'-এর বিপরীত 'immoral' (prefix 'im-')।
+Word Formation|Which word is the correct negative (opposite) form of 'correct'?|incorrect|discorrect|ilcorrect|miscorrect|1|'correct'-এর বিপরীত 'incorrect' (prefix 'in-')।
+Word Formation|Which word is the correct negative (opposite) form of 'complete'?|incomplete|ilcomplete|miscomplete|discomplete|1|'complete'-এর বিপরীত 'incomplete' (prefix 'in-')।
+Word Formation|Which word is the correct negative (opposite) form of 'sense'?|nonsense|unsense|irsense|dissense|1|'sense'-এর বিপরীত 'nonsense' (prefix 'non-')।
+Word Formation|Which word is the correct negative (opposite) form of 'obey'?|disobey|nonobey|ilobey|inobey|1|'obey'-এর বিপরীত 'disobey' (prefix 'dis-')।
+Word Formation|Which word is the correct negative (opposite) form of 'fair'?|unfair|imfair|infair|disfair|1|'fair'-এর বিপরীত 'unfair' (prefix 'un-')।
+Word Formation|Which word is the correct negative (opposite) form of 'accurate'?|inaccurate|disaccurate|unaccurate|imaccurate|1|'accurate'-এর বিপরীত 'inaccurate' (prefix 'in-')।

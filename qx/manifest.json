@@ -1,5 +1,5 @@
 {
- "v": 23,
+ "v": 24,
  "files": [
   "jsol-1.json",
   "jsol-2.json",
@@ -42,15 +42,17 @@
   "nq-it.json",
   "nq-bl6.json",
   "nq-bl9.json",
-  "nq-bl9h.json"
+  "nq-bl9h.json",
+  "nq-eng9.json"
  ],
  "files5": [
   "jsol-oct-5.json",
   "qbj-5.json",
   "nq-bl6.json",
   "nq-bl9.json",
-  "nq-bl9h.json"
+  "nq-bl9h.json",
+  "nq-eng9.json"
  ],
  "note": "",
- "anote": "নতুন: বাংলা ব্যাকরণের ৭৭৯টি কঠিন প্রশ্ন (সন্ধি, সমাস, উপসর্গ, প্রত্যয়—বেমানান খোঁজা, i/ii/iii, ভুল জোড়া) + সমাসের ব্যাসবাক্যের প্রশ্ন হালনাগাদ"
+ "anote": "নতুন: নবম-দশম শ্রেণির English Grammar বই থেকে ২৪২৩টি প্রশ্ন (Noun, Pronoun, Adjective, Verb forms, Right form, Tense, SVA, Article, Modals, Infinitive/Gerund, Preposition, Group verbs, Sentence, Tag, Connectors, Conditionals, Voice, Narration, Word formation)"
 }

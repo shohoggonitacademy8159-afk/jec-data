@@ -1,0 +1,992 @@
+Noun|What is the plural form of 'child'?|children|childs|childrens|childes|1|'child'-এর বহুবচন 'children'।
+Noun|What is the plural form of 'man'?|men|mans|mens|manies|1|'man'-এর বহুবচন 'men'।
+Noun|What is the singular form of 'men'?|man|mans|mene|mane|1|'men' হলো 'man'-এর বহুবচন।
+Noun|What is the plural form of 'woman'?|women|womans|womens|womanies|1|'woman'-এর বহুবচন 'women'।
+Noun|What is the plural form of 'foot'?|feet|foots|feets|footies|1|'foot'-এর বহুবচন 'feet'।
+Noun|What is the singular form of 'feet'?|foot|foots|feete|foo|1|'feet' হলো 'foot'-এর বহুবচন।
+Noun|What is the plural form of 'tooth'?|teeth|tooths|teeths|toothies|1|'tooth'-এর বহুবচন 'teeth'।
+Noun|What is the singular form of 'teeth'?|tooth|tooths|teethe|toot|1|'teeth' হলো 'tooth'-এর বহুবচন।
+Noun|What is the plural form of 'goose'?|geese|gooses|geeses|gooseies|1|'goose'-এর বহুবচন 'geese'।
+Noun|What is the plural form of 'mouse'?|mice|mouses|mices|mouseies|1|'mouse'-এর বহুবচন 'mice'।
+Noun|What is the plural form of 'ox'?|oxen|oxes|oxs|oxenes|1|'ox'-এর বহুবচন 'oxen'।
+Noun|What is the singular form of 'oxen'?|ox|oxs|oxene|oxe|1|'oxen' হলো 'ox'-এর বহুবচন।
+Noun|What is the plural form of 'louse'?|lice|louses|lices|lousees|1|'louse'-এর বহুবচন 'lice'।
+Noun|What is the plural form of 'sheep'?|sheep|sheeps|sheepes|sheepies|1|'sheep'-এর বহুবচন 'sheep'।
+Noun|What is the plural form of 'deer'?|deer|deers|deeres|deeries|1|'deer'-এর বহুবচন 'deer'।
+Noun|What is the plural form of 'fish'?|fish|fishs|fishes|fishies|1|'fish'-এর বহুবচন 'fish'।
+Noun|What is the plural form of 'crisis'?|crises|crisises|crisiss|criseses|1|'crisis'-এর বহুবচন 'crises'।
+Noun|What is the plural form of 'analysis'?|analyses|analysises|analysiss|analysisies|1|'analysis'-এর বহুবচন 'analyses'।
+Noun|What is the plural form of 'thesis'?|theses|thesises|thesiss|theseses|1|'thesis'-এর বহুবচন 'theses'।
+Noun|What is the plural form of 'basis'?|bases|basises|basiss|baseses|1|'basis'-এর বহুবচন 'bases'।
+Noun|What is the plural form of 'hypothesis'?|hypotheses|hypothesises|hypothesiss|hypothesess|1|'hypothesis'-এর বহুবচন 'hypotheses'।
+Noun|What is the plural form of 'oasis'?|oases|oasises|oasiss|oasess|1|'oasis'-এর বহুবচন 'oases'।
+Noun|What is the singular form of 'oases'?|oasis|oasiss|oase|oasi|1|'oases' হলো 'oasis'-এর বহুবচন।
+Noun|What is the plural form of 'axis'?|axes|axises|axiss|axeses|1|'axis'-এর বহুবচন 'axes'।
+Noun|What is the plural form of 'phenomenon'?|phenomena|phenomenons|phenomenas|phenomenaes|1|'phenomenon'-এর বহুবচন 'phenomena'।
+Noun|What is the plural form of 'criterion'?|criteria|criterions|criterias|criterionies|1|'criterion'-এর বহুবচন 'criteria'।
+Noun|What is the singular form of 'criteria'?|criterion|criterions|criteriae|criterio|1|'criteria' হলো 'criterion'-এর বহুবচন।
+Noun|What is the plural form of 'datum'?|data|datums|datas|datumes|1|'datum'-এর বহুবচন 'data'।
+Noun|What is the plural form of 'medium'?|media|mediumes|mediums|mediumies|1|'medium'-এর বহুবচন 'media'।
+Noun|What is the singular form of 'media'?|medium|mediums|mediae|mediu|1|'media' হলো 'medium'-এর বহুবচন।
+Noun|What is the plural form of 'curriculum'?|curricula|curriculae|curriculumes|curriculums|1|'curriculum'-এর বহুবচন 'curricula'।
+Noun|What is the singular form of 'curricula'?|curriculum|curriculums|curriculae|curriculu|1|'curricula' হলো 'curriculum'-এর বহুবচন।
+Noun|What is the plural form of 'memorandum'?|memoranda|memorandae|memorandumies|memorandums|1|'memorandum'-এর বহুবচন 'memoranda'।
+Noun|What is the plural form of 'radius'?|radii|radiis|radiusies|radiies|1|'radius'-এর বহুবচন 'radii'।
+Noun|What is the plural form of 'stimulus'?|stimuli|stimuluses|stimulis|stimuluss|1|'stimulus'-এর বহুবচন 'stimuli'।
+Noun|What is the singular form of 'stimuli'?|stimulus|stimuluss|stimulie|stimulu|1|'stimuli' হলো 'stimulus'-এর বহুবচন।
+Noun|What is the plural form of 'alumnus'?|alumni|alumnuses|alumnis|alumnusies|1|'alumnus'-এর বহুবচন 'alumni'।
+Noun|What is the plural form of 'nucleus'?|nuclei|nucleuses|nucleis|nucleies|1|'nucleus'-এর বহুবচন 'nuclei'।
+Noun|What is the plural form of 'knife'?|knives|knifes|knivs|kniveses|1|'knife'-এর বহুবচন 'knives'।
+Noun|What is the singular form of 'knives'?|knife|knifes|knive|knif|1|'knives' হলো 'knife'-এর বহুবচন।
+Noun|What is the plural form of 'wife'?|wives|wifes|wivs|wiveses|1|'wife'-এর বহুবচন 'wives'।
+Noun|What is the singular form of 'wives'?|wife|wifes|wive|wif|1|'wives' হলো 'wife'-এর বহুবচন।
+Noun|What is the plural form of 'leaf'?|leaves|leafs|leafes|leafies|1|'leaf'-এর বহুবচন 'leaves'।
+Noun|What is the plural form of 'thief'?|thieves|thiefs|thiefes|thievess|1|'thief'-এর বহুবচন 'thieves'।
+Noun|What is the plural form of 'half'?|halves|halfs|halfes|halvess|1|'half'-এর বহুবচন 'halves'।
+Noun|What is the singular form of 'halves'?|half|halfs|halve|hal|1|'halves' হলো 'half'-এর বহুবচন।
+Noun|What is the plural form of 'wolf'?|wolves|wolfs|wolfes|wolveses|1|'wolf'-এর বহুবচন 'wolves'।
+Noun|What is the plural form of 'loaf'?|loaves|loafs|loafes|loaveses|1|'loaf'-এর বহুবচন 'loaves'।
+Noun|What is the plural form of 'shelf'?|shelves|shelfs|shelfes|shelfies|1|'shelf'-এর বহুবচন 'shelves'।
+Noun|What is the plural form of 'calf'?|calves|calfs|calfes|calfies|1|'calf'-এর বহুবচন 'calves'।
+Noun|What is the singular form of 'calves'?|calf|calfs|calve|cal|1|'calves' হলো 'calf'-এর বহুবচন।
+Noun|What is the plural form of 'life'?|lives|lifes|livs|livess|1|'life'-এর বহুবচন 'lives'।
+Noun|What is the plural form of 'roof'?|roofs|rooves|roofes|roofses|1|'roof'-এর বহুবচন 'roofs'।
+Noun|What is the plural form of 'chief'?|chiefs|chieves|chiefes|chiefies|1|'chief'-এর বহুবচন 'chiefs'।
+Noun|What is the plural form of 'proof'?|proofs|prooves|proofes|proofies|1|'proof'-এর বহুবচন 'proofs'।
+Noun|What is the plural form of 'belief'?|beliefs|beliefes|beliefses|beliefss|1|'belief'-এর বহুবচন 'beliefs'।
+Noun|What is the plural form of 'cliff'?|cliffs|clives|cliffes|cliffies|1|'cliff'-এর বহুবচন 'cliffs'।
+Noun|What is the plural form of 'safe'?|safes|safs|safees|safeies|1|'safe'-এর বহুবচন 'safes'।
+Noun|What is the plural form of 'hero'?|heroes|heros|heroies|heroeses|1|'hero'-এর বহুবচন 'heroes'।
+Noun|What is the plural form of 'potato'?|potatoes|potatos|potatoies|potatoess|1|'potato'-এর বহুবচন 'potatoes'।
+Noun|What is the singular form of 'potatoes'?|potato|potatos|potatoe|potat|1|'potatoes' হলো 'potato'-এর বহুবচন।
+Noun|What is the plural form of 'tomato'?|tomatoes|tomatos|tomatoies|tomatoeses|1|'tomato'-এর বহুবচন 'tomatoes'।
+Noun|What is the singular form of 'tomatoes'?|tomato|tomatos|tomatoe|tomat|1|'tomatoes' হলো 'tomato'-এর বহুবচন।
+Noun|What is the plural form of 'echo'?|echoes|echos|echoies|echoeses|1|'echo'-এর বহুবচন 'echoes'।
+Noun|What is the singular form of 'echoes'?|echo|echos|echoe|ech|1|'echoes' হলো 'echo'-এর বহুবচন।
+Noun|What is the plural form of 'photo'?|photos|photoes|photoies|photoses|1|'photo'-এর বহুবচন 'photos'।
+Noun|What is the plural form of 'piano'?|pianos|pianoes|pianoies|pianoses|1|'piano'-এর বহুবচন 'pianos'।
+Noun|What is the plural form of 'radio'?|radios|radioes|radioies|radioss|1|'radio'-এর বহুবচন 'radios'।
+Noun|What is the plural form of 'kilo'?|kilos|kiloes|kiloies|kiloses|1|'kilo'-এর বহুবচন 'kilos'।
+Noun|What is the plural form of 'studio'?|studios|studioes|studioies|studioss|1|'studio'-এর বহুবচন 'studios'।
+Noun|What is the plural form of 'baby'?|babies|babys|babyes|babiess|1|'baby'-এর বহুবচন 'babies'।
+Noun|What is the plural form of 'lady'?|ladies|ladys|ladyes|ladiess|1|'lady'-এর বহুবচন 'ladies'।
+Noun|What is the singular form of 'ladies'?|lady|ladys|ladie|lad|1|'ladies' হলো 'lady'-এর বহুবচন।
+Noun|What is the plural form of 'city'?|cities|citys|cityes|citieses|1|'city'-এর বহুবচন 'cities'।
+Noun|What is the singular form of 'cities'?|city|citys|citie|cit|1|'cities' হলো 'city'-এর বহুবচন।
+Noun|What is the plural form of 'story'?|stories|storys|storyes|storiess|1|'story'-এর বহুবচন 'stories'।
+Noun|What is the plural form of 'boy'?|boys|boies|boyes|boyies|1|'boy'-এর বহুবচন 'boys'।
+Noun|What is the plural form of 'day'?|days|daies|dayes|dayses|1|'day'-এর বহুবচন 'days'।
+Noun|What is the plural form of 'key'?|keys|keies|keyes|keyss|1|'key'-এর বহুবচন 'keys'।
+Noun|What is the plural form of 'toy'?|toys|toies|toyes|toyss|1|'toy'-এর বহুবচন 'toys'।
+Noun|What is the plural form of 'box'?|boxes|boxs|boxies|boxeses|1|'box'-এর বহুবচন 'boxes'।
+Noun|What is the plural form of 'church'?|churches|churchs|churchies|churchess|1|'church'-এর বহুবচন 'churches'।
+Noun|What is the plural form of 'bus'?|buses|buss|busies|busess|1|'bus'-এর বহুবচন 'buses'।
+Noun|What is the plural form of 'glass'?|glasses|glasss|glassies|glasseses|1|'glass'-এর বহুবচন 'glasses'।
+Noun|What is the singular form of 'glasses'?|glass|glasss|glasse|glas|1|'glasses' হলো 'glass'-এর বহুবচন।
+Noun|What is the plural form of 'brush'?|brushes|brushs|brushies|brusheses|1|'brush'-এর বহুবচন 'brushes'।
+Noun|What is the singular form of 'brushes'?|brush|brushs|brushe|brus|1|'brushes' হলো 'brush'-এর বহুবচন।
+Noun|What is the plural form of 'son-in-law'?|sons-in-law|son-in-laws|sons-in-laws|son-in-lawes|1|'son-in-law'-এর বহুবচন 'sons-in-law'।
+Noun|What is the plural form of 'passer-by'?|passers-by|passer-bys|passers-bys|passers-byes|1|'passer-by'-এর বহুবচন 'passers-by'।
+Noun|What is the plural form of 'commander-in-chief'?|commanders-in-chief|commander-in-chiefs|commanders-in-chiefs|commander-in-chiefes|1|'commander-in-chief'-এর বহুবচন 'commanders-in-chief'।
+Noun|What is the singular form of 'commanders-in-chief'?|commander-in-chief|commander-in-chiefs|commanders-in-chiefe|commander-in-chie|1|'commanders-in-chief' হলো 'commander-in-chief'-এর বহুবচন।
+Noun|What is the plural form of 'mother-in-law'?|mothers-in-law|mother-in-laws|mothers-in-laws|mother-in-lawies|1|'mother-in-law'-এর বহুবচন 'mothers-in-law'।
+Noun|What is the plural form of 'man-servant'?|men-servants|man-servants|men-servant|man-servanties|1|'man-servant'-এর বহুবচন 'men-servants'।
+Noun|What is the singular form of 'men-servants'?|man-servant|man-servants|men-servant|man-servan|1|'men-servants' হলো 'man-servant'-এর বহুবচন।
+Noun|What is the plural form of 'woman-doctor'?|women-doctors|woman-doctors|women-doctor|women-doctorses|1|'woman-doctor'-এর বহুবচন 'women-doctors'।
+Noun|What is the plural form of 'spoonful'?|spoonfuls|spoonsful|spoonfulies|spoonfulses|1|'spoonful'-এর বহুবচন 'spoonfuls'।
+Noun|What is the plural form of 'handful'?|handfuls|handsful|handfulls|handfulss|1|'handful'-এর বহুবচন 'handfuls'।
+Noun|What is the feminine gender of 'actor'?|actress|authoress|she-goat|aunt|1|'actor' (পুংলিঙ্গ) — 'actress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'author'?|authoress|empress|authora|goddess|1|'author' (পুংলিঙ্গ) — 'authoress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'bachelor'?|spinster|duck|authoress|countess|1|'bachelor' (পুংলিঙ্গ) — 'spinster' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'bridegroom'?|bride|widow|goose|tigress|1|'bridegroom' (পুংলিঙ্গ) — 'bride' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'bull'?|cow|wife|duck|heroine|1|'bull' (পুংলিঙ্গ) — 'cow' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'cock'?|hen|empress|she-goat|witch|1|'cock' (পুংলিঙ্গ) — 'hen' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'count'?|countess|widow|poetess|daughter|1|'count' (পুংলিঙ্গ) — 'countess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'drake'?|duck|peahen|drakea|signora|1|'drake' (পুংলিঙ্গ) — 'duck' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'duke'?|duchess|stewardess|nun|czarina|1|'duke' (পুংলিঙ্গ) — 'duchess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'emperor'?|empress|countess|wife|madam|1|'emperor' (পুংলিঙ্গ) — 'empress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'father-in-law'?|mother-in-law|vixen|queen|father-in-lawess|1|'father-in-law' (পুংলিঙ্গ) — 'mother-in-law' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'fox'?|vixen|czarina|mare|signora|1|'fox' (পুংলিঙ্গ) — 'vixen' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'gentleman'?|lady|queen|heroine|spinster|1|'gentleman' (পুংলিঙ্গ) — 'lady' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'god'?|goddess|tigress|bride|signora|1|'god' (পুংলিঙ্গ) — 'goddess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'heir'?|heiress|spinster|czarina|actress|1|'heir' (পুংলিঙ্গ) — 'heiress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'hero'?|heroine|countess|lady|waitress|1|'hero' (পুংলিঙ্গ) — 'heroine' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'horse'?|mare|widow|goddess|daughter|1|'horse' (পুংলিঙ্গ) — 'mare' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'host'?|hostess|tigress|lass|poetess|1|'host' (পুংলিঙ্গ) — 'hostess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'husband'?|wife|husbandess|stewardess|czarina|1|'husband' (পুংলিঙ্গ) — 'wife' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'king'?|queen|actress|waitress|empress|1|'king' (পুংলিঙ্গ) — 'queen' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'lad'?|lass|countess|czarina|hind|1|'lad' (পুংলিঙ্গ) — 'lass' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'landlord'?|landlady|duck|spinster|goose|1|'landlord' (পুংলিঙ্গ) — 'landlady' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'lion'?|lioness|nun|duchess|milkmaid|1|'lion' (পুংলিঙ্গ) — 'lioness' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'lord'?|lady|poetess|lioness|hen|1|'lord' (পুংলিঙ্গ) — 'lady' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'manager'?|manageress|widow|signora|spinster|1|'manager' (পুংলিঙ্গ) — 'manageress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'master'?|mistress|ewe|vixen|empress|1|'master' (পুংলিঙ্গ) — 'mistress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'monk'?|nun|mare|niece|waitress|1|'monk' (পুংলিঙ্গ) — 'nun' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'nephew'?|niece|priestess|mare|peahen|1|'nephew' (পুংলিঙ্গ) — 'niece' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'poet'?|poetess|poetine|waitress|hen|1|'poet' (পুংলিঙ্গ) — 'poetess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'priest'?|priestess|vixen|countess|queen|1|'priest' (পুংলিঙ্গ) — 'priestess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'prince'?|princess|princea|heiress|mistress|1|'prince' (পুংলিঙ্গ) — 'princess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'sir'?|madam|princess|stewardess|priestess|1|'sir' (পুংলিঙ্গ) — 'madam' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'son'?|daughter|witch|signora|niece|1|'son' (পুংলিঙ্গ) — 'daughter' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'stag'?|hind|poetess|lass|waitress|1|'stag' (পুংলিঙ্গ) — 'hind' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'steward'?|stewardess|mare|actress|manageress|1|'steward' (পুংলিঙ্গ) — 'stewardess' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'tiger'?|tigress|goddess|tigera|hostess|1|'tiger' (পুংলিঙ্গ) — 'tigress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'uncle'?|aunt|widow|tigress|mother-in-law|1|'uncle' (পুংলিঙ্গ) — 'aunt' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'waiter'?|waitress|hind|goose|hen|1|'waiter' (পুংলিঙ্গ) — 'waitress' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'widower'?|widow|widowera|lass|countess|1|'widower' (পুংলিঙ্গ) — 'widow' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'wizard'?|witch|wizardine|poetess|mother-in-law|1|'wizard' (পুংলিঙ্গ) — 'witch' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'ram'?|ewe|rama|wife|hind|1|'ram' (পুংলিঙ্গ) — 'ewe' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'gander'?|goose|cow|spinster|niece|1|'gander' (পুংলিঙ্গ) — 'goose' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'peacock'?|peahen|cow|signora|wife|1|'peacock' (পুংলিঙ্গ) — 'peahen' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'he-goat'?|she-goat|duck|queen|authoress|1|'he-goat' (পুংলিঙ্গ) — 'she-goat' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'milkman'?|milkmaid|czarina|waitress|mother-in-law|1|'milkman' (পুংলিঙ্গ) — 'milkmaid' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'sultan'?|sultana|duchess|widow|manageress|1|'sultan' (পুংলিঙ্গ) — 'sultana' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'czar'?|czarina|mistress|authoress|empress|1|'czar' (পুংলিঙ্গ) — 'czarina' (স্ত্রীলিঙ্গ)।
+Noun|What is the feminine gender of 'signor'?|signora|stewardess|authoress|hind|1|'signor' (পুংলিঙ্গ) — 'signora' (স্ত্রীলিঙ্গ)।
+Noun|What is the masculine gender of 'empress'?|emperor|tiger|czar|milkman|1|'empress'-এর পুংলিঙ্গ 'emperor'।
+Noun|What is the masculine gender of 'mare'?|horse|czar|prince|steward|1|'mare'-এর পুংলিঙ্গ 'horse'।
+Noun|What is the masculine gender of 'heroine'?|hero|god|ram|drake|1|'heroine'-এর পুংলিঙ্গ 'hero'।
+Noun|What is the masculine gender of 'mother-in-law'?|father-in-law|wizard|master|priest|1|'mother-in-law'-এর পুংলিঙ্গ 'father-in-law'।
+Noun|What is the masculine gender of 'milkmaid'?|milkman|manager|king|lad|1|'milkmaid'-এর পুংলিঙ্গ 'milkman'।
+Noun|What is the masculine gender of 'princess'?|prince|horse|tiger|landlord|1|'princess'-এর পুংলিঙ্গ 'prince'।
+Noun|What is the masculine gender of 'niece'?|nephew|husband|son|ram|1|'niece'-এর পুংলিঙ্গ 'nephew'।
+Noun|What is the masculine gender of 'cow'?|bull|emperor|lion|prince|1|'cow'-এর পুংলিঙ্গ 'bull'।
+Noun|What is the masculine gender of 'landlady'?|landlord|uncle|wizard|lord|1|'landlady'-এর পুংলিঙ্গ 'landlord'।
+Noun|What is the masculine gender of 'lady'?|lord|bridegroom|gander|host|1|'lady'-এর পুংলিঙ্গ 'lord'।
+Noun|What is the masculine gender of 'lioness'?|lion|uncle|bull|bachelor|1|'lioness'-এর পুংলিঙ্গ 'lion'।
+Noun|What is the masculine gender of 'hostess'?|host|he-goat|monk|signor|1|'hostess'-এর পুংলিঙ্গ 'host'।
+Noun|What is the masculine gender of 'witch'?|wizard|author|tiger|prince|1|'witch'-এর পুংলিঙ্গ 'wizard'।
+Noun|What is the masculine gender of 'wife'?|husband|lad|czar|sultan|1|'wife'-এর পুংলিঙ্গ 'husband'।
+Noun|What is the masculine gender of 'actress'?|actor|sultan|bachelor|poet|1|'actress'-এর পুংলিঙ্গ 'actor'।
+Noun|What is the masculine gender of 'peahen'?|peacock|actor|father-in-law|heir|1|'peahen'-এর পুংলিঙ্গ 'peacock'।
+Noun|What is the masculine gender of 'czarina'?|czar|bull|lord|duke|1|'czarina'-এর পুংলিঙ্গ 'czar'।
+Noun|What is the masculine gender of 'daughter'?|son|stag|tiger|poet|1|'daughter'-এর পুংলিঙ্গ 'son'।
+Noun|What is the masculine gender of 'goose'?|gander|prince|husband|fox|1|'goose'-এর পুংলিঙ্গ 'gander'।
+Noun|What is the masculine gender of 'goddess'?|god|author|count|milkman|1|'goddess'-এর পুংলিঙ্গ 'god'।
+Noun|What is the masculine gender of 'countess'?|count|gander|husband|heir|1|'countess'-এর পুংলিঙ্গ 'count'।
+Noun|What is the masculine gender of 'queen'?|king|czar|uncle|sir|1|'queen'-এর পুংলিঙ্গ 'king'।
+Noun|What is the masculine gender of 'sultana'?|sultan|stag|he-goat|host|1|'sultana'-এর পুংলিঙ্গ 'sultan'।
+Noun|What is the masculine gender of 'mistress'?|master|cock|bull|wizard|1|'mistress'-এর পুংলিঙ্গ 'master'।
+Noun|What is the masculine gender of 'authoress'?|author|god|emperor|bridegroom|1|'authoress'-এর পুংলিঙ্গ 'author'।
+Noun|Which of the following is a common gender noun?|teacher|heroine|lady|tree|1|'teacher' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|child|actor|heiress|stone|1|'child' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|student|hen|son|book|1|'student' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|doctor|milkman|drake|bag|1|'doctor' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|cousin|landlady|waitress|chair|1|'cousin' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|friend|lass|master|house|1|'friend' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|parent|empress|god|tree|1|'parent' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|baby|cow|goddess|chair|1|'baby' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|person|poet|gentleman|house|1|'person' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|servant|goose|uncle|book|1|'servant' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|enemy|actor|signor|stone|1|'enemy' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|pupil|hind|peacock|tree|1|'pupil' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|neighbour|priest|spinster|chair|1|'neighbour' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|orphan|poet|cock|road|1|'orphan' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|relative|niece|signora|road|1|'relative' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a common gender noun?|singer|widower|nun|pen|1|'singer' দিয়ে পুরুষ বা নারী উভয়কে বোঝায়, তাই এটি common gender।
+Noun|Which of the following is a neuter gender noun?|book|husband|mother-in-law|person|1|'book' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|table|master|gentleman|baby|1|'table' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|chair|lord|daughter|person|1|'chair' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|pen|empress|bride|parent|1|'pen' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|house|princess|god|doctor|1|'house' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|tree|wife|father-in-law|parent|1|'tree' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|river|prince|sultana|enemy|1|'river' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|stone|spinster|duck|person|1|'stone' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|bag|ram|waiter|orphan|1|'bag' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|window|lad|husband|servant|1|'window' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|road|daughter|landlady|enemy|1|'road' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is a neuter gender noun?|clock|sir|duchess|doctor|1|'clock' জড়বস্তু, তাই neuter gender।
+Noun|Which of the following is an uncountable noun?|information|idea|cup|student|1|'information' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|furniture|pen|tree|bottle|1|'furniture' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|advice|flower|lesson|cup|1|'advice' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|luggage|pen|cup|letter|1|'luggage' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|baggage|student|tree|river|1|'baggage' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|news|letter|cup|chair|1|'news' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|scenery|letter|river|apple|1|'scenery' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|equipment|shoe|letter|bag|1|'equipment' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|knowledge|coin|house|flower|1|'knowledge' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|machinery|tree|apple|pen|1|'machinery' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|poetry|apple|table|egg|1|'poetry' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|traffic|bottle|bag|tree|1|'traffic' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|homework|bag|chair|flower|1|'homework' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|jewellery|tree|letter|bag|1|'jewellery' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|rice|flower|student|river|1|'rice' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|water|cup|egg|book|1|'water' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|milk|flower|egg|river|1|'milk' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|honesty|house|book|cup|1|'honesty' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|happiness|coin|apple|house|1|'happiness' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|weather|cup|apple|tree|1|'weather' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|money|bottle|car|egg|1|'money' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|evidence|student|table|letter|1|'evidence' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|research|apple|car|bag|1|'research' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|progress|apple|shoe|tree|1|'progress' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|bread|table|flower|bottle|1|'bread' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|sugar|table|egg|coin|1|'sugar' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|oil|house|book|tree|1|'oil' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|gold|letter|book|table|1|'gold' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|music|cup|house|tree|1|'music' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is an uncountable noun?|courage|river|chair|flower|1|'courage' গণনা করা যায় না (uncountable), তাই সাধারণত এর বহুবচন বা আগে a/an বসে না।
+Noun|Which of the following is a countable noun?|chair|homework|equipment|evidence|1|'chair' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|apple|sugar|research|oil|1|'apple' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|book|progress|poetry|luggage|1|'book' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|tree|traffic|jewellery|furniture|1|'tree' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|student|knowledge|traffic|poetry|1|'student' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|car|advice|homework|oil|1|'car' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|idea|luggage|scenery|furniture|1|'idea' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|pen|traffic|music|research|1|'pen' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|house|research|machinery|traffic|1|'house' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|river|weather|milk|machinery|1|'river' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|bottle|courage|music|machinery|1|'bottle' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|letter|money|sugar|gold|1|'letter' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|egg|money|sugar|progress|1|'egg' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|cup|evidence|courage|machinery|1|'cup' গণনা করা যায় (countable)।
+Noun|Which of the following is a countable noun?|bag|scenery|information|progress|1|'bag' গণনা করা যায় (countable)।
+Noun|Which is correct?|some information|a information|an informations|many informations|1|'information' uncountable, তাই a/an বা -s বসে না; 'some information' সঠিক।
+Noun|Which is correct?|some furniture|a furniture|a furnitures|many furnitures|1|'furniture' uncountable, তাই a/an বা -s বসে না; 'some furniture' সঠিক।
+Noun|Which is correct?|some advice|a advice|an advices|many advices|1|'advice' uncountable, তাই a/an বা -s বসে না; 'some advice' সঠিক।
+Noun|Which is correct?|some luggage|a luggage|a luggages|many luggages|1|'luggage' uncountable, তাই a/an বা -s বসে না; 'some luggage' সঠিক।
+Noun|Which is correct?|some scenery|a scenery|a scenerys|many scenerys|1|'scenery' uncountable, তাই a/an বা -s বসে না; 'some scenery' সঠিক।
+Noun|Which is correct?|some equipment|a equipment|an equipments|many equipments|1|'equipment' uncountable, তাই a/an বা -s বসে না; 'some equipment' সঠিক।
+Noun|Which is correct?|some machinery|a machinery|a machinerys|many machinerys|1|'machinery' uncountable, তাই a/an বা -s বসে না; 'some machinery' সঠিক।
+Noun|Which is correct?|some poetry|a poetry|a poetrys|many poetrys|1|'poetry' uncountable, তাই a/an বা -s বসে না; 'some poetry' সঠিক।
+Noun|Which is correct?|some homework|a homework|a homeworks|many homeworks|1|'homework' uncountable, তাই a/an বা -s বসে না; 'some homework' সঠিক।
+Noun|Which is correct?|some jewellery|a jewellery|a jewellerys|many jewellerys|1|'jewellery' uncountable, তাই a/an বা -s বসে না; 'some jewellery' সঠিক।
+Noun|Which is correct?|some baggage|a baggage|a baggages|many baggages|1|'baggage' uncountable, তাই a/an বা -s বসে না; 'some baggage' সঠিক।
+Noun|Which is correct?|some knowledge|a knowledge|a knowledges|many knowledges|1|'knowledge' uncountable, তাই a/an বা -s বসে না; 'some knowledge' সঠিক।
+Noun|Fill in the blank with a suitable collective noun: a ___ of cattle|herd|galaxy|pride|flight|1|a herd of cattle — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of bees|swarm|shoal|galaxy|flight|1|a swarm of bees — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of sheep|flock|quiver|galaxy|pride|1|a flock of sheep — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of fish|shoal|pride|range|flight|1|a shoal of fish — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of wolves|pack|galaxy|gang|board|1|a pack of wolves — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of lions|pride|herd|board|gang|1|a pride of lions — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of ships|fleet|choir|mob|quiver|1|a fleet of ships — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of soldiers|troop|swarm|herd|flight|1|a troop of soldiers — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of stars|galaxy|board|troop|range|1|a galaxy of stars — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of grapes|bunch|range|bouquet|shoal|1|a bunch of grapes — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of keys|bunch|troop|flock|choir|1|a bunch of keys — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of flowers|bouquet|range|bench|litter|1|a bouquet of flowers — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of thieves|gang|bench|flight|flock|1|a gang of thieves — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of players|team|board|fleet|bench|1|a team of players — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of singers|choir|shoal|herd|litter|1|a choir of singers — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of judges|bench|flight|bouquet|galaxy|1|a bench of judges — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of mountains|range|pride|quiver|bouquet|1|a range of mountains — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of islands|group|pride|flock|range|1|a group of islands — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of books|library|troop|herd|mob|1|a library of books — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of cards|pack|gang|pride|fleet|1|a pack of cards — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of birds|flock|herd|galaxy|shoal|1|a flock of birds — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of people|crowd|litter|choir|quiver|1|a crowd of people — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of ants|colony|herd|board|gang|1|a colony of ants — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of puppies|litter|quiver|choir|pride|1|a litter of puppies — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of arrows|quiver|library|litter|swarm|1|a quiver of arrows — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of directors|board|bench|swarm|herd|1|a board of directors — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of elephants|herd|flock|flight|litter|1|a herd of elephants — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of locusts|swarm|gang|range|flight|1|a swarm of locusts — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of stairs|flight|flock|fleet|troop|1|a flight of stairs — collective noun।
+Noun|Fill in the blank with a suitable collective noun: a ___ of rioters|mob|flock|pride|shoal|1|a mob of rioters — collective noun।
+Noun|What kind of noun is 'Dhaka'?|Proper noun|Material noun|Common noun|Abstract noun|1|'Dhaka' একটি Proper noun।
+Noun|What kind of noun is 'Rabindranath'?|Proper noun|Material noun|Collective noun|Common noun|1|'Rabindranath' একটি Proper noun।
+Noun|What kind of noun is 'the Padma'?|Proper noun|Material noun|Abstract noun|Collective noun|1|'the Padma' একটি Proper noun।
+Noun|What kind of noun is 'Bangladesh'?|Proper noun|Common noun|Abstract noun|Material noun|1|'Bangladesh' একটি Proper noun।
+Noun|What kind of noun is 'Friday'?|Proper noun|Collective noun|Common noun|Abstract noun|1|'Friday' একটি Proper noun।
+Noun|What kind of noun is 'boy'?|Common noun|Material noun|Abstract noun|Collective noun|1|'boy' একটি Common noun।
+Noun|What kind of noun is 'city'?|Common noun|Abstract noun|Proper noun|Material noun|1|'city' একটি Common noun।
+Noun|What kind of noun is 'river'?|Common noun|Material noun|Collective noun|Abstract noun|1|'river' একটি Common noun।
+Noun|What kind of noun is 'teacher'?|Common noun|Collective noun|Abstract noun|Proper noun|1|'teacher' একটি Common noun।
+Noun|What kind of noun is 'team'?|Collective noun|Abstract noun|Common noun|Material noun|1|'team' একটি Collective noun।
+Noun|What kind of noun is 'class'?|Collective noun|Material noun|Abstract noun|Common noun|1|'class' একটি Collective noun।
+Noun|What kind of noun is 'army'?|Collective noun|Common noun|Abstract noun|Proper noun|1|'army' একটি Collective noun।
+Noun|What kind of noun is 'committee'?|Collective noun|Abstract noun|Proper noun|Material noun|1|'committee' একটি Collective noun।
+Noun|What kind of noun is 'family'?|Collective noun|Proper noun|Abstract noun|Material noun|1|'family' একটি Collective noun।
+Noun|What kind of noun is 'gold'?|Material noun|Collective noun|Abstract noun|Common noun|1|'gold' একটি Material noun।
+Noun|What kind of noun is 'water'?|Material noun|Collective noun|Proper noun|Abstract noun|1|'water' একটি Material noun।
+Noun|What kind of noun is 'iron'?|Material noun|Abstract noun|Proper noun|Collective noun|1|'iron' একটি Material noun।
+Noun|What kind of noun is 'cotton'?|Material noun|Common noun|Abstract noun|Collective noun|1|'cotton' একটি Material noun।
+Noun|What kind of noun is 'silver'?|Material noun|Abstract noun|Proper noun|Collective noun|1|'silver' একটি Material noun।
+Noun|What kind of noun is 'honesty'?|Abstract noun|Common noun|Material noun|Proper noun|1|'honesty' একটি Abstract noun।
+Noun|What kind of noun is 'childhood'?|Abstract noun|Common noun|Material noun|Collective noun|1|'childhood' একটি Abstract noun।
+Noun|What kind of noun is 'kindness'?|Abstract noun|Common noun|Collective noun|Material noun|1|'kindness' একটি Abstract noun।
+Noun|What kind of noun is 'freedom'?|Abstract noun|Common noun|Proper noun|Material noun|1|'freedom' একটি Abstract noun।
+Noun|What kind of noun is 'wisdom'?|Abstract noun|Collective noun|Material noun|Proper noun|1|'wisdom' একটি Abstract noun।
+Noun|What kind of noun is 'beauty'?|Abstract noun|Material noun|Proper noun|Common noun|1|'beauty' একটি Abstract noun।
+Noun|What kind of noun is 'youth'?|Abstract noun|Material noun|Proper noun|Collective noun|1|'youth' একটি Abstract noun।
+Noun|What kind of noun is 'happiness'?|Abstract noun|Common noun|Material noun|Proper noun|1|'happiness' একটি Abstract noun।
+Noun|What is the abstract noun form of 'child'?|childhood|length|flight|childness|1|'child' → 'childhood' (abstract noun)।
+Noun|What is the abstract noun form of 'wise'?|wisdom|depth|pleasure|wiseness|1|'wise' → 'wisdom' (abstract noun)।
+Noun|What is the abstract noun form of 'brave'?|bravery|depth|height|braveness|1|'brave' → 'bravery' (abstract noun)।
+Noun|What is the abstract noun form of 'free'?|freedom|honesty|flight|freeness|1|'free' → 'freedom' (abstract noun)।
+Noun|What is the abstract noun form of 'young'?|youth|poverty|sight|youngness|1|'young' → 'youth' (abstract noun)।
+Noun|What is the abstract noun form of 'true'?|truth|kingdom|thought|trueness|1|'true' → 'truth' (abstract noun)।
+Noun|What is the abstract noun form of 'poor'?|poverty|kingdom|wisdom|poorness|1|'poor' → 'poverty' (abstract noun)।
+Noun|What is the abstract noun form of 'long'?|length|youth|flight|longness|1|'long' → 'length' (abstract noun)।
+Noun|What is the abstract noun form of 'strong'?|strength|death|movement|strongness|1|'strong' → 'strength' (abstract noun)।
+Noun|What is the abstract noun form of 'high'?|height|truth|heroism|highness|1|'high' → 'height' (abstract noun)।
+Noun|What is the abstract noun form of 'deep'?|depth|kingdom|belief|deepness|1|'deep' → 'depth' (abstract noun)।
+Noun|What is the abstract noun form of 'wide'?|width|pleasure|service|wideness|1|'wide' → 'width' (abstract noun)।
+Noun|What is the abstract noun form of 'friend'?|friendship|heroism|depth|friendness|1|'friend' → 'friendship' (abstract noun)।
+Noun|What is the abstract noun form of 'king'?|kingdom|poverty|sight|kingness|1|'king' → 'kingdom' (abstract noun)।
+Noun|What is the abstract noun form of 'slave'?|slavery|strength|ability|slaveness|1|'slave' → 'slavery' (abstract noun)।
+Noun|What is the abstract noun form of 'hero'?|heroism|childhood|width|heroness|1|'hero' → 'heroism' (abstract noun)।
+Noun|What is the abstract noun form of 'honest'?|honesty|thought|width|honestness|1|'honest' → 'honesty' (abstract noun)।
+Noun|What is the abstract noun form of 'kind'?|kindness|death|childhood|kindment|1|'kind' → 'kindness' (abstract noun)।
+Noun|What is the abstract noun form of 'able'?|ability|movement|height|ableness|1|'able' → 'ability' (abstract noun)।
+Noun|What is the abstract noun form of 'decide'?|decision|height|freedom|decideness|1|'decide' → 'decision' (abstract noun)।
+Noun|What is the abstract noun form of 'die'?|death|growth|height|dieness|1|'die' → 'death' (abstract noun)।
+Noun|What is the abstract noun form of 'grow'?|growth|flight|heroism|growness|1|'grow' → 'growth' (abstract noun)।
+Noun|What is the abstract noun form of 'think'?|thought|kingdom|friendship|thinkness|1|'think' → 'thought' (abstract noun)।
+Noun|What is the abstract noun form of 'serve'?|service|wisdom|friendship|serveness|1|'serve' → 'service' (abstract noun)।
+Noun|What is the abstract noun form of 'believe'?|belief|choice|childhood|believeness|1|'believe' → 'belief' (abstract noun)।
+Noun|What is the abstract noun form of 'choose'?|choice|slavery|belief|chooseness|1|'choose' → 'choice' (abstract noun)।
+Noun|What is the abstract noun form of 'please'?|pleasure|depth|strength|pleaseness|1|'please' → 'pleasure' (abstract noun)।
+Noun|What is the abstract noun form of 'fly'?|flight|freedom|service|flyness|1|'fly' → 'flight' (abstract noun)।
+Noun|What is the abstract noun form of 'see'?|sight|wisdom|decision|seeness|1|'see' → 'sight' (abstract noun)।
+Noun|What is the abstract noun form of 'move'?|movement|kingdom|freedom|moveness|1|'move' → 'movement' (abstract noun)।
+Noun|Choose the correct possessive form of 'the book of Rahim':|Rahim's book|Rahims' book|Rahims book|Rahim book's|1|সঠিক possessive রূপ: Rahim's book।
+Noun|Choose the correct possessive form of 'the toys of the children':|the children's toys|the childrens' toys|the childrens toys|the children toys's|1|সঠিক possessive রূপ: the children's toys।
+Noun|Choose the correct possessive form of 'the hostel of the girls':|the girls' hostel|the girl's hostel|the girls hostel|the girls's hostel|1|সঠিক possessive রূপ: the girls' hostel।
+Noun|Choose the correct possessive form of 'the tail of the cat':|the cat's tail|the cats' tail|the cats tail|the cat tail's|1|সঠিক possessive রূপ: the cat's tail।
+Noun|Choose the correct possessive form of 'the house of my brother-in-law':|my brother-in-law's house|my brother-in-laws' house|my brother-in-laws house|my brother-in-law house's|1|সঠিক possessive রূপ: my brother-in-law's house।
+Noun|Choose the correct possessive form of 'the caps of the boys':|the boys' caps|the boy's caps|the boys caps|the boys's caps|1|সঠিক possessive রূপ: the boys' caps।
+Noun|Choose the correct possessive form of 'the shop of Karim and Rahim (one shop)':|Karim and Rahim's shop|Karim and Rahims' shop|Karim and Rahims shop|Karim and Rahim shop's|1|সঠিক possessive রূপ: Karim and Rahim's shop।
+Noun|Choose the correct possessive form of 'the cars of men':|men's cars|mens' cars|mens cars|men cars's|1|সঠিক possessive রূপ: men's cars।
+Noun|Choose the correct possessive form of 'the poems of Keats':|Keats's poems|Keatss' poems|Keatss poems|Keats poems's|1|সঠিক possessive রূপ: Keats's poems।
+Noun|Choose the correct possessive form of 'the room of the ladies':|the ladies' room|the ladie's room|the ladies room|the ladies's room|1|সঠিক possessive রূপ: the ladies' room।
+Pronoun|I hurt ___ while working.|myself|ourselves|themselves|meself|1|কর্তা 'I' নিজের ওপর কাজ করলে reflexive 'myself' বসে।
+Pronoun|I cut ___ while working.|myself|yourself|herself|meself|1|কর্তা 'I' নিজের ওপর কাজ করলে reflexive 'myself' বসে।
+Pronoun|I enjoyed ___ at the party.|myself|themselves|ourselves|meself|1|কর্তা 'I' নিজের ওপর কাজ করলে reflexive 'myself' বসে।
+Pronoun|I introduced ___ to the guests.|myself|themselves|himself|meself|1|কর্তা 'I' নিজের ওপর কাজ করলে reflexive 'myself' বসে।
+Pronoun|I blamed ___ for the mistake.|myself|ourselves|yourself|meself|1|কর্তা 'I' নিজের ওপর কাজ করলে reflexive 'myself' বসে।
+Pronoun|This pen is not yours. It is ___ (belongs to me).|mine|my|me|I|1|Noun ছাড়া বসলে possessive pronoun 'mine' বসে; 'my' (possessive adjective) এর পরে noun লাগে।
+Pronoun|Rina and ___ went to the market. (use the correct form of 'I')|I|me|my|mine|1|কর্তার স্থানে subjective form 'I' বসে।
+Pronoun|The teacher praised ___ and Rina. (use the correct form of 'I')|me|I|my|mine|1|কর্মের স্থানে objective form 'me' বসে।
+Pronoun|We hurt ___ while working.|ourselves|myself|itself|ourself|1|কর্তা 'we' নিজের ওপর কাজ করলে reflexive 'ourselves' বসে।
+Pronoun|We cut ___ while working.|ourselves|herself|itself|ourself|1|কর্তা 'we' নিজের ওপর কাজ করলে reflexive 'ourselves' বসে।
+Pronoun|We enjoyed ___ at the party.|ourselves|itself|herself|ourself|1|কর্তা 'we' নিজের ওপর কাজ করলে reflexive 'ourselves' বসে।
+Pronoun|We introduced ___ to the guests.|ourselves|himself|itself|ourself|1|কর্তা 'we' নিজের ওপর কাজ করলে reflexive 'ourselves' বসে।
+Pronoun|We blamed ___ for the mistake.|ourselves|herself|himself|ourself|1|কর্তা 'we' নিজের ওপর কাজ করলে reflexive 'ourselves' বসে।
+Pronoun|This pen is not yours. It is ___ (belongs to us).|ours|our|us|we|1|Noun ছাড়া বসলে possessive pronoun 'ours' বসে; 'our' (possessive adjective) এর পরে noun লাগে।
+Pronoun|Rina and ___ went to the market. (use the correct form of 'we')|we|us|our|ours|1|কর্তার স্থানে subjective form 'we' বসে।
+Pronoun|The teacher praised ___ and Rina. (use the correct form of 'we')|us|we|our|ours|1|কর্মের স্থানে objective form 'us' বসে।
+Pronoun|He hurt ___ while working.|himself|itself|myself|hisself|1|কর্তা 'he' নিজের ওপর কাজ করলে reflexive 'himself' বসে।
+Pronoun|He cut ___ while working.|himself|yourself|itself|hisself|1|কর্তা 'he' নিজের ওপর কাজ করলে reflexive 'himself' বসে।
+Pronoun|He enjoyed ___ at the party.|himself|herself|myself|hisself|1|কর্তা 'he' নিজের ওপর কাজ করলে reflexive 'himself' বসে।
+Pronoun|He introduced ___ to the guests.|himself|yourself|themselves|hisself|1|কর্তা 'he' নিজের ওপর কাজ করলে reflexive 'himself' বসে।
+Pronoun|He blamed ___ for the mistake.|himself|itself|herself|hisself|1|কর্তা 'he' নিজের ওপর কাজ করলে reflexive 'himself' বসে।
+Pronoun|Rina and ___ went to the market. (use the correct form of 'he')|he|him|his|himself|1|কর্তার স্থানে subjective form 'he' বসে।
+Pronoun|The teacher praised ___ and Rina. (use the correct form of 'he')|him|he|his|himself|1|কর্মের স্থানে objective form 'him' বসে।
+Pronoun|She hurt ___ while working.|herself|themselves|yourself|sheself|1|কর্তা 'she' নিজের ওপর কাজ করলে reflexive 'herself' বসে।
+Pronoun|She cut ___ while working.|herself|myself|itself|sheself|1|কর্তা 'she' নিজের ওপর কাজ করলে reflexive 'herself' বসে।
+Pronoun|She enjoyed ___ at the party.|herself|myself|yourself|sheself|1|কর্তা 'she' নিজের ওপর কাজ করলে reflexive 'herself' বসে।
+Pronoun|She introduced ___ to the guests.|herself|yourself|itself|sheself|1|কর্তা 'she' নিজের ওপর কাজ করলে reflexive 'herself' বসে।
+Pronoun|She blamed ___ for the mistake.|herself|yourself|itself|sheself|1|কর্তা 'she' নিজের ওপর কাজ করলে reflexive 'herself' বসে।
+Pronoun|This pen is not yours. It is ___ (belongs to her).|hers|her|she|herself|1|Noun ছাড়া বসলে possessive pronoun 'hers' বসে; 'her' (possessive adjective) এর পরে noun লাগে।
+Pronoun|Rina and ___ went to the market. (use the correct form of 'she')|she|her|hers|herself|1|কর্তার স্থানে subjective form 'she' বসে।
+Pronoun|The teacher praised ___ and Rina. (use the correct form of 'she')|her|she|hers|herself|1|কর্মের স্থানে objective form 'her' বসে।
+Pronoun|They hurt ___ while working.|themselves|himself|myself|theirself|1|কর্তা 'they' নিজের ওপর কাজ করলে reflexive 'themselves' বসে।
+Pronoun|They cut ___ while working.|themselves|itself|himself|theirself|1|কর্তা 'they' নিজের ওপর কাজ করলে reflexive 'themselves' বসে।
+Pronoun|They enjoyed ___ at the party.|themselves|yourself|herself|theirself|1|কর্তা 'they' নিজের ওপর কাজ করলে reflexive 'themselves' বসে।
+Pronoun|They introduced ___ to the guests.|themselves|herself|ourselves|theirself|1|কর্তা 'they' নিজের ওপর কাজ করলে reflexive 'themselves' বসে।
+Pronoun|They blamed ___ for the mistake.|themselves|myself|herself|theirself|1|কর্তা 'they' নিজের ওপর কাজ করলে reflexive 'themselves' বসে।
+Pronoun|This pen is not yours. It is ___ (belongs to them).|theirs|their|them|they|1|Noun ছাড়া বসলে possessive pronoun 'theirs' বসে; 'their' (possessive adjective) এর পরে noun লাগে।
+Pronoun|Rina and ___ went to the market. (use the correct form of 'they')|they|them|their|theirs|1|কর্তার স্থানে subjective form 'they' বসে।
+Pronoun|The teacher praised ___ and Rina. (use the correct form of 'they')|them|they|their|theirs|1|কর্মের স্থানে objective form 'them' বসে।
+Pronoun|Fill in the blank with a suitable relative pronoun: The man ___ came here yesterday is my uncle.|who|which|whose|whom|1|এখানে 'who' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: This is the book ___ I bought yesterday.|which|who|whom|whose|1|এখানে 'which' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: The boy ___ father is a doctor is my friend.|whose|who|which|whom|1|এখানে 'whose' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: The girl ___ you met is my sister.|whom|which|whose|what|1|এখানে 'whom' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: He is the best player ___ I have ever seen.|that|which|whose|what|1|এখানে 'that' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: I know ___ you want.|what|which|who|whose|1|এখানে 'what' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: The house ___ roof is red belongs to Karim.|whose|which|who|whom|1|এখানে 'whose' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: The pen ___ is on the table is mine.|which|who|whom|whose|1|এখানে 'which' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: All ___ glitters is not gold.|that|which|what|who|1|এখানে 'that' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: Those ___ work hard succeed.|who|which|whose|whom|1|এখানে 'who' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: This is the person to ___ I gave the money.|whom|who|which|that|1|এখানে 'whom' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: I have lost the watch ___ my father gave me.|that|who|whom|what|1|এখানে 'that' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: He did ___ he was told.|what|which|who|that|1|এখানে 'what' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: The student ___ answers are correct will get a prize.|whose|which|who|whom|1|এখানে 'whose' সঠিক relative pronoun।
+Pronoun|Fill in the blank with a suitable relative pronoun: Who ___ has common sense will do this?|that|who|which|whom|1|এখানে 'that' সঠিক relative pronoun।
+Pronoun|Fill in the blank: Each of the boys has done ___ homework.|his|their|its|theirs|1|Each একবচন, তাই 'his'।
+Pronoun|Fill in the blank: Between you and ___, he is not honest.|me|I|my|mine|1|Preposition-এর পরে objective 'me'।
+Pronoun|Fill in the blank: It is ___ who am to blame.|I|me|my|mine|1|'It is ___ who am' — ক্রিয়া 'am', তাই 'I'।
+Pronoun|Fill in the blank: (Formal English) He is taller than ___.|I|me|my|mine|1|than-এর পরে উহ্য ক্রিয়া (than I am), তাই 'I'।
+Pronoun|Fill in the blank: Let ___ go.|us|we|our|ours|1|Let-এর পরে objective 'us'।
+Pronoun|Fill in the blank: The cat licked ___ paw.|its|it's|it|itself|1|Possessive 'its' (apostrophe ছাড়া); it's = it is।
+Pronoun|Fill in the blank: This is a friend of ___.|mine|me|my|I|1|'a friend of mine' — double possessive।
+Pronoun|Fill in the blank: You and ___ are friends.|I|me|my|mine|1|কর্তার অংশ, তাই 'I'।
+Pronoun|Fill in the blank: They love each ___.|other|another|others|one|1|দুইজনের মধ্যে পারস্পরিক — each other।
+Pronoun|Fill in the blank: The two sisters help ___ .|each other|themself|one another's|theirs|1|দুইজনের ক্ষেত্রে each other।
+Adjective|What is the comparative degree of 'tall'?|taller|talller|tallr|more tall|1|'tall' → 'taller' → 'tallest'।
+Adjective|What is the superlative degree of 'tall'?|tallest|most tall|tallst|talllest|1|'tall' → 'taller' → 'tallest'।
+Adjective|What is the comparative degree of 'short'?|shorter|shortter|shortr|more shorter|1|'short' → 'shorter' → 'shortest'।
+Adjective|What is the superlative degree of 'short'?|shortest|most shortest|shortst|most short|1|'short' → 'shorter' → 'shortest'।
+Adjective|What is the comparative degree of 'long'?|longer|more longer|longr|longger|1|'long' → 'longer' → 'longest'।
+Adjective|What is the superlative degree of 'long'?|longest|longgest|longst|most long|1|'long' → 'longer' → 'longest'।
+Adjective|What is the comparative degree of 'strong'?|stronger|more stronger|more strong|strongr|1|'strong' → 'stronger' → 'strongest'।
+Adjective|What is the superlative degree of 'strong'?|strongest|strongst|most strong|most strongest|1|'strong' → 'stronger' → 'strongest'।
+Adjective|What is the comparative degree of 'young'?|younger|youngger|more young|more younger|1|'young' → 'younger' → 'youngest'।
+Adjective|What is the superlative degree of 'young'?|youngest|most young|youngst|younggest|1|'young' → 'younger' → 'youngest'।
+Adjective|What is the comparative degree of 'old'?|older|more older|more old|oldr|1|'old' → 'older' → 'oldest'।
+Adjective|What is the superlative degree of 'old'?|oldest|most old|oldst|most oldest|1|'old' → 'older' → 'oldest'।
+Adjective|What is the comparative degree of 'fast'?|faster|more fast|fastr|fastter|1|'fast' → 'faster' → 'fastest'।
+Adjective|What is the superlative degree of 'fast'?|fastest|most fast|fasttest|most fastest|1|'fast' → 'faster' → 'fastest'।
+Adjective|What is the comparative degree of 'small'?|smaller|more small|smalller|smallr|1|'small' → 'smaller' → 'smallest'।
+Adjective|What is the superlative degree of 'small'?|smallest|most smallest|most small|smallst|1|'small' → 'smaller' → 'smallest'।
+Adjective|What is the comparative degree of 'great'?|greater|more greater|greatr|more great|1|'great' → 'greater' → 'greatest'।
+Adjective|What is the superlative degree of 'great'?|greatest|greattest|greatst|most greatest|1|'great' → 'greater' → 'greatest'।
+Adjective|What is the comparative degree of 'cold'?|colder|more colder|more cold|coldr|1|'cold' → 'colder' → 'coldest'।
+Adjective|What is the superlative degree of 'cold'?|coldest|most cold|coldst|colddest|1|'cold' → 'colder' → 'coldest'।
+Adjective|What is the comparative degree of 'kind'?|kinder|kindder|more kind|more kinder|1|'kind' → 'kinder' → 'kindest'।
+Adjective|What is the superlative degree of 'kind'?|kindest|most kind|kinddest|kindst|1|'kind' → 'kinder' → 'kindest'।
+Adjective|What is the comparative degree of 'rich'?|richer|richher|richr|more richer|1|'rich' → 'richer' → 'richest'।
+Adjective|What is the superlative degree of 'rich'?|richest|richst|most rich|richhest|1|'rich' → 'richer' → 'richest'।
+Adjective|What is the comparative degree of 'poor'?|poorer|poorrer|poorr|more poor|1|'poor' → 'poorer' → 'poorest'।
+Adjective|What is the superlative degree of 'poor'?|poorest|most poorest|most poor|poorst|1|'poor' → 'poorer' → 'poorest'।
+Adjective|What is the comparative degree of 'cheap'?|cheaper|cheapper|more cheaper|cheapr|1|'cheap' → 'cheaper' → 'cheapest'।
+Adjective|What is the superlative degree of 'cheap'?|cheapest|most cheap|most cheapest|cheapst|1|'cheap' → 'cheaper' → 'cheapest'।
+Adjective|What is the comparative degree of 'clean'?|cleaner|more clean|more cleaner|cleanner|1|'clean' → 'cleaner' → 'cleanest'।
+Adjective|What is the superlative degree of 'clean'?|cleanest|most clean|cleannest|most cleanest|1|'clean' → 'cleaner' → 'cleanest'।
+Adjective|What is the comparative degree of 'bright'?|brighter|brightter|brightr|more bright|1|'bright' → 'brighter' → 'brightest'।
+Adjective|What is the superlative degree of 'bright'?|brightest|most brightest|brighttest|brightst|1|'bright' → 'brighter' → 'brightest'।
+Adjective|What is the comparative degree of 'deep'?|deeper|deepper|more deeper|deepr|1|'deep' → 'deeper' → 'deepest'।
+Adjective|What is the superlative degree of 'deep'?|deepest|deeppest|deepst|most deepest|1|'deep' → 'deeper' → 'deepest'।
+Adjective|What is the comparative degree of 'large'?|larger|more larger|largeer|largeeer|1|'large' → 'larger' → 'largest'।
+Adjective|What is the superlative degree of 'large'?|largest|most largest|largeest|most large|1|'large' → 'larger' → 'largest'।
+Adjective|What is the comparative degree of 'wise'?|wiser|more wiser|more wise|wiseeer|1|'wise' → 'wiser' → 'wisest'।
+Adjective|What is the superlative degree of 'wise'?|wisest|wiseest|most wise|most wisest|1|'wise' → 'wiser' → 'wisest'।
+Adjective|What is the comparative degree of 'brave'?|braver|more braver|braveeer|braveer|1|'brave' → 'braver' → 'bravest'।
+Adjective|What is the superlative degree of 'brave'?|bravest|most bravest|most brave|braveeest|1|'brave' → 'braver' → 'bravest'।
+Adjective|What is the comparative degree of 'fine'?|finer|more finer|fineer|more fine|1|'fine' → 'finer' → 'finest'।
+Adjective|What is the superlative degree of 'fine'?|finest|fineeest|most finest|fineest|1|'fine' → 'finer' → 'finest'।
+Adjective|What is the comparative degree of 'nice'?|nicer|more nice|more nicer|niceeer|1|'nice' → 'nicer' → 'nicest'।
+Adjective|What is the superlative degree of 'nice'?|nicest|most nice|niceest|niceeest|1|'nice' → 'nicer' → 'nicest'।
+Adjective|What is the comparative degree of 'safe'?|safer|safeer|safeeer|more safe|1|'safe' → 'safer' → 'safest'।
+Adjective|What is the superlative degree of 'safe'?|safest|safeeest|most safest|safeest|1|'safe' → 'safer' → 'safest'।
+Adjective|What is the comparative degree of 'wide'?|wider|more wide|more wider|wideeer|1|'wide' → 'wider' → 'widest'।
+Adjective|What is the superlative degree of 'wide'?|widest|wideeest|wideest|most widest|1|'wide' → 'wider' → 'widest'।
+Adjective|What is the comparative degree of 'big'?|bigger|biger|bigr|more big|1|'big' → 'bigger' → 'biggest'।
+Adjective|What is the superlative degree of 'big'?|biggest|bigst|bigest|most biggest|1|'big' → 'bigger' → 'biggest'।
+Adjective|What is the comparative degree of 'hot'?|hotter|more hot|hoter|hotr|1|'hot' → 'hotter' → 'hottest'।
+Adjective|What is the superlative degree of 'hot'?|hottest|most hot|hotest|most hottest|1|'hot' → 'hotter' → 'hottest'।
+Adjective|What is the comparative degree of 'thin'?|thinner|thinr|more thinner|thiner|1|'thin' → 'thinner' → 'thinnest'।
+Adjective|What is the superlative degree of 'thin'?|thinnest|most thinnest|most thin|thinst|1|'thin' → 'thinner' → 'thinnest'।
+Adjective|What is the comparative degree of 'fat'?|fatter|fater|fatr|more fatter|1|'fat' → 'fatter' → 'fattest'।
+Adjective|What is the superlative degree of 'fat'?|fattest|fatest|most fat|fatst|1|'fat' → 'fatter' → 'fattest'।
+Adjective|What is the comparative degree of 'wet'?|wetter|more wetter|more wet|wetr|1|'wet' → 'wetter' → 'wettest'।
+Adjective|What is the superlative degree of 'wet'?|wettest|wetest|most wettest|wetst|1|'wet' → 'wetter' → 'wettest'।
+Adjective|What is the comparative degree of 'sad'?|sadder|sader|more sad|more sadder|1|'sad' → 'sadder' → 'saddest'।
+Adjective|What is the superlative degree of 'sad'?|saddest|sadest|sadst|most sad|1|'sad' → 'sadder' → 'saddest'।
+Adjective|What is the comparative degree of 'red'?|redder|reder|more red|more redder|1|'red' → 'redder' → 'reddest'।
+Adjective|What is the superlative degree of 'red'?|reddest|redst|redest|most reddest|1|'red' → 'redder' → 'reddest'।
+Adjective|What is the comparative degree of 'happy'?|happier|more happier|happyr|happyyer|1|'happy' → 'happier' → 'happiest'।
+Adjective|What is the superlative degree of 'happy'?|happiest|most happiest|happyest|happyyest|1|'happy' → 'happier' → 'happiest'।
+Adjective|What is the comparative degree of 'easy'?|easier|easyer|more easier|easyyer|1|'easy' → 'easier' → 'easiest'।
+Adjective|What is the superlative degree of 'easy'?|easiest|easyest|most easiest|easyst|1|'easy' → 'easier' → 'easiest'।
+Adjective|What is the comparative degree of 'busy'?|busier|busyer|busyr|more busier|1|'busy' → 'busier' → 'busiest'।
+Adjective|What is the superlative degree of 'busy'?|busiest|most busiest|busyest|busyyest|1|'busy' → 'busier' → 'busiest'।
+Adjective|What is the comparative degree of 'heavy'?|heavier|heavyer|heavyyer|more heavier|1|'heavy' → 'heavier' → 'heaviest'।
+Adjective|What is the superlative degree of 'heavy'?|heaviest|heavyest|heavyst|heavyyest|1|'heavy' → 'heavier' → 'heaviest'।
+Adjective|What is the comparative degree of 'dirty'?|dirtier|more dirtier|dirtyyer|dirtyer|1|'dirty' → 'dirtier' → 'dirtiest'।
+Adjective|What is the superlative degree of 'dirty'?|dirtiest|dirtyest|dirtyyest|dirtyst|1|'dirty' → 'dirtier' → 'dirtiest'।
+Adjective|What is the comparative degree of 'early'?|earlier|earlyyer|more earlier|earlyer|1|'early' → 'earlier' → 'earliest'।
+Adjective|What is the superlative degree of 'early'?|earliest|earlyyest|earlyst|earlyest|1|'early' → 'earlier' → 'earliest'।
+Adjective|What is the comparative degree of 'pretty'?|prettier|prettyr|prettyyer|more prettier|1|'pretty' → 'prettier' → 'prettiest'।
+Adjective|What is the superlative degree of 'pretty'?|prettiest|most prettiest|prettyyest|prettyst|1|'pretty' → 'prettier' → 'prettiest'।
+Adjective|What is the comparative degree of 'lazy'?|lazier|more lazier|lazyer|lazyyer|1|'lazy' → 'lazier' → 'laziest'।
+Adjective|What is the superlative degree of 'lazy'?|laziest|lazyest|lazyst|lazyyest|1|'lazy' → 'lazier' → 'laziest'।
+Adjective|What is the comparative degree of 'funny'?|funnier|more funnier|funnyer|funnyr|1|'funny' → 'funnier' → 'funniest'।
+Adjective|What is the superlative degree of 'funny'?|funniest|funnyest|funnyyest|most funniest|1|'funny' → 'funnier' → 'funniest'।
+Adjective|What is the comparative degree of 'angry'?|angrier|angryyer|more angrier|angryer|1|'angry' → 'angrier' → 'angriest'।
+Adjective|What is the superlative degree of 'angry'?|angriest|angryst|most angriest|angryest|1|'angry' → 'angrier' → 'angriest'।
+Adjective|What is the comparative degree of 'good'?|better|goodr|goodder|more good|1|'good' → 'better' → 'best'।
+Adjective|What is the superlative degree of 'good'?|best|most best|most good|gooddest|1|'good' → 'better' → 'best'।
+Adjective|What is the comparative degree of 'bad'?|worse|badr|bader|more worse|1|'bad' → 'worse' → 'worst'।
+Adjective|What is the superlative degree of 'bad'?|worst|most worst|baddest|most bad|1|'bad' → 'worse' → 'worst'।
+Adjective|What is the comparative degree of 'many'?|more|manier|most|mor|1|'many' → 'more' → 'most'।
+Adjective|What is the comparative degree of 'much'?|more|mucher|most|mor|1|'much' → 'more' → 'most'।
+Adjective|What is the comparative degree of 'little'?|less|littler|littleeer|more less|1|'little' → 'less' → 'least'।
+Adjective|What is the superlative degree of 'little'?|least|most least|littlest|littleeest|1|'little' → 'less' → 'least'।
+Adjective|What is the comparative degree of 'far'?|farther|farrer|farer|more farther|1|'far' → 'farther' → 'farthest'।
+Adjective|What is the superlative degree of 'far'?|farthest|farrest|farest|farst|1|'far' → 'farther' → 'farthest'।
+Adjective|What is the comparative degree of 'beautiful'?|more beautiful|beautifuler|beautifulr|more more beautiful|1|'beautiful' → 'more beautiful' → 'most beautiful'।
+Adjective|What is the superlative degree of 'beautiful'?|most beautiful|beautifulst|most most beautiful|beautifulest|1|'beautiful' → 'more beautiful' → 'most beautiful'।
+Adjective|What is the comparative degree of 'important'?|more important|more more important|importantr|importanter|1|'important' → 'more important' → 'most important'।
+Adjective|What is the superlative degree of 'important'?|most important|importanttest|importantst|most most important|1|'important' → 'more important' → 'most important'।
+Adjective|What is the comparative degree of 'difficult'?|more difficult|difficulter|difficultr|difficultter|1|'difficult' → 'more difficult' → 'most difficult'।
+Adjective|What is the superlative degree of 'difficult'?|most difficult|difficultst|difficultest|most most difficult|1|'difficult' → 'more difficult' → 'most difficult'।
+Adjective|What is the comparative degree of 'expensive'?|more expensive|expensiver|expensiveeer|expensiveer|1|'expensive' → 'more expensive' → 'most expensive'।
+Adjective|What is the superlative degree of 'expensive'?|most expensive|expensiveeest|most most expensive|expensivest|1|'expensive' → 'more expensive' → 'most expensive'।
+Adjective|What is the comparative degree of 'interesting'?|more interesting|more more interesting|interestingr|interestingger|1|'interesting' → 'more interesting' → 'most interesting'।
+Adjective|What is the superlative degree of 'interesting'?|most interesting|interestingst|most most interesting|interestinggest|1|'interesting' → 'more interesting' → 'most interesting'।
+Adjective|What is the comparative degree of 'careful'?|more careful|more more careful|carefuller|carefulr|1|'careful' → 'more careful' → 'most careful'।
+Adjective|What is the superlative degree of 'careful'?|most careful|carefulst|carefullest|most most careful|1|'careful' → 'more careful' → 'most careful'।
+Adjective|What is the comparative degree of 'famous'?|more famous|more more famous|famousser|famouser|1|'famous' → 'more famous' → 'most famous'।
+Adjective|What is the superlative degree of 'famous'?|most famous|famousest|famousst|most most famous|1|'famous' → 'more famous' → 'most famous'।
+Adjective|What is the comparative degree of 'intelligent'?|more intelligent|intelligenter|intelligentter|more more intelligent|1|'intelligent' → 'more intelligent' → 'most intelligent'।
+Adjective|What is the superlative degree of 'intelligent'?|most intelligent|most most intelligent|intelligenttest|intelligentest|1|'intelligent' → 'more intelligent' → 'most intelligent'।
+Adjective|What is the comparative degree of 'dangerous'?|more dangerous|dangerousr|dangerousser|dangerouser|1|'dangerous' → 'more dangerous' → 'most dangerous'।
+Adjective|What is the superlative degree of 'dangerous'?|most dangerous|most most dangerous|dangerousst|dangeroussest|1|'dangerous' → 'more dangerous' → 'most dangerous'।
+Adjective|What is the comparative degree of 'comfortable'?|more comfortable|comfortableeer|comfortableer|more more comfortable|1|'comfortable' → 'more comfortable' → 'most comfortable'।
+Adjective|What is the superlative degree of 'comfortable'?|most comfortable|comfortableeest|most most comfortable|comfortableest|1|'comfortable' → 'more comfortable' → 'most comfortable'।
+Adjective|What is the comparative degree of 'honest'?|more honest|honester|more more honest|honestr|1|'honest' → 'more honest' → 'most honest'।
+Adjective|What is the superlative degree of 'honest'?|most honest|most most honest|honestst|honesttest|1|'honest' → 'more honest' → 'most honest'।
+Adjective|What is the comparative degree of 'useful'?|more useful|usefuller|usefulr|more more useful|1|'useful' → 'more useful' → 'most useful'।
+Adjective|What is the superlative degree of 'useful'?|most useful|most most useful|usefulst|usefulest|1|'useful' → 'more useful' → 'most useful'।
+Adjective|What is the comparative degree of 'popular'?|more popular|popularr|more more popular|popularer|1|'popular' → 'more popular' → 'most popular'।
+Adjective|What is the superlative degree of 'popular'?|most popular|popularest|popularst|popularrest|1|'popular' → 'more popular' → 'most popular'।
+Adjective|What is the comparative degree of 'modern'?|more modern|modernner|more more modern|modernr|1|'modern' → 'more modern' → 'most modern'।
+Adjective|What is the superlative degree of 'modern'?|most modern|modernnest|modernst|most most modern|1|'modern' → 'more modern' → 'most modern'।
+Adjective|What is the comparative degree of 'free'?|freer|more freer|freeeer|freeer|1|'free' → 'freer' → 'freest'।
+Adjective|What is the superlative degree of 'free'?|freest|most freest|freeeest|most free|1|'free' → 'freer' → 'freest'।
+Adjective|What is the comparative degree of 'true'?|truer|trueer|more truer|more true|1|'true' → 'truer' → 'truest'।
+Adjective|What is the superlative degree of 'true'?|truest|most truest|most true|trueest|1|'true' → 'truer' → 'truest'।
+Adjective|This one is ___ than that one. (lazy)|lazier|laziest|lazy|more lazier|1|দুইয়ের তুলনায় comparative 'lazier' বসে।
+Adjective|This one is the ___ of all. (lazy)|laziest|lazier|lazy|most laziest|1|সবার মধ্যে তুলনায় superlative 'laziest' বসে।
+Adjective|This one is ___ than that one. (pretty)|prettier|prettiest|pretty|more prettier|1|দুইয়ের তুলনায় comparative 'prettier' বসে।
+Adjective|This one is the ___ of all. (pretty)|prettiest|prettier|pretty|most prettiest|1|সবার মধ্যে তুলনায় superlative 'prettiest' বসে।
+Adjective|This one is ___ than that one. (funny)|funnier|funniest|funny|more funnier|1|দুইয়ের তুলনায় comparative 'funnier' বসে।
+Adjective|This one is the ___ of all. (funny)|funniest|funnier|funny|most funniest|1|সবার মধ্যে তুলনায় superlative 'funniest' বসে।
+Adjective|This one is ___ than that one. (popular)|more popular|most popular|popular|popularer|1|দুইয়ের তুলনায় comparative 'more popular' বসে।
+Adjective|This one is the ___ of all. (popular)|most popular|more popular|popular|popularest|1|সবার মধ্যে তুলনায় superlative 'most popular' বসে।
+Adjective|This one is ___ than that one. (cold)|colder|coldest|cold|more colder|1|দুইয়ের তুলনায় comparative 'colder' বসে।
+Adjective|This one is the ___ of all. (cold)|coldest|colder|cold|most coldest|1|সবার মধ্যে তুলনায় superlative 'coldest' বসে।
+Adjective|This one is ___ than that one. (happy)|happier|happiest|happy|more happier|1|দুইয়ের তুলনায় comparative 'happier' বসে।
+Adjective|This one is the ___ of all. (happy)|happiest|happier|happy|most happiest|1|সবার মধ্যে তুলনায় superlative 'happiest' বসে।
+Adjective|This one is ___ than that one. (safe)|safer|safest|safe|more safer|1|দুইয়ের তুলনায় comparative 'safer' বসে।
+Adjective|This one is the ___ of all. (safe)|safest|safer|safe|most safest|1|সবার মধ্যে তুলনায় superlative 'safest' বসে।
+Adjective|This one is ___ than that one. (heavy)|heavier|heaviest|heavy|more heavier|1|দুইয়ের তুলনায় comparative 'heavier' বসে।
+Adjective|This one is the ___ of all. (heavy)|heaviest|heavier|heavy|most heaviest|1|সবার মধ্যে তুলনায় superlative 'heaviest' বসে।
+Adjective|This one is ___ than that one. (nice)|nicer|nicest|nice|more nicer|1|দুইয়ের তুলনায় comparative 'nicer' বসে।
+Adjective|This one is the ___ of all. (nice)|nicest|nicer|nice|most nicest|1|সবার মধ্যে তুলনায় superlative 'nicest' বসে।
+Adjective|This one is ___ than that one. (wise)|wiser|wisest|wise|more wiser|1|দুইয়ের তুলনায় comparative 'wiser' বসে।
+Adjective|This one is the ___ of all. (wise)|wisest|wiser|wise|most wisest|1|সবার মধ্যে তুলনায় superlative 'wisest' বসে।
+Adjective|This one is ___ than that one. (dangerous)|more dangerous|most dangerous|dangerous|dangerouser|1|দুইয়ের তুলনায় comparative 'more dangerous' বসে।
+Adjective|This one is the ___ of all. (dangerous)|most dangerous|more dangerous|dangerous|dangerousest|1|সবার মধ্যে তুলনায় superlative 'most dangerous' বসে।
+Adjective|This one is ___ than that one. (angry)|angrier|angriest|angry|more angrier|1|দুইয়ের তুলনায় comparative 'angrier' বসে।
+Adjective|This one is the ___ of all. (angry)|angriest|angrier|angry|most angriest|1|সবার মধ্যে তুলনায় superlative 'angriest' বসে।
+Adjective|This one is ___ than that one. (famous)|more famous|most famous|famous|famouser|1|দুইয়ের তুলনায় comparative 'more famous' বসে।
+Adjective|This one is the ___ of all. (famous)|most famous|more famous|famous|famousest|1|সবার মধ্যে তুলনায় superlative 'most famous' বসে।
+Adjective|This one is ___ than that one. (old)|older|oldest|old|more older|1|দুইয়ের তুলনায় comparative 'older' বসে।
+Adjective|This one is the ___ of all. (old)|oldest|older|old|most oldest|1|সবার মধ্যে তুলনায় superlative 'oldest' বসে।
+Adjective|This one is ___ than that one. (useful)|more useful|most useful|useful|usefuler|1|দুইয়ের তুলনায় comparative 'more useful' বসে।
+Adjective|This one is the ___ of all. (useful)|most useful|more useful|useful|usefulest|1|সবার মধ্যে তুলনায় superlative 'most useful' বসে।
+Adjective|This one is ___ than that one. (sad)|sadder|saddest|sad|more sadder|1|দুইয়ের তুলনায় comparative 'sadder' বসে।
+Adjective|This one is the ___ of all. (sad)|saddest|sadder|sad|most saddest|1|সবার মধ্যে তুলনায় superlative 'saddest' বসে।
+Adjective|This one is ___ than that one. (true)|truer|truest|true|more truer|1|দুইয়ের তুলনায় comparative 'truer' বসে।
+Adjective|This one is the ___ of all. (true)|truest|truer|true|most truest|1|সবার মধ্যে তুলনায় superlative 'truest' বসে।
+Adjective|This one is ___ than that one. (beautiful)|more beautiful|most beautiful|beautiful|beautifuler|1|দুইয়ের তুলনায় comparative 'more beautiful' বসে।
+Adjective|This one is the ___ of all. (beautiful)|most beautiful|more beautiful|beautiful|beautifulest|1|সবার মধ্যে তুলনায় superlative 'most beautiful' বসে।
+Adjective|This one is ___ than that one. (easy)|easier|easiest|easy|more easier|1|দুইয়ের তুলনায় comparative 'easier' বসে।
+Adjective|This one is the ___ of all. (easy)|easiest|easier|easy|most easiest|1|সবার মধ্যে তুলনায় superlative 'easiest' বসে।
+Adjective|This one is ___ than that one. (intelligent)|more intelligent|most intelligent|intelligent|intelligenter|1|দুইয়ের তুলনায় comparative 'more intelligent' বসে।
+Adjective|This one is the ___ of all. (intelligent)|most intelligent|more intelligent|intelligent|intelligentest|1|সবার মধ্যে তুলনায় superlative 'most intelligent' বসে।
+Adjective|This one is ___ than that one. (fast)|faster|fastest|fast|more faster|1|দুইয়ের তুলনায় comparative 'faster' বসে।
+Adjective|This one is the ___ of all. (fast)|fastest|faster|fast|most fastest|1|সবার মধ্যে তুলনায় superlative 'fastest' বসে।
+Adjective|This one is ___ than that one. (cheap)|cheaper|cheapest|cheap|more cheaper|1|দুইয়ের তুলনায় comparative 'cheaper' বসে।
+Adjective|This one is the ___ of all. (cheap)|cheapest|cheaper|cheap|most cheapest|1|সবার মধ্যে তুলনায় superlative 'cheapest' বসে।
+Adjective|This one is ___ than that one. (kind)|kinder|kindest|kind|more kinder|1|দুইয়ের তুলনায় comparative 'kinder' বসে।
+Adjective|This one is the ___ of all. (kind)|kindest|kinder|kind|most kindest|1|সবার মধ্যে তুলনায় superlative 'kindest' বসে।
+Adjective|This one is ___ than that one. (red)|redder|reddest|red|more redder|1|দুইয়ের তুলনায় comparative 'redder' বসে।
+Adjective|This one is the ___ of all. (red)|reddest|redder|red|most reddest|1|সবার মধ্যে তুলনায় superlative 'reddest' বসে।
+Adjective|This one is ___ than that one. (wide)|wider|widest|wide|more wider|1|দুইয়ের তুলনায় comparative 'wider' বসে।
+Adjective|This one is the ___ of all. (wide)|widest|wider|wide|most widest|1|সবার মধ্যে তুলনায় superlative 'widest' বসে।
+Adjective|This one is ___ than that one. (clean)|cleaner|cleanest|clean|more cleaner|1|দুইয়ের তুলনায় comparative 'cleaner' বসে।
+Adjective|This one is the ___ of all. (clean)|cleanest|cleaner|clean|most cleanest|1|সবার মধ্যে তুলনায় superlative 'cleanest' বসে।
+Adjective|This one is ___ than that one. (rich)|richer|richest|rich|more richer|1|দুইয়ের তুলনায় comparative 'richer' বসে।
+Adjective|This one is the ___ of all. (rich)|richest|richer|rich|most richest|1|সবার মধ্যে তুলনায় superlative 'richest' বসে।
+Adjective|This one is ___ than that one. (thin)|thinner|thinnest|thin|more thinner|1|দুইয়ের তুলনায় comparative 'thinner' বসে।
+Adjective|This one is the ___ of all. (thin)|thinnest|thinner|thin|most thinnest|1|সবার মধ্যে তুলনায় superlative 'thinnest' বসে।
+Adjective|This one is ___ than that one. (hot)|hotter|hottest|hot|more hotter|1|দুইয়ের তুলনায় comparative 'hotter' বসে।
+Adjective|This one is the ___ of all. (hot)|hottest|hotter|hot|most hottest|1|সবার মধ্যে তুলনায় superlative 'hottest' বসে।
+Adjective|This one is ___ than that one. (important)|more important|most important|important|importanter|1|দুইয়ের তুলনায় comparative 'more important' বসে।
+Adjective|This one is the ___ of all. (important)|most important|more important|important|importantest|1|সবার মধ্যে তুলনায় superlative 'most important' বসে।
+Adjective|This one is ___ than that one. (free)|freer|freest|free|more freer|1|দুইয়ের তুলনায় comparative 'freer' বসে।
+Adjective|This one is the ___ of all. (free)|freest|freer|free|most freest|1|সবার মধ্যে তুলনায় superlative 'freest' বসে।
+Adjective|This one is ___ than that one. (honest)|more honest|most honest|honest|honester|1|দুইয়ের তুলনায় comparative 'more honest' বসে।
+Adjective|This one is the ___ of all. (honest)|most honest|more honest|honest|honestest|1|সবার মধ্যে তুলনায় superlative 'most honest' বসে।
+Adjective|This one is ___ than that one. (good)|better|best|good|more better|1|দুইয়ের তুলনায় comparative 'better' বসে।
+Adjective|This one is the ___ of all. (good)|best|better|good|most best|1|সবার মধ্যে তুলনায় superlative 'best' বসে।
+Adjective|This one is ___ than that one. (young)|younger|youngest|young|more younger|1|দুইয়ের তুলনায় comparative 'younger' বসে।
+Adjective|This one is the ___ of all. (young)|youngest|younger|young|most youngest|1|সবার মধ্যে তুলনায় superlative 'youngest' বসে।
+Adjective|This one is ___ than that one. (fine)|finer|finest|fine|more finer|1|দুইয়ের তুলনায় comparative 'finer' বসে।
+Adjective|This one is the ___ of all. (fine)|finest|finer|fine|most finest|1|সবার মধ্যে তুলনায় superlative 'finest' বসে।
+Adjective|This one is ___ than that one. (dirty)|dirtier|dirtiest|dirty|more dirtier|1|দুইয়ের তুলনায় comparative 'dirtier' বসে।
+Adjective|This one is the ___ of all. (dirty)|dirtiest|dirtier|dirty|most dirtiest|1|সবার মধ্যে তুলনায় superlative 'dirtiest' বসে।
+Adjective|This one is ___ than that one. (deep)|deeper|deepest|deep|more deeper|1|দুইয়ের তুলনায় comparative 'deeper' বসে।
+Adjective|This one is the ___ of all. (deep)|deepest|deeper|deep|most deepest|1|সবার মধ্যে তুলনায় superlative 'deepest' বসে।
+Adjective|This one is ___ than that one. (large)|larger|largest|large|more larger|1|দুইয়ের তুলনায় comparative 'larger' বসে।
+Adjective|This one is the ___ of all. (large)|largest|larger|large|most largest|1|সবার মধ্যে তুলনায় superlative 'largest' বসে।
+Adjective|This one is ___ than that one. (busy)|busier|busiest|busy|more busier|1|দুইয়ের তুলনায় comparative 'busier' বসে।
+Adjective|This one is the ___ of all. (busy)|busiest|busier|busy|most busiest|1|সবার মধ্যে তুলনায় superlative 'busiest' বসে।
+Adjective|This one is ___ than that one. (careful)|more careful|most careful|careful|carefuler|1|দুইয়ের তুলনায় comparative 'more careful' বসে।
+Adjective|This one is the ___ of all. (careful)|most careful|more careful|careful|carefulest|1|সবার মধ্যে তুলনায় superlative 'most careful' বসে।
+Adjective|This one is as ___ as that one. (wet)|wet|wetter|wettest|more wet|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (rich)|rich|richer|richest|more rich|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (deep)|deep|deeper|deepest|more deep|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (fine)|fine|finer|finest|more fine|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (big)|big|bigger|biggest|more big|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (easy)|easy|easier|easiest|more easy|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (popular)|popular|more popular|most popular|popularer|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (fat)|fat|fatter|fattest|more fat|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (safe)|safe|safer|safest|more safe|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (modern)|modern|more modern|most modern|moderner|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (beautiful)|beautiful|more beautiful|most beautiful|beautifuler|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (happy)|happy|happier|happiest|more happy|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (funny)|funny|funnier|funniest|more funny|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (hot)|hot|hotter|hottest|more hot|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (red)|red|redder|reddest|more red|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (famous)|famous|more famous|most famous|famouser|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (free)|free|freer|freest|more free|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (dirty)|dirty|dirtier|dirtiest|more dirty|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (old)|old|older|oldest|more old|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|This one is as ___ as that one. (sad)|sad|sadder|saddest|more sad|1|as ... as-এর মাঝে positive degree বসে।
+Adjective|Superior, inferior, senior, junior, prior — these comparatives are followed by:|to|than|from|with|1|এই Latin comparative-এর পরে 'than' নয়, 'to' বসে।
+Adjective|He is senior ___ me.|to|than|from|of|1|senior to
+Adjective|This cloth is inferior ___ that one.|to|than|from|with|1|inferior to
+Adjective|She is the ___ of the two sisters.|elder|eldest|older than|oldest|1|দুইজনের মধ্যে the + comparative; পরিবারে elder।
+Adjective|He is ___ than his brother. (old, age)|older|elder|eldest|oldest|1|than-এর সঙ্গে older; elder-এর পরে than বসে না।
+Adjective|Dhaka is ___ than any other city in Bangladesh.|larger|largest|large|the largest|1|'than any other' এর সঙ্গে comparative।
+Adjective|No other boy in the class is as tall as Rakib. — Superlative:|Rakib is the tallest boy in the class.|Rakib is taller than any boy in the class.|Rakib is the taller boy in the class.|Rakib is most tall boy in the class.|1|No other ... as ... as → superlative।
+Adjective|Very few cities in the world are as big as Tokyo. — Comparative:|Tokyo is bigger than most other cities in the world.|Tokyo is bigger than any other city in the world.|Tokyo is the biggest city in the world.|Tokyo is as big as other cities in the world.|1|Very few → 'than most other'।
+Adjective|Iron is the most useful metal. — Comparative:|Iron is more useful than any other metal.|Iron is more useful than all metal.|Iron is useful than any other metal.|Iron is most useful than other metal.|1|Superlative → 'than any other' + singular noun।
+Adjective|The ___ you work, the ___ you get.|harder, more|hard, much|hardest, most|more hard, many|1|The + comparative ..., the + comparative ...
+Adjective|Choose the correct order of adjectives: a ___ table|beautiful old round wooden|old beautiful wooden round|wooden round old beautiful|round beautiful wooden old|1|Adjective-এর ক্রম: opinion → size → age → shape → colour → origin → material।
+Adjective|Choose the correct order of adjectives: a ___ girl|pretty little Bangladeshi|Bangladeshi little pretty|little Bangladeshi pretty|pretty Bangladeshi little|1|Adjective-এর ক্রম: opinion → size → age → shape → colour → origin → material।
+Adjective|Choose the correct order of adjectives: a ___ car|new red Japanese|red new Japanese|Japanese new red|red Japanese new|1|Adjective-এর ক্রম: opinion → size → age → shape → colour → origin → material।
+Adjective|Choose the correct order of adjectives: a ___ bag|big black leather|leather big black|black leather big|black big leather|1|Adjective-এর ক্রম: opinion → size → age → shape → colour → origin → material।
+Adjective|Choose the correct order of adjectives: ___ shirts|two new cotton|new two cotton|cotton two new|two cotton new|1|Adjective-এর ক্রম: opinion → size → age → shape → colour → origin → material।
+Verb Forms|What is the past form of 'arise'?|arose|arises|arisen|arised|1|arise – arose – arisen
+Verb Forms|What is the past participle form of 'arise'?|arisen|arises|arised|aroseen|1|arise – arose – arisen
+Verb Forms|What is the past form of 'awake'?|awoke|awoken|awaked|awakeing|1|awake – awoke – awoken
+Verb Forms|What is the past participle form of 'awake'?|awoken|awaked|awokeen|awoke|1|awake – awoke – awoken
+Verb Forms|What is the past form of 'bear'?|bore|borne|beared|bears|1|bear – bore – borne
+Verb Forms|What is the past participle form of 'bear'?|borne|boreen|bears|bore|1|bear – bore – borne
+Verb Forms|What is the past form of 'beat'?|beat|beating|beats|beated|1|beat – beat – beaten
+Verb Forms|What is the past participle form of 'beat'?|beaten|beat|beated|beats|1|beat – beat – beaten
+Verb Forms|What is the past form of 'become'?|became|become|becomed|becomes|1|become – became – become
+Verb Forms|What is the past participle form of 'become'?|become|becameen|becomed|becomes|1|become – became – become
+Verb Forms|What is the past form of 'begin'?|began|begun|begined|begins|1|begin – began – begun
+Verb Forms|What is the past participle form of 'begin'?|begun|begins|begined|beganen|1|begin – began – begun
+Verb Forms|What is the past form of 'bend'?|bent|bending|bends|bended|1|bend – bent – bent
+Verb Forms|What is the past participle form of 'bend'?|bent|bended|benden|bends|1|bend – bent – bent
+Verb Forms|What is the past form of 'bet'?|bet|bets|beted|beten|1|bet – bet – bet
+Verb Forms|What is the past participle form of 'bet'?|bet|bets|beted|beten|1|bet – bet – bet
+Verb Forms|What is the past form of 'bind'?|bound|binded|binds|binden|1|bind – bound – bound
+Verb Forms|What is the past participle form of 'bind'?|bound|bounden|binden|binds|1|bind – bound – bound
+Verb Forms|What is the past form of 'bite'?|bit|bites|bited|biteing|1|bite – bit – bitten
+Verb Forms|What is the past participle form of 'bite'?|bitten|bited|bites|biten|1|bite – bit – bitten
+Verb Forms|What is the past form of 'bleed'?|bled|bleeds|bleeded|bleeding|1|bleed – bled – bled
+Verb Forms|What is the past participle form of 'bleed'?|bled|bleeded|bleeds|bleden|1|bleed – bled – bled
+Verb Forms|What is the past form of 'blow'?|blew|blows|blowed|blown|1|blow – blew – blown
+Verb Forms|What is the past participle form of 'blow'?|blown|blowed|blew|blows|1|blow – blew – blown
+Verb Forms|What is the past form of 'break'?|broke|breaking|breaked|broken|1|break – broke – broken
+Verb Forms|What is the past participle form of 'break'?|broken|brokeen|breaked|breaks|1|break – broke – broken
+Verb Forms|What is the past form of 'breed'?|bred|breeding|breeded|breeden|1|breed – bred – bred
+Verb Forms|What is the past participle form of 'breed'?|bred|breeden|breeded|breden|1|breed – bred – bred
+Verb Forms|What is the past form of 'bring'?|brought|bringing|brings|bringed|1|bring – brought – brought
+Verb Forms|What is the past participle form of 'bring'?|brought|bringed|brings|broughten|1|bring – brought – brought
+Verb Forms|What is the past form of 'build'?|built|builded|building|builds|1|build – built – built
+Verb Forms|What is the past participle form of 'build'?|built|builded|builden|builds|1|build – built – built
+Verb Forms|What is the past form of 'buy'?|bought|buyen|buyed|buys|1|buy – bought – bought
+Verb Forms|What is the past participle form of 'buy'?|bought|buyed|buys|boughten|1|buy – bought – bought
+Verb Forms|What is the past form of 'catch'?|caught|catching|catchs|catched|1|catch – caught – caught
+Verb Forms|What is the past participle form of 'catch'?|caught|catchen|catched|caughten|1|catch – caught – caught
+Verb Forms|What is the past form of 'choose'?|chose|choosed|chooses|chosen|1|choose – chose – chosen
+Verb Forms|What is the past participle form of 'choose'?|chosen|choosed|choseen|chose|1|choose – chose – chosen
+Verb Forms|What is the past form of 'cling'?|clung|clinged|clingen|clings|1|cling – clung – clung
+Verb Forms|What is the past participle form of 'cling'?|clung|clinged|clings|clungen|1|cling – clung – clung
+Verb Forms|What is the past form of 'come'?|came|comes|come|comed|1|come – came – come
+Verb Forms|What is the past participle form of 'come'?|come|cameen|comes|came|1|come – came – come
+Verb Forms|What is the past form of 'cost'?|cost|costs|costed|costen|1|cost – cost – cost
+Verb Forms|What is the past participle form of 'cost'?|cost|costen|costs|costed|1|cost – cost – cost
+Verb Forms|What is the past form of 'creep'?|crept|creeped|creeps|creeping|1|creep – crept – crept
+Verb Forms|What is the past participle form of 'creep'?|crept|crepten|creepen|creeped|1|creep – crept – crept
+Verb Forms|What is the past form of 'cut'?|cut|cuts|cuting|cuten|1|cut – cut – cut
+Verb Forms|What is the past participle form of 'cut'?|cut|cuted|cuten|cuts|1|cut – cut – cut
+Verb Forms|What is the past form of 'deal'?|dealt|deals|dealen|dealed|1|deal – dealt – dealt
+Verb Forms|What is the past participle form of 'deal'?|dealt|deals|dealen|dealten|1|deal – dealt – dealt
+Verb Forms|What is the past form of 'dig'?|dug|diging|digs|digen|1|dig – dug – dug
+Verb Forms|What is the past participle form of 'dig'?|dug|diged|digs|digen|1|dig – dug – dug
+Verb Forms|What is the past form of 'do'?|did|dos|done|doed|1|do – did – done
+Verb Forms|What is the past participle form of 'do'?|done|diden|doed|did|1|do – did – done
+Verb Forms|What is the past form of 'draw'?|drew|drawing|draws|drawn|1|draw – drew – drawn
+Verb Forms|What is the past participle form of 'draw'?|drawn|drew|drawed|drewen|1|draw – drew – drawn
+Verb Forms|What is the past form of 'drink'?|drank|drinking|drunk|drinks|1|drink – drank – drunk
+Verb Forms|What is the past participle form of 'drink'?|drunk|drank|drinks|dranken|1|drink – drank – drunk
+Verb Forms|What is the past form of 'drive'?|drove|driven|driveing|drived|1|drive – drove – driven
+Verb Forms|What is the past participle form of 'drive'?|driven|droveen|drives|drove|1|drive – drove – driven
+Verb Forms|What is the past form of 'eat'?|ate|eating|eats|eaten|1|eat – ate – eaten
+Verb Forms|What is the past participle form of 'eat'?|eaten|ateen|eated|ate|1|eat – ate – eaten
+Verb Forms|What is the past form of 'fall'?|fell|falling|falls|fallen|1|fall – fell – fallen
+Verb Forms|What is the past participle form of 'fall'?|fallen|fell|fellen|falled|1|fall – fell – fallen
+Verb Forms|What is the past form of 'feed'?|fed|feeding|feeded|feeden|1|feed – fed – fed
+Verb Forms|What is the past participle form of 'feed'?|fed|feeds|feeded|feden|1|feed – fed – fed
+Verb Forms|What is the past form of 'feel'?|felt|feelen|feeling|feeled|1|feel – felt – felt
+Verb Forms|What is the past participle form of 'feel'?|felt|feeled|feelen|feels|1|feel – felt – felt
+Verb Forms|What is the past form of 'fight'?|fought|fighting|fighten|fights|1|fight – fought – fought
+Verb Forms|What is the past participle form of 'fight'?|fought|fighted|fighten|foughten|1|fight – fought – fought
+Verb Forms|What is the past form of 'find'?|found|finded|finding|finden|1|find – found – found
+Verb Forms|What is the past participle form of 'find'?|found|founden|finds|finden|1|find – found – found
+Verb Forms|What is the past form of 'flee'?|fled|fleeing|fleeen|fleed|1|flee – fled – fled
+Verb Forms|What is the past participle form of 'flee'?|fled|fleed|fleden|fleeen|1|flee – fled – fled
+Verb Forms|What is the past form of 'fling'?|flung|flingen|flings|flinged|1|fling – flung – flung
+Verb Forms|What is the past participle form of 'fling'?|flung|flingen|flings|flinged|1|fling – flung – flung
+Verb Forms|What is the past form of 'fly'?|flew|flyed|flying|flys|1|fly – flew – flown
+Verb Forms|What is the past participle form of 'fly'?|flown|flew|flyed|flewen|1|fly – flew – flown
+Verb Forms|What is the past form of 'forbid'?|forbade|forbiding|forbided|forbids|1|forbid – forbade – forbidden
+Verb Forms|What is the past participle form of 'forbid'?|forbidden|forbids|forbadeen|forbade|1|forbid – forbade – forbidden
+Verb Forms|What is the past form of 'forget'?|forgot|forgotten|forgeted|forgeting|1|forget – forgot – forgotten
+Verb Forms|What is the past participle form of 'forget'?|forgotten|forgot|forgets|forgeted|1|forget – forgot – forgotten
+Verb Forms|What is the past form of 'forgive'?|forgave|forgiven|forgived|forgiveing|1|forgive – forgave – forgiven
+Verb Forms|What is the past participle form of 'forgive'?|forgiven|forgaveen|forgives|forgived|1|forgive – forgave – forgiven
+Verb Forms|What is the past form of 'freeze'?|froze|freezes|freezeing|freezed|1|freeze – froze – frozen
+Verb Forms|What is the past participle form of 'freeze'?|frozen|freezes|frozeen|froze|1|freeze – froze – frozen
+Verb Forms|What is the past form of 'get'?|got|geten|geted|gets|1|get – got – got
+Verb Forms|What is the past participle form of 'get'?|got|geten|gets|goten|1|get – got – got
+Verb Forms|What is the past form of 'give'?|gave|given|gives|giveing|1|give – gave – given
+Verb Forms|What is the past participle form of 'give'?|given|gave|gaveen|gives|1|give – gave – given
+Verb Forms|What is the past form of 'go'?|went|goed|going|gos|1|go – went – gone
+Verb Forms|What is the past participle form of 'go'?|gone|gos|wenten|goed|1|go – went – gone
+Verb Forms|What is the past form of 'grind'?|ground|grinded|grinds|grinden|1|grind – ground – ground
+Verb Forms|What is the past participle form of 'grind'?|ground|grounden|grinded|grinden|1|grind – ground – ground
+Verb Forms|What is the past form of 'grow'?|grew|grown|grows|growing|1|grow – grew – grown
+Verb Forms|What is the past participle form of 'grow'?|grown|grewen|grew|grows|1|grow – grew – grown
+Verb Forms|What is the past form of 'have'?|had|haved|haves|haveing|1|have – had – had
+Verb Forms|What is the past participle form of 'have'?|had|haden|haves|haveen|1|have – had – had
+Verb Forms|What is the past form of 'hear'?|heard|hears|heared|hearen|1|hear – heard – heard
+Verb Forms|What is the past participle form of 'hear'?|heard|hears|hearen|hearden|1|hear – heard – heard
+Verb Forms|What is the past form of 'hide'?|hid|hideing|hides|hidden|1|hide – hid – hidden
+Verb Forms|What is the past participle form of 'hide'?|hidden|hiden|hides|hid|1|hide – hid – hidden
+Verb Forms|What is the past form of 'hit'?|hit|hiting|hiten|hited|1|hit – hit – hit
+Verb Forms|What is the past participle form of 'hit'?|hit|hited|hiten|hits|1|hit – hit – hit
+Verb Forms|What is the past form of 'hold'?|held|holding|holds|holden|1|hold – held – held
+Verb Forms|What is the past participle form of 'hold'?|held|holden|helden|holded|1|hold – held – held
+Verb Forms|What is the past form of 'hurt'?|hurt|hurts|hurting|hurten|1|hurt – hurt – hurt
+Verb Forms|What is the past participle form of 'hurt'?|hurt|hurted|hurten|hurts|1|hurt – hurt – hurt
+Verb Forms|What is the past form of 'keep'?|kept|keeps|keepen|keeped|1|keep – kept – kept
+Verb Forms|What is the past participle form of 'keep'?|kept|keeps|keepen|keeped|1|keep – kept – kept
+Verb Forms|What is the past form of 'know'?|knew|knowed|knowing|known|1|know – knew – known
+Verb Forms|What is the past participle form of 'know'?|known|knowed|knew|knewen|1|know – knew – known
+Verb Forms|What is the past form of 'lay'?|laid|laying|layed|layen|1|lay – laid – laid
+Verb Forms|What is the past participle form of 'lay'?|laid|layen|laiden|lays|1|lay – laid – laid
+Verb Forms|What is the past form of 'lead'?|led|leads|leading|leaded|1|lead – led – led
+Verb Forms|What is the past participle form of 'lead'?|led|leden|leaded|leads|1|lead – led – led
+Verb Forms|What is the past form of 'leave'?|left|leaveen|leaved|leaves|1|leave – left – left
+Verb Forms|What is the past participle form of 'leave'?|left|leften|leaves|leaveen|1|leave – left – left
+Verb Forms|What is the past form of 'lend'?|lent|lended|lenden|lends|1|lend – lent – lent
+Verb Forms|What is the past participle form of 'lend'?|lent|lenten|lends|lended|1|lend – lent – lent
+Verb Forms|What is the past form of 'let'?|let|leted|leting|lets|1|let – let – let
+Verb Forms|What is the past participle form of 'let'?|let|lets|leten|leted|1|let – let – let
+Verb Forms|What is the past form of 'lose'?|lost|loses|loseing|losed|1|lose – lost – lost
+Verb Forms|What is the past participle form of 'lose'?|lost|loseen|losed|loses|1|lose – lost – lost
+Verb Forms|What is the past form of 'make'?|made|maked|makeen|makeing|1|make – made – made
+Verb Forms|What is the past participle form of 'make'?|made|maked|madeen|makeen|1|make – made – made
+Verb Forms|What is the past form of 'mean'?|meant|meaning|meaned|meanen|1|mean – meant – meant
+Verb Forms|What is the past participle form of 'mean'?|meant|meanen|means|meanten|1|mean – meant – meant
+Verb Forms|What is the past form of 'meet'?|met|meeted|meeten|meets|1|meet – met – met
+Verb Forms|What is the past participle form of 'meet'?|met|meeten|meten|meets|1|meet – met – met
+Verb Forms|What is the past form of 'pay'?|paid|payed|pays|paying|1|pay – paid – paid
+Verb Forms|What is the past participle form of 'pay'?|paid|payen|payed|paiden|1|pay – paid – paid
+Verb Forms|What is the past form of 'put'?|put|puts|puten|puting|1|put – put – put
+Verb Forms|What is the past participle form of 'put'?|put|puten|puted|puts|1|put – put – put
+Verb Forms|What is the past form of 'quit'?|quit|quiten|quited|quits|1|quit – quit – quit
+Verb Forms|What is the past participle form of 'quit'?|quit|quited|quits|quiten|1|quit – quit – quit
+Verb Forms|What is the past form of 'read'?|read|readen|readed|reading|1|read – read – read
+Verb Forms|What is the past participle form of 'read'?|read|readen|readed|reads|1|read – read – read
+Verb Forms|What is the past form of 'ride'?|rode|ridden|rideing|rides|1|ride – rode – ridden
+Verb Forms|What is the past participle form of 'ride'?|ridden|rodeen|rides|rided|1|ride – rode – ridden
+Verb Forms|What is the past form of 'ring'?|rang|ringed|rung|ringing|1|ring – rang – rung
+Verb Forms|What is the past participle form of 'ring'?|rung|rangen|rang|ringed|1|ring – rang – rung
+Verb Forms|What is the past form of 'rise'?|rose|risen|rised|rises|1|rise – rose – risen
+Verb Forms|What is the past participle form of 'rise'?|risen|roseen|rose|rised|1|rise – rose – risen
+Verb Forms|What is the past form of 'run'?|ran|run|runs|runing|1|run – ran – run
+Verb Forms|What is the past participle form of 'run'?|run|runed|ran|runs|1|run – ran – run
+Verb Forms|What is the past form of 'say'?|said|saying|sayed|says|1|say – said – said
+Verb Forms|What is the past participle form of 'say'?|said|says|sayed|sayen|1|say – said – said
+Verb Forms|What is the past form of 'see'?|saw|seed|seeing|seen|1|see – saw – seen
+Verb Forms|What is the past participle form of 'see'?|seen|seed|sees|sawen|1|see – saw – seen
+Verb Forms|What is the past form of 'seek'?|sought|seeked|seeken|seeks|1|seek – sought – sought
+Verb Forms|What is the past participle form of 'seek'?|sought|soughten|seeked|seeks|1|seek – sought – sought
+Verb Forms|What is the past form of 'sell'?|sold|sells|selling|sellen|1|sell – sold – sold
+Verb Forms|What is the past participle form of 'sell'?|sold|sellen|selled|sells|1|sell – sold – sold
+Verb Forms|What is the past form of 'send'?|sent|sends|sending|sended|1|send – sent – sent
+Verb Forms|What is the past participle form of 'send'?|sent|senden|sended|sends|1|send – sent – sent
+Verb Forms|What is the past form of 'set'?|set|seting|seted|seten|1|set – set – set
+Verb Forms|What is the past participle form of 'set'?|set|seten|seted|sets|1|set – set – set
+Verb Forms|What is the past form of 'shake'?|shook|shakeing|shakes|shaked|1|shake – shook – shaken
+Verb Forms|What is the past participle form of 'shake'?|shaken|shook|shooken|shakes|1|shake – shook – shaken
+Verb Forms|What is the past form of 'shine'?|shone|shined|shineen|shines|1|shine – shone – shone
+Verb Forms|What is the past participle form of 'shine'?|shone|shineen|shines|shoneen|1|shine – shone – shone
+Verb Forms|What is the past form of 'shoot'?|shot|shooted|shooting|shooten|1|shoot – shot – shot
+Verb Forms|What is the past participle form of 'shoot'?|shot|shoots|shoten|shooten|1|shoot – shot – shot
+Verb Forms|What is the past form of 'shrink'?|shrank|shrinks|shrinked|shrinking|1|shrink – shrank – shrunk
+Verb Forms|What is the past participle form of 'shrink'?|shrunk|shranken|shrank|shrinks|1|shrink – shrank – shrunk
+Verb Forms|What is the past form of 'shut'?|shut|shuting|shuten|shuted|1|shut – shut – shut
+Verb Forms|What is the past participle form of 'shut'?|shut|shuten|shuts|shuted|1|shut – shut – shut
+Verb Forms|What is the past form of 'sing'?|sang|singing|sings|singed|1|sing – sang – sung
+Verb Forms|What is the past participle form of 'sing'?|sung|singed|sings|sang|1|sing – sang – sung
+Verb Forms|What is the past form of 'sink'?|sank|sunk|sinks|sinking|1|sink – sank – sunk
+Verb Forms|What is the past participle form of 'sink'?|sunk|sank|sinks|sinked|1|sink – sank – sunk
+Verb Forms|What is the past form of 'sit'?|sat|sited|siting|sits|1|sit – sat – sat
+Verb Forms|What is the past participle form of 'sit'?|sat|saten|sited|siten|1|sit – sat – sat
+Verb Forms|What is the past form of 'sleep'?|slept|sleeping|sleeps|sleeped|1|sleep – slept – slept
+Verb Forms|What is the past participle form of 'sleep'?|slept|sleeped|slepten|sleepen|1|sleep – slept – slept
+Verb Forms|What is the past form of 'slide'?|slid|slideing|slides|slideen|1|slide – slid – slid
+Verb Forms|What is the past participle form of 'slide'?|slid|slideen|slided|sliden|1|slide – slid – slid
+Verb Forms|What is the past form of 'speak'?|spoke|speaked|speaking|spoken|1|speak – spoke – spoken
+Verb Forms|What is the past participle form of 'speak'?|spoken|speaked|spoke|spokeen|1|speak – spoke – spoken
+Verb Forms|What is the past form of 'spend'?|spent|spends|spenden|spended|1|spend – spent – spent
+Verb Forms|What is the past participle form of 'spend'?|spent|spends|spenten|spenden|1|spend – spent – spent
+Verb Forms|What is the past form of 'spin'?|spun|spining|spinen|spined|1|spin – spun – spun
+Verb Forms|What is the past participle form of 'spin'?|spun|spins|spunen|spined|1|spin – spun – spun
+Verb Forms|What is the past form of 'spread'?|spread|spreading|spreaden|spreaded|1|spread – spread – spread
+Verb Forms|What is the past participle form of 'spread'?|spread|spreaden|spreaded|spreads|1|spread – spread – spread
+Verb Forms|What is the past form of 'stand'?|stood|standing|standen|standed|1|stand – stood – stood
+Verb Forms|What is the past participle form of 'stand'?|stood|standen|standed|stooden|1|stand – stood – stood
+Verb Forms|What is the past form of 'steal'?|stole|stealed|stealing|stolen|1|steal – stole – stolen
+Verb Forms|What is the past participle form of 'steal'?|stolen|stoleen|stole|stealed|1|steal – stole – stolen
+Verb Forms|What is the past form of 'stick'?|stuck|sticks|sticking|sticked|1|stick – stuck – stuck
+Verb Forms|What is the past participle form of 'stick'?|stuck|sticken|stucken|sticks|1|stick – stuck – stuck
+Verb Forms|What is the past form of 'sting'?|stung|stings|stinged|stingen|1|sting – stung – stung
+Verb Forms|What is the past participle form of 'sting'?|stung|stingen|stings|stungen|1|sting – stung – stung
+Verb Forms|What is the past form of 'strike'?|struck|striked|strikes|strikeen|1|strike – struck – struck
+Verb Forms|What is the past participle form of 'strike'?|struck|strikes|striked|strikeen|1|strike – struck – struck
+Verb Forms|What is the past form of 'swear'?|swore|sworn|swears|swearing|1|swear – swore – sworn
+Verb Forms|What is the past participle form of 'swear'?|sworn|swears|sworeen|sweared|1|swear – swore – sworn
+Verb Forms|What is the past form of 'sweep'?|swept|sweeping|sweeped|sweepen|1|sweep – swept – swept
+Verb Forms|What is the past participle form of 'sweep'?|swept|sweeped|sweepen|swepten|1|sweep – swept – swept
+Verb Forms|What is the past form of 'swim'?|swam|swims|swimed|swum|1|swim – swam – swum
+Verb Forms|What is the past participle form of 'swim'?|swum|swamen|swimed|swam|1|swim – swam – swum
+Verb Forms|What is the past form of 'swing'?|swung|swinging|swings|swinged|1|swing – swung – swung
+Verb Forms|What is the past participle form of 'swing'?|swung|swungen|swingen|swinged|1|swing – swung – swung
+Verb Forms|What is the past form of 'take'?|took|takeing|takes|taken|1|take – took – taken
+Verb Forms|What is the past participle form of 'take'?|taken|took|tooken|takes|1|take – took – taken
+Verb Forms|What is the past form of 'teach'?|taught|teaching|teachs|teached|1|teach – taught – taught
+Verb Forms|What is the past participle form of 'teach'?|taught|teachen|taughten|teachs|1|teach – taught – taught
+Verb Forms|What is the past form of 'tear'?|tore|tearing|torn|teared|1|tear – tore – torn
+Verb Forms|What is the past participle form of 'tear'?|torn|toreen|tore|tears|1|tear – tore – torn
+Verb Forms|What is the past form of 'tell'?|told|tellen|telling|tells|1|tell – told – told
+Verb Forms|What is the past participle form of 'tell'?|told|tolden|tells|telled|1|tell – told – told
+Verb Forms|What is the past form of 'think'?|thought|thinking|thinken|thinks|1|think – thought – thought
+Verb Forms|What is the past participle form of 'think'?|thought|thoughten|thinked|thinks|1|think – thought – thought
+Verb Forms|What is the past form of 'throw'?|threw|throws|throwed|thrown|1|throw – threw – thrown
+Verb Forms|What is the past participle form of 'throw'?|thrown|throwed|throws|threwen|1|throw – threw – thrown
+Verb Forms|What is the past form of 'tread'?|trod|trodden|treads|treading|1|tread – trod – trodden
+Verb Forms|What is the past participle form of 'tread'?|trodden|troden|trod|treaded|1|tread – trod – trodden
+Verb Forms|What is the past form of 'understand'?|understood|understanded|understanden|understanding|1|understand – understood – understood
+Verb Forms|What is the past participle form of 'understand'?|understood|understooden|understands|understanded|1|understand – understood – understood
+Verb Forms|What is the past form of 'wake'?|woke|wakes|waked|wakeing|1|wake – woke – woken
+Verb Forms|What is the past participle form of 'wake'?|woken|woke|wakes|wokeen|1|wake – woke – woken
+Verb Forms|What is the past form of 'wear'?|wore|wears|weared|worn|1|wear – wore – worn
+Verb Forms|What is the past participle form of 'wear'?|worn|woreen|wore|weared|1|wear – wore – worn
+Verb Forms|What is the past form of 'weave'?|wove|weaves|weaved|weaveing|1|weave – wove – woven
+Verb Forms|What is the past participle form of 'weave'?|woven|weaved|wove|woveen|1|weave – wove – woven
+Verb Forms|What is the past form of 'weep'?|wept|weeps|weeping|weeped|1|weep – wept – wept
+Verb Forms|What is the past participle form of 'weep'?|wept|weepen|weeped|weeps|1|weep – wept – wept
+Verb Forms|What is the past form of 'win'?|won|winen|wins|wining|1|win – won – won
+Verb Forms|What is the past participle form of 'win'?|won|wonen|wined|winen|1|win – won – won
+Verb Forms|What is the past form of 'withdraw'?|withdrew|withdrawing|withdrawed|withdraws|1|withdraw – withdrew – withdrawn
+Verb Forms|What is the past participle form of 'withdraw'?|withdrawn|withdrewen|withdrawed|withdraws|1|withdraw – withdrew – withdrawn
+Verb Forms|What is the past form of 'write'?|wrote|writeing|writes|writed|1|write – wrote – written
+Verb Forms|What is the past participle form of 'write'?|written|wroteen|wrote|writed|1|write – wrote – written
+Verb Forms|What is the past form of 'overcome'?|overcame|overcomeing|overcomed|overcome|1|overcome – overcame – overcome
+Verb Forms|What is the past participle form of 'overcome'?|overcome|overcameen|overcame|overcomed|1|overcome – overcame – overcome
+Verb Forms|What is the past form of 'undertake'?|undertook|undertaked|undertakes|undertakeing|1|undertake – undertook – undertaken
+Verb Forms|What is the past participle form of 'undertake'?|undertaken|undertooken|undertook|undertakes|1|undertake – undertook – undertaken
+Verb Forms|What is the past form of 'withstand'?|withstood|withstanding|withstanden|withstands|1|withstand – withstood – withstood
+Verb Forms|What is the past participle form of 'withstand'?|withstood|withstanden|withstanded|withstands|1|withstand – withstood – withstood
+Verb Forms|What is the past form of 'slay'?|slew|slain|slaying|slays|1|slay – slew – slain
+Verb Forms|What is the past participle form of 'slay'?|slain|slays|slew|slewen|1|slay – slew – slain
+Verb Forms|He has already ___ . (go)|gone|went|goed|gos|1|have/has-এর পরে past participle: gone।
+Verb Forms|They ___ yesterday. (go)|went|gone|gos|goed|1|yesterday — past simple: went।
+Verb Forms|He has already ___ . (blow)|blown|blew|blowed|blows|1|have/has-এর পরে past participle: blown।
+Verb Forms|They ___ yesterday. (blow)|blew|blown|blows|blowed|1|yesterday — past simple: blew।
+Verb Forms|He has already ___ . (drive)|driven|drove|drived|drives|1|have/has-এর পরে past participle: driven।
+Verb Forms|They ___ yesterday. (drive)|drove|driven|drives|drived|1|yesterday — past simple: drove।
+Verb Forms|He has already ___ . (undertake)|undertaken|undertook|undertaked|undertakes|1|have/has-এর পরে past participle: undertaken।
+Verb Forms|They ___ yesterday. (undertake)|undertook|undertaken|undertakes|undertaked|1|yesterday — past simple: undertook।
+Verb Forms|He has already ___ . (wake)|woken|woke|waked|wakes|1|have/has-এর পরে past participle: woken।
+Verb Forms|They ___ yesterday. (wake)|woke|woken|wakes|waked|1|yesterday — past simple: woke।
+Verb Forms|He has already ___ . (speak)|spoken|spoke|speaked|speaks|1|have/has-এর পরে past participle: spoken।
+Verb Forms|They ___ yesterday. (speak)|spoke|spoken|speaks|speaked|1|yesterday — past simple: spoke।
+Verb Forms|He has already ___ . (choose)|chosen|chose|choosed|chooses|1|have/has-এর পরে past participle: chosen।
+Verb Forms|They ___ yesterday. (choose)|chose|chosen|chooses|choosed|1|yesterday — past simple: chose।
+Verb Forms|He has already ___ . (break)|broken|broke|breaked|breaks|1|have/has-এর পরে past participle: broken।
+Verb Forms|They ___ yesterday. (break)|broke|broken|breaks|breaked|1|yesterday — past simple: broke।
+Verb Forms|He has already ___ . (come)|come|came|comed|comes|1|have/has-এর পরে past participle: come।
+Verb Forms|They ___ yesterday. (come)|came|come|comes|comed|1|yesterday — past simple: came।
+Verb Forms|He has already ___ . (throw)|thrown|threw|throwed|throws|1|have/has-এর পরে past participle: thrown।
+Verb Forms|They ___ yesterday. (throw)|threw|thrown|throws|throwed|1|yesterday — past simple: threw।
+Verb Forms|He has already ___ . (bite)|bitten|bit|bited|bites|1|have/has-এর পরে past participle: bitten।
+Verb Forms|They ___ yesterday. (bite)|bit|bitten|bites|bited|1|yesterday — past simple: bit।
+Verb Forms|He has already ___ . (withdraw)|withdrawn|withdrew|withdrawed|withdraws|1|have/has-এর পরে past participle: withdrawn।
+Verb Forms|They ___ yesterday. (withdraw)|withdrew|withdrawn|withdraws|withdrawed|1|yesterday — past simple: withdrew।
+Verb Forms|He has already ___ . (hide)|hidden|hid|hided|hides|1|have/has-এর পরে past participle: hidden।
+Verb Forms|They ___ yesterday. (hide)|hid|hidden|hides|hided|1|yesterday — past simple: hid।
+Verb Forms|He has already ___ . (drink)|drunk|drank|drinked|drinks|1|have/has-এর পরে past participle: drunk।
+Verb Forms|They ___ yesterday. (drink)|drank|drunk|drinks|drinked|1|yesterday — past simple: drank।
+Verb Forms|He has already ___ . (see)|seen|saw|seed|sees|1|have/has-এর পরে past participle: seen।
+Verb Forms|They ___ yesterday. (see)|saw|seen|sees|seed|1|yesterday — past simple: saw।
+Verb Forms|He has already ___ . (write)|written|wrote|writed|writes|1|have/has-এর পরে past participle: written।
+Verb Forms|They ___ yesterday. (write)|wrote|written|writes|writed|1|yesterday — past simple: wrote।
+Verb Forms|He has already ___ . (forbid)|forbidden|forbade|forbided|forbids|1|have/has-এর পরে past participle: forbidden।
+Verb Forms|They ___ yesterday. (forbid)|forbade|forbidden|forbids|forbided|1|yesterday — past simple: forbade।
+Verb Forms|He has already ___ . (sink)|sunk|sank|sinked|sinks|1|have/has-এর পরে past participle: sunk।
+Verb Forms|They ___ yesterday. (sink)|sank|sunk|sinks|sinked|1|yesterday — past simple: sank।
+Verb Forms|He has already ___ . (awake)|awoken|awoke|awaked|awakes|1|have/has-এর পরে past participle: awoken।
+Verb Forms|They ___ yesterday. (awake)|awoke|awoken|awakes|awaked|1|yesterday — past simple: awoke।
+Verb Forms|He has already ___ . (forgive)|forgiven|forgave|forgived|forgives|1|have/has-এর পরে past participle: forgiven।
+Verb Forms|They ___ yesterday. (forgive)|forgave|forgiven|forgives|forgived|1|yesterday — past simple: forgave।
+Verb Forms|He has already ___ . (sing)|sung|sang|singed|sings|1|have/has-এর পরে past participle: sung।
+Verb Forms|They ___ yesterday. (sing)|sang|sung|sings|singed|1|yesterday — past simple: sang।
+Verb Forms|He has already ___ . (give)|given|gave|gived|gives|1|have/has-এর পরে past participle: given।
+Verb Forms|They ___ yesterday. (give)|gave|given|gives|gived|1|yesterday — past simple: gave।
+Verb Forms|He has already ___ . (wear)|worn|wore|weared|wears|1|have/has-এর পরে past participle: worn।
+Verb Forms|They ___ yesterday. (wear)|wore|worn|wears|weared|1|yesterday — past simple: wore।
+Verb Forms|He has already ___ . (grow)|grown|grew|growed|grows|1|have/has-এর পরে past participle: grown।
+Verb Forms|They ___ yesterday. (grow)|grew|grown|grows|growed|1|yesterday — past simple: grew।
+Verb Forms|He has already ___ . (eat)|eaten|ate|eated|eats|1|have/has-এর পরে past participle: eaten।
+Verb Forms|They ___ yesterday. (eat)|ate|eaten|eats|eated|1|yesterday — past simple: ate।
+Verb Forms|He has already ___ . (tear)|torn|tore|teared|tears|1|have/has-এর পরে past participle: torn।
+Verb Forms|They ___ yesterday. (tear)|tore|torn|tears|teared|1|yesterday — past simple: tore।
+Verb Forms|He has already ___ . (arise)|arisen|arose|arised|arises|1|have/has-এর পরে past participle: arisen।
+Verb Forms|They ___ yesterday. (arise)|arose|arisen|arises|arised|1|yesterday — past simple: arose।
+Verb Forms|He has already ___ . (fall)|fallen|fell|falled|falls|1|have/has-এর পরে past participle: fallen।
+Verb Forms|They ___ yesterday. (fall)|fell|fallen|falls|falled|1|yesterday — past simple: fell।
+Verb Forms|He has already ___ . (become)|become|became|becomed|becomes|1|have/has-এর পরে past participle: become।
+Verb Forms|They ___ yesterday. (become)|became|become|becomes|becomed|1|yesterday — past simple: became।
+Verb Forms|He has already ___ . (shake)|shaken|shook|shaked|shakes|1|have/has-এর পরে past participle: shaken।
+Verb Forms|They ___ yesterday. (shake)|shook|shaken|shakes|shaked|1|yesterday — past simple: shook।
+Verb Forms|He has already ___ . (run)|run|ran|runed|runs|1|have/has-এর পরে past participle: run।
+Verb Forms|They ___ yesterday. (run)|ran|run|runs|runed|1|yesterday — past simple: ran।
+Verb Forms|He has already ___ . (swear)|sworn|swore|sweared|swears|1|have/has-এর পরে past participle: sworn।
+Verb Forms|They ___ yesterday. (swear)|swore|sworn|swears|sweared|1|yesterday — past simple: swore।
+Verb Forms|He has already ___ . (know)|known|knew|knowed|knows|1|have/has-এর পরে past participle: known।
+Verb Forms|They ___ yesterday. (know)|knew|known|knows|knowed|1|yesterday — past simple: knew।
+Verb Forms|He has already ___ . (ring)|rung|rang|ringed|rings|1|have/has-এর পরে past participle: rung।
+Verb Forms|They ___ yesterday. (ring)|rang|rung|rings|ringed|1|yesterday — past simple: rang।
+Verb Forms|He has already ___ . (begin)|begun|began|begined|begins|1|have/has-এর পরে past participle: begun।
+Verb Forms|They ___ yesterday. (begin)|began|begun|begins|begined|1|yesterday — past simple: began।
+Verb Forms|He has already ___ . (fly)|flown|flew|flyed|flys|1|have/has-এর পরে past participle: flown।
+Verb Forms|They ___ yesterday. (fly)|flew|flown|flys|flyed|1|yesterday — past simple: flew।
+Verb Forms|He has already ___ . (shrink)|shrunk|shrank|shrinked|shrinks|1|have/has-এর পরে past participle: shrunk।
+Verb Forms|They ___ yesterday. (shrink)|shrank|shrunk|shrinks|shrinked|1|yesterday — past simple: shrank।
+Verb Forms|He has already ___ . (freeze)|frozen|froze|freezed|freezes|1|have/has-এর পরে past participle: frozen।
+Verb Forms|They ___ yesterday. (freeze)|froze|frozen|freezes|freezed|1|yesterday — past simple: froze।
+Verb Forms|He has already ___ . (weave)|woven|wove|weaved|weaves|1|have/has-এর পরে past participle: woven।
+Verb Forms|They ___ yesterday. (weave)|wove|woven|weaves|weaved|1|yesterday — past simple: wove।
+Verb Forms|He has already ___ . (overcome)|overcome|overcame|overcomed|overcomes|1|have/has-এর পরে past participle: overcome।
+Verb Forms|They ___ yesterday. (overcome)|overcame|overcome|overcomes|overcomed|1|yesterday — past simple: overcame।
+Verb Forms|What is the past form of 'lie (মিথ্যা বলা)'?|lied|lay|lain|laid|1|lie (মিথ্যা বলা) – lied – lied।
+Verb Forms|What is the past form of 'lie (শোয়া)'?|lay|lied|laid|lain|1|lie (শোয়া) – lay – lain।
+Verb Forms|What is the past form of 'lay (স্থাপন করা)'?|laid|lay|lied|lain|1|lay – laid – laid।
+Verb Forms|What is the past form of 'hang (ফাঁসি দেওয়া)'?|hanged|hung|hang|hunged|1|hang (ফাঁসি) – hanged; ঝোলানো অর্থে hung।
+Verb Forms|What is the past form of 'hang (ঝোলানো)'?|hung|hanged|hangen|hunged|1|hang (ঝোলানো) – hung – hung।
+Verb Forms|What is the past form of 'find (খুঁজে পাওয়া)'?|found|founded|find|finded|1|find – found – found।
+Verb Forms|What is the past form of 'found (প্রতিষ্ঠা করা)'?|founded|found|fund|finded|1|found – founded – founded।
+Verb Forms|What is the past form of 'fly (ওড়া)'?|flew|flied|flown|flyed|1|fly – flew – flown।
+Verb Forms|What is the past form of 'flow (প্রবাহিত হওয়া)'?|flowed|flew|flown|flowen|1|flow – flowed – flowed।
+Verb Forms|What is the past form of 'rise (ওঠা)'?|rose|raised|risen|rised|1|rise – rose – risen; raise – raised।
+Verb Forms|What is the past form of 'raise (তোলা)'?|raised|rose|risen|rised|1|raise – raised – raised।
+Verb Forms|What is the past form of 'fall (পড়া)'?|fell|felled|fallen|falled|1|fall – fell – fallen।
+Verb Forms|What is the past form of 'fell (কেটে ফেলা)'?|felled|fell|fallen|falled|1|fell (গাছ কাটা) – felled।
+Verb Forms|What is the past form of 'wind (ঘড়িতে দম দেওয়া)'?|wound|winded|wind|wounded|1|wind – wound – wound।
+Verb Forms|What is the past form of 'wound (আহত করা)'?|wounded|wound|winded|woundn|1|wound – wounded।
