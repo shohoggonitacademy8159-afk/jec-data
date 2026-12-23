@@ -1,0 +1,29 @@
+M|বিন্যাস ও সমাবেশ|ARRANGE শব্দের অক্ষরগুলো কত উপায়ে সাজানো যায় যাতে R দুটি পাশাপাশি না থাকে?|৯০০|৩৬০|৯৪০|১২৬০|1|মোট ৭!/(২!২!) = ১২৬০; R দুটি একসঙ্গে ৬!/২! = ৩৬০; তাই ১২৬০ − ৩৬০ = ৯০০।
+M|বর্গ ও ঘন|(0.004)² = ?|0.000016|0.0016|0.00016|0.006|1|4² = 16, দশমিকের পর ৬ ঘর।
+M|ল.সা.গু ও গ.সা.গু|দুটি সংখ্যার ল.সা.গু ৩৬ ও গ.সা.গু ৬। একটি সংখ্যা ১২ হলে অপরটি কত?|১৮|৯|১২|১৫|1|৩৬ × ৬ ÷ ১২ = ১৮।
+M|বীজগণিত|a²b³/(c²d) কে a³b²/(cd³) দ্বারা ভাগ করলে ভাগফল কত?|bd²/(ac)|ab²/(cd)|b²c/(ad)|ab/(cd)|1|গুণ করে উল্টানো ভাজক: (a²b³·cd³)/(c²d·a³b²) = bd²/(ac)।
+M|লাভ-ক্ষতি|টাকায় ১০টি ও ১৫টি দরে সমান সংখ্যক লিচু কিনে টাকায় ১২টি দরে বেচলে লাভ বা ক্ষতি কত?|লাভ বা ক্ষতি কিছুই হবে না|৩০% লাভ|২৫% লাভ|২৫% ক্ষতি|1|৩০টি করে কিনলে খরচ ৩ + ২ = ৫ টাকায় ৬০টি, অর্থাৎ টাকায় ১২টি।
+M|বীজগণিত|[(a − b) + b(a − b)] ÷ (a − b) = ?|1 + b|a + b|(1 + b)/(1 − b)|1 − b|1|(a − b)(1 + b) ÷ (a − b)।
+M|জ্যামিতি|ত্রিভুজের বাহুগুলো একই ক্রমে বাড়ালে উৎপন্ন বহিঃস্থ কোণ তিনটির সমষ্টি কত?|৩৬০°|১৮০°|২৭০°|১৬০°|1|যেকোনো বহুভুজের বহিঃস্থ কোণের সমষ্টি ৩৬০°।
+M|বীজগণিত|4a² − 1 ও 2a² + a − 1 এর গ.সা.গু কত?|2a − 1|2a + 1|a + 1|a − 1|1|(2a − 1)(2a + 1) এবং (2a − 1)(a + 1)।
+M|শতকরা|৭৫ টাকার কত শতাংশ ৩০ টাকা?|৪০%|৩৫%|২৫%|৩৭.৫%|1|৩০/৭৫ × ১০০ = ৪০।
+M|ভগ্নাংশ|কোন ভগ্নাংশটি ক্ষুদ্রতম?|১১/১৪|১৭/২১|৫/৬|১২/১৫|1|১১/১৪ ≈ ০.৭৮৬; অন্যগুলো ০.৮ বা তার বেশি।
+M|পরিমিতি|কোনো বৃত্তের ব্যাস তিনগুণ করলে ক্ষেত্রফল কতগুণ হবে?|৯ গুণ|৩ গুণ|৬ গুণ|১২ গুণ|1|ক্ষেত্রফল ব্যাসার্ধের বর্গের সমানুপাতিক।
+M|সংখ্যা|০, ১, ২, ৩, ৪ অঙ্কগুলো প্রতিটি একবার ব্যবহার করে গঠিত পাঁচ অঙ্কের বৃহত্তম ও ক্ষুদ্রতম সংখ্যার যোগফল কত?|৫৩৪৪৪|৫৩২৪৪|৫৩৪৪২|৫৩৪৪৬|1|৪৩২১০ + ১০২৩৪ = ৫৩৪৪৪।
+M|অনুপাত|পিতা ও পুত্রের বয়সের যোগফল ৭০ বছর। ৭ বছর আগে তাদের বয়সের অনুপাত ছিল ৬ : ১। ৫ বছর পর অনুপাত কত হবে?|৩ : ১|৫ : ১|৭ : ২|৪ : ১|1|পুত্র ১৫, পিতা ৫৫; ৫ বছর পর ৬০ : ২০।
+M|শতকরা|একটি বর্গাকার জমির দৈর্ঘ্য ২০% বাড়ানো ও প্রস্থ ১০% কমানো হলে ক্ষেত্রফল কত পরিবর্তিত হবে?|৮% বাড়বে|১০% বাড়বে|৫% বাড়বে|২% বাড়বে|1|১.২ × ০.৯ = ১.০৮।
+M|সেট|একটি স্কুলে ৭০% ছাত্র ফুটবল, ৭৫% হকি ও ৮০% ক্রিকেট পছন্দ করে। কমপক্ষে কত শতাংশ ছাত্র তিনটিই পছন্দ করে?|২৫%|৩০%|৩৫%|৫০%|1|৭০ + ৭৫ + ৮০ − ২ × ১০০ = ২৫।
+I|Sentence|Which one is an imperative sentence?|Stand up.|It has been raining since morning.|I shall go to college.|Momin is singing a song.|1|আদেশ বা অনুরোধ বোঝায়।
+I|Vocabulary|The synonym of 'truce' is—|ceasefire|trifle|strong|turbulent|1|truce = যুদ্ধবিরতি।
+I|Parts of speech|'Who', 'which' and 'what' used to join clauses are—|Relative pronouns|Reflexive pronouns|Indefinite pronouns|Demonstrative pronouns|1|প্রশ্নে ব্যবহৃত হলে interrogative।
+I|Preposition|The writer was popular ___ young readers.|with|at|of|for|1|popular with।
+I|Subject-Verb Agreement|Neither the moon nor the stars ___ visible last night.|were|was|are|had been|1|neither...nor-এ কাছের subject (stars) অনুযায়ী verb।
+I|Article|Which sentence is correct?|He is an MA.|He is a MA.|He is MA.|He is the MA.|1|M উচ্চারণ 'এম', স্বরধ্বনি দিয়ে শুরু।
+I|Voice|Passive form of 'Never tell a lie':|Let a lie never be told.|A lie is never told.|A lie is never be told.|Never a lie told.|1|Imperative-এর passive Let দিয়ে।
+I|Voice|Passive form of 'You must shut these doors':|These doors must be shut.|These must be shut doors.|Shut must be the doors.|The doors must shut.|1|modal + be + V3।
+I|Vocabulary|The profession or science of teaching is called—|Pedagogy|Linguistics|Teachership|History|1|Pedagogy।
+I|Idiom|'Out and out' means—|thoroughly|wholeheartedly|not at all|brave|1|সম্পূর্ণভাবে।
+I|Narration|Amin said, "I shall go to school." (Indirect)|Amin said that he would go to school.|Amin said that I shall go to school.|Amin said that I would go to school.|Amin said that he will go to school.|1|shall → would, I → he।
+I|Vocabulary|'Syntax' refers to—|the arrangement of words into sentences|a supplementary tax|manner of speech|a synchronizing act|1|বাক্যগঠনরীতি।
+I|Translation|'I am sick of him'-এর সঠিক বাংলা কোনটি?|আমি তাকে সহ্য করতে পারি না|সে আমাকে অসুস্থ করেছে|আমি জানি সে অসুস্থ|তার জন্য আমি অসুস্থ|1|be sick of = বিরক্ত।
+I|Literature|'To err is human, to forgive divine' — whose line is this?|Alexander Pope|P. B. Shelley|John Milton|Shakespeare|1|An Essay on Criticism।
