@@ -16,8 +16,11 @@ for i in range(1,len(blocks),2):
         if meta['ans'] not in q[1]:err.append((n,'ans not in opts'));continue
         q[2]=q[1].index(meta['ans'])
     ex='\n'.join(lines).strip()
-    ok=[l[2:].split(':',1)[0].strip() for l in lines if l.startswith('✅ ')]
-    bad=[l[2:].split(':',1)[0].strip() for l in lines if l.startswith('❌ ')]
+    def lab(l):
+        t=l[2:];m=[o for o in q[1] if t.startswith(o+':')]
+        return max(m,key=len) if m else t.split(':',1)[0].strip()
+    ok=[lab(l) for l in lines if l.startswith('✅ ')]
+    bad=[lab(l) for l in lines if l.startswith('❌ ')]
     if ok!=[q[1][q[2]]]:err.append((n,'ok mismatch',ok,q[1][q[2]]))
     if sorted(bad+ok)!=sorted(q[1]):err.append((n,'opts cover',bad,q[1]))
     q[3]=ex
