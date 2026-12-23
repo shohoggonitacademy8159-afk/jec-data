@@ -1,0 +1,18 @@
+B|সমাস|কোনটি ব্যতিহার বহুব্রীহি সমাসের উদাহরণ?|কানাকানি|হাতেখড়ি|দশানন|পীতাম্বর|1|কানে কানে যে কথা; একই শব্দ দুবার বসে পারস্পরিক ক্রিয়া বোঝায়।
+B|প্রকৃতি-প্রত্যয়|'সত্য' শব্দের প্রকৃতি ও প্রত্যয় কোনটি?|সৎ + য|সতি + অ|সৎ + অ|সতি + য|1|সৎ + য = সত্য (তদ্ধিত)।
+B|সন্ধি|সন্ধিতে কিসের মিলন হয়?|ধ্বনির|বর্ণের|শব্দের|পদের|1|সন্নিহিত দুটি ধ্বনির মিলন।
+B|এক কথায় প্রকাশ|'গমনের ইচ্ছা'-কে এক কথায় কী বলে?|জিগমিষা|জুগুপ্সা|গমনেচ্ছা|জঙ্গম|1|জুগুপ্সা = নিন্দা বা ঘৃণা।
+I|Literature|Which literary device gives human qualities to non-human things?|Personification|Simile|Hyperbole|Irony|1|ব্যক্তিরূপ আরোপ।
+I|Idiom|The phrase 'spill the beans' means—|tell a secret|waste food|make a mistake|start a fight|1|গোপন কথা ফাঁস করা।
+I|Vocabulary|Synonym of 'obfuscate'—|confuse|clarify|illuminate|simplify|1|অস্পষ্ট করা।
+I|Subject-Verb Agreement|The board insisted that the CEO ___ a revised plan.|submit|submits|will submit|has submitted|1|insist that-এর পর subjunctive (base form)।
+I|Subject-Verb Agreement|A number of students ___ absent, but the number of absentees ___ small.|were; was|was; were|is; are|has; have|1|a number of = বহুবচন; the number of = একবচন।
+I|Proverb|'A penny saved is a penny ___.'|earned|lost|spent|wasted|1|সঞ্চয়ই উপার্জন।
+I|Literature|In Shakespeare's 'Othello', the tragic flaw of the hero is—|jealousy|ambition|indecision|pride|1|ইয়াগোর প্ররোচনায় ঈর্ষা।
+I|Vocabulary|Synonym of 'pusillanimous'—|cowardly|courageous|transparent|loquacious|1|ভীরু।
+I|Vocabulary|Synonym of 'eloquent'—|expressive|silent|confused|ordinary|1|বাগ্মী।
+I|Vocabulary|Antonym of 'alacrity'—|reluctance|enthusiasm|swiftness|clarity|1|alacrity = আগ্রহী তৎপরতা।
+I|Vocabulary|Synonym of 'perfunctory'—|cursory|thorough|diligent|meticulous|1|দায়সারা।
+I|Vocabulary|Antonym of 'coercive'—|gentle|progressive|promoting|opinionated|1|coercive = জবরদস্তিমূলক।
+I|Article|The intruder stood quietly ___.|for a few moments|for the few moments|for few time|for moments|1|a few + countable plural।
+I|Literature|'Knowledge comes, but wisdom lingers' — the line is by—|Tennyson|Shelley|Keats|T. S. Eliot|1|'Locksley Hall' কবিতা।
