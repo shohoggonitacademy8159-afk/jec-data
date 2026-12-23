@@ -1,0 +1,34 @@
+B|সাহিত্য|বাংলা চলিত গদ্যরীতির প্রবর্তক কে?|প্রমথ চৌধুরী|ঈশ্বরচন্দ্র বিদ্যাসাগর|রবীন্দ্রনাথ ঠাকুর|মোতাহের হোসেন চৌধুরী|1|'সবুজপত্র' পত্রিকার মাধ্যমে।
+B|বর্ণ|বাংলায় পরাশ্রয়ী বর্ণ কয়টি?|১টি|৩টি|৫টি|৪টি|2|ং, ঃ, ঁ।
+B|সন্ধি|'দ্যুলোক' শব্দের সঠিক সন্ধিবিচ্ছেদ কোনটি?|দুই + লোক|দুঃ + লোক|দিব্ + লোক|দ্বি + লোক|3|নিপাতনে সিদ্ধ।
+B|বানান|সমাসবদ্ধ পদে ণত্ব বিধান খাটে না—এর উদাহরণ কোনটি?|রতন|অনুষ্ঠান|অগ্রনায়ক|আপন|3|অগ্র + নায়ক, সমাসে 'ন' অপরিবর্তিত।
+B|প্রকৃতি-প্রত্যয়|ধাতুর সঙ্গে যে প্রত্যয় যুক্ত হয় তাকে কী বলে?|তদ্ধিত প্রত্যয়|শব্দ প্রত্যয়|ধাতু প্রত্যয়|কৃৎ প্রত্যয়|4|শব্দের সঙ্গে তদ্ধিত।
+B|এক কথায় প্রকাশ|'অভ্যর্থনার জন্য অগ্রসর হওয়া'—এক কথায় কী?|অগ্রগামী|প্রত্যুদ্গমন|স্বাগতম|শুভ পদার্পণ|2|প্রত্যুদ্গমন।
+B|শব্দ|'পেয়ারা' শব্দটি কোন ভাষা থেকে এসেছে?|বাংলা|হিন্দি|পর্তুগিজ|ফারসি|3|পর্তুগিজ পেরা।
+B|বাগধারা|'তামার বিষ' বাগধারার অর্থ কী?|অপচয়|কৃপণের কড়ি|অর্থের কুপ্রভাব|ক্ষণস্থায়ী বস্তু|3|টাকার অহংকার।
+B|বাগধারা|'গুণহীনের ব্যর্থ আস্ফালন' বোঝাতে কোন প্রবাদ ব্যবহৃত হয়?|আসলে মুঘল নেই, ঢেঁকি ঘরে চাঁদোয়া|ঘুঘু দেখেছ ফাঁদ দেখনি|কানা ছেলের নাম পদ্মলোচন|অসারের তর্জন-গর্জন সার|4|অসার লোকের হম্বিতম্বি।
+B|উপসর্গ|কোন শব্দে 'পরা' উপসর্গটি বিপরীত অর্থে ব্যবহৃত?|পরায়ণ|পরাকাষ্ঠা|পরাভব|পরাক্রান্ত|3|পরাভব = পরাজয়।
+B|সমাস|'বীণাপাণি' কোন সমাস?|ব্যধিকরণ বহুব্রীহি|অলুক বহুব্রীহি|ব্যতিহার বহুব্রীহি|মধ্যপদলোপী বহুব্রীহি|1|বীণা পাণিতে যার; পূর্বপদ ও পরপদ ভিন্ন বিভক্তিতে।
+B|বর্ণ|বাংলা বর্ণমালার উৎস কোন লিপি?|দেবনাগরী|খরোষ্ঠী|তিব্বতি|ব্রাহ্মী|4|ব্রাহ্মী থেকে কুটিল লিপি হয়ে বাংলা।
+B|পদ|'মরি! মরি!' আবেগ শব্দে কী প্রকাশ পায়?|যন্ত্রণা|উচ্ছ্বাস (প্রশংসা)|বিরক্তি|সম্মতি|2|প্রশংসাসূচক অব্যয়।
+B|যতিচিহ্ন|সম্বোধন পদের পরে কোন বিরামচিহ্ন বসে?|দাঁড়ি|কমা|সেমিকোলন|কোলন|2|যেমন: রহিম, এদিকে এসো।
+B|পরিভাষা|'Book Post'-এর পরিভাষা কী?|ডাকঘর|লেখস্বত্ব|খোলা ডাক|উপবিধি|3|খোলা ডাক।
+B|শব্দ|কোনটি দেশি শব্দ?|গঞ্জ|লুঙ্গি|খোকা|সম্রাট|3|লুঙ্গি বর্মি, গঞ্জ ফারসি, সম্রাট তৎসম।
+B|সমাস|কোনটি রূপক কর্মধারয় সমাস?|কালস্রোত|করপল্লব|কচুকাটা|করকমল|1|কাল রূপ স্রোত; করকমল উপমিত কর্মধারয়।
+B|শব্দ|'উষ্ণীষ' শব্দের অর্থ কী?|পাগড়ি|শীতের অনুভূতি|অত্যন্ত গরম|ঈষদুষ্ণ|1|শিরোভূষণ।
+B|লিঙ্গ|'নাটিকা' শব্দটি কোন অর্থে স্ত্রীবাচক?|বৃহদর্থে|সমার্থে|বিপরীতার্থে|ক্ষুদ্রার্থে|4|ছোট নাটক।
+B|বাগধারা|'শিরে সংক্রান্তি' বাগধারার অর্থ কী?|মাথার বোঝা|মহাবিপদ পার হওয়া|মাথাব্যথা|আসন্ন বিপদ|4|আসন্ন বিপদ।
+I|Sentence|Negative form of 'He tried his best':|He did not stay unmoved.|He did not turn all stones.|He did not try a little.|He left no stone unturned.|4|অর্থ অপরিবর্তিত রেখে negative।
+I|Right Form of Verb|She was used to ___ the poor.|help|helping|helped|to help|2|be used to + gerund।
+I|Parts of speech|The noun form of 'brief' is—|briefly|brevity|brieve|briefing|2|brevity।
+I|Right Form of Verb|It is high time we ___ our habits.|should change|changed|had changed|change|2|It is high time + past।
+I|Preposition|Curd is made ___ milk.|by|from|of|in|2|রূপান্তর বোঝাতে from।
+I|Right Form of Verb|If he ___ a human being, he would understand.|had been|is|was|were|4|unreal present-এ were।
+I|Vocabulary|Antonym of 'benign'—|kind|malignant|peaceful|blessed|2|benign = নিরীহ বা ক্ষতিহীন।
+I|Phrasal verb|Do not ___ till tomorrow what you can do today.|put to|put off|put left|put on|2|put off = স্থগিত করা।
+I|Parts of speech|In 'Tell us a tale about a tail', the word 'tale' is a—|verb|adverb|adjective|noun|4|গল্প।
+I|Sentence|Simple form of 'Move or die':|If you move, you will die.|Move and die.|In case of your failure to move, you will die.|You move, you will die.|3|একটি finite verb রেখে।
+I|Spelling|Which word is correctly spelt?|Omnious|Extencion|Hesitasion|Mischievous|4|Ominous, Extension, Hesitation।
+I|Vocabulary|Opposite of 'sluggish'—|heavy|dull|animated|slow|3|sluggish = অলস।
+I|Voice|Passive of 'I saw him play':|He was seen playing by me.|Play was seen him by me.|He was seen to play by me.|He was seen by me play.|3|passive-এ bare infinitive 'to' যুক্ত হয়।
+I|Vocabulary|'Bootleg' means—|import|smuggle|export|distribute|2|অবৈধভাবে তৈরি বা পাচার করা।
