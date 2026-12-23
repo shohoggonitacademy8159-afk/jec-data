@@ -1,0 +1,42 @@
+Geoffrey Chaucer|Geoffrey Chaucer is known as the—|Father of English poetry|Father of English prose|Father of English drama|Father of English novel|1|তাঁর 'The Canterbury Tales' বিখ্যাত।
+Geoffrey Chaucer|How many pilgrims are there in 'The Canterbury Tales' (with Chaucer)?|30|29|24|12|1|২৯ জন তীর্থযাত্রী ও চসার নিজে।
+William Shakespeare|How many plays did Shakespeare write (commonly accepted)?|37|30|40|154|1|১৫৪টি সনেট।
+William Shakespeare|Which is a Roman play by Shakespeare?|Julius Caesar|Hamlet|Othello|The Tempest|1|Antony and Cleopatra, Coriolanus-ও রোমান নাটক।
+William Shakespeare|'Frailty, thy name is woman!' is from—|Hamlet|Macbeth|King Lear|Othello|1|হ্যামলেটের সংলাপ।
+William Shakespeare|Shylock is a character in—|The Merchant of Venice|Twelfth Night|As You Like It|The Tempest|1|ইহুদি মহাজন।
+William Shakespeare|Which is considered Shakespeare's last complete play?|The Tempest|Hamlet|King Lear|Macbeth|1|প্রায় ১৬১১ সালে।
+John Milton|'Paradise Lost' is written in—|blank verse|heroic couplet|ballad meter|free verse|1|অন্ত্যমিলহীন পেন্টামিটার।
+John Milton|How many books are there in 'Paradise Lost' (final version)?|12|10|9|24|1|১৬৭৪ সালের সংস্করণে ১২টি।
+John Milton|'Lycidas' is a—|pastoral elegy|sonnet|epic|ode|1|বন্ধু এডওয়ার্ড কিংয়ের মৃত্যুতে।
+John Donne|John Donne is the leader of which school of poetry?|Metaphysical|Romantic|Lake|Pre-Raphaelite|1|'metaphysical' শব্দটি ড্রাইডেন ও জনসনের দেওয়া।
+John Donne|'Death, be not proud' is a poem by—|John Donne|George Herbert|Andrew Marvell|John Milton|1|Holy Sonnet 10।
+Francis Bacon|Francis Bacon is called the father of English—|essay|novel|drama|poetry|1|১৫৯৭ সালে 'Essays'।
+Francis Bacon|'Reading maketh a full man' is from Bacon's essay—|Of Studies|Of Truth|Of Love|Of Friendship|1|Of Studies।
+William Wordsworth|'Lyrical Ballads' (1798) was published jointly by—|Wordsworth and Coleridge|Keats and Shelley|Byron and Shelley|Wordsworth and Southey|1|রোমান্টিক যুগের সূচনা।
+William Wordsworth|'The Prelude' is Wordsworth's—|autobiographical poem|drama|novel|elegy|1|কবির মানসিক বিকাশের কাহিনি।
+William Wordsworth|'The Child is father of the Man' — this line is by—|Wordsworth|Coleridge|Keats|Blake|1|'My Heart Leaps Up'।
+S. T. Coleridge|'Kubla Khan' was written by—|Coleridge|Wordsworth|Byron|Keats|1|আফিমের ঘোরে দেখা স্বপ্ন থেকে।
+S. T. Coleridge|'Water, water, every where, Nor any drop to drink' is from—|The Rime of the Ancient Mariner|Kubla Khan|Christabel|Dejection: An Ode|1|কোলরিজ।
+Lord Byron|'Childe Harold's Pilgrimage' is by—|Lord Byron|Shelley|Keats|Scott|1|বায়রন।
+P. B. Shelley|'If Winter comes, can Spring be far behind?' is from—|Ode to the West Wind|To a Skylark|Ozymandias|Adonais|1|শেলি।
+P. B. Shelley|'Adonais' is an elegy on the death of—|John Keats|Lord Byron|Edward King|Arthur Hallam|1|শেলি রচিত।
+John Keats|'A thing of beauty is a joy for ever' is the opening line of—|Endymion|Ode on a Grecian Urn|Hyperion|To Autumn|1|কিটস।
+John Keats|'Beauty is truth, truth beauty' is from—|Ode on a Grecian Urn|Ode to a Nightingale|To Autumn|Endymion|1|কিটস।
+Alfred Tennyson|'In Memoriam' was written on the death of—|Arthur Henry Hallam|John Keats|Edward King|his father|1|টেনিসনের বন্ধু।
+Alfred Tennyson|Tennyson was the Poet Laureate of—|Queen Victoria's reign|Elizabeth I|George III|Edward VII|1|১৮৫০ থেকে।
+Charles Dickens|'Oliver Twist' was written by—|Charles Dickens|Thomas Hardy|George Eliot|Jane Austen|1|ডিকেন্স।
+Charles Dickens|Which novel by Dickens is set in London and Paris during the French Revolution?|A Tale of Two Cities|Great Expectations|Hard Times|Bleak House|1|'It was the best of times...'।
+Jane Austen|Which is not a novel by Jane Austen?|Middlemarch|Emma|Persuasion|Sense and Sensibility|1|Middlemarch জর্জ এলিয়টের।
+Thomas Hardy|'Tess of the d'Urbervilles' was written by—|Thomas Hardy|D. H. Lawrence|Charles Dickens|George Eliot|1|হার্ডির ওয়েসেক্স উপন্যাস।
+Thomas Hardy|Hardy's novels are mostly set in the fictional region of—|Wessex|Yoknapatawpha|Middlemarch|Lilliput|1|দক্ষিণ-পশ্চিম ইংল্যান্ড।
+Charlotte Brontë|'Jane Eyre' was written by—|Charlotte Brontë|Emily Brontë|Anne Brontë|Jane Austen|1|১৮৪৭ সালে।
+Oscar Wilde|'The Importance of Being Earnest' is a—|comedy|tragedy|novel|epic|1|অস্কার ওয়াইল্ডের কমেডি।
+Oscar Wilde|'The Picture of Dorian Gray' was written by—|Oscar Wilde|G. B. Shaw|R. L. Stevenson|H. G. Wells|1|ওয়াইল্ডের একমাত্র উপন্যাস।
+G. B. Shaw|'Pygmalion' was written by—|G. B. Shaw|Oscar Wilde|J. M. Synge|Sean O'Casey|1|এলিজা ডুলিটল চরিত্র।
+G. B. Shaw|G. B. Shaw won the Nobel Prize in Literature in—|1925|1913|1948|1907|1|শ' অস্কারও পান (১৯৩৯)।
+T. S. Eliot|'The Waste Land' was published in—|1922|1915|1930|1940|1|আধুনিক কবিতার মাইলফলক।
+T. S. Eliot|'Murder in the Cathedral' is a verse drama by—|T. S. Eliot|W. B. Yeats|Christopher Fry|G. B. Shaw|1|টমাস বেকেটের হত্যা নিয়ে।
+George Orwell|'Animal Farm' is an allegory of—|the Russian Revolution and Stalinism|the French Revolution|World War I|the American Civil War|1|১৯৪৫ সালে।
+George Orwell|George Orwell's real name was—|Eric Arthur Blair|Samuel Clemens|Mary Ann Evans|H. H. Munro|1|জন্ম ভারতের মতিহারিতে।
+Virginia Woolf|'Mrs Dalloway' uses which narrative technique?|stream of consciousness|epistolary|picaresque|allegory|1|চেতনাপ্রবাহ রীতি।
+Virginia Woolf|'A Room of One's Own' is—|an extended essay on women and fiction|a novel|a play|a poem|1|১৯২৯ সালে।

@@ -1,0 +1,55 @@
+Parts of speech|In 'He runs fast', 'fast' is a/an—|adverb|adjective|noun|verb|1|ক্রিয়াকে বিশেষায়িত করছে।
+Parts of speech|In 'He kept a fast', 'fast' is a/an—|noun|adverb|adjective|verb|1|উপবাস অর্থে বিশেষ্য।
+Parts of speech|Which of the following is an abstract noun?|honesty|honest|honestly|honour bound|1|গুণবাচক বিশেষ্য।
+Parts of speech|The collective noun for a group of ships is—|fleet|herd|bunch|flock|1|a fleet of ships।
+Parts of speech|Which word is a conjunction?|although|above|always|almost|1|দুটি clause যুক্ত করে।
+Parts of speech|In 'The rich are not always happy', 'rich' is used as a—|noun|adjective|adverb|verb|1|the + adjective = বহুবচন বিশেষ্য।
+Parts of speech|Which is a reflexive pronoun?|myself|mine|my|me|1|কর্তার ওপর ক্রিয়ার প্রতিফলন।
+Parts of speech|The plural of 'criterion' is—|criteria|criterions|criterias|criterion|1|গ্রিক উৎস।
+Parts of speech|The plural of 'phenomenon' is—|phenomena|phenomenons|phenomenas|phenomenon|1|গ্রিক উৎস।
+Parts of speech|Which word is both a noun and a verb?|record|happy|quickly|beautiful|1|ঝোঁকভেদে ভিন্ন উচ্চারণ।
+Tense|By the time we arrived, the train ___.|had left|has left|left|leaves|1|অতীতের দুটি কাজের আগেরটিতে past perfect।
+Tense|She ___ here since 2020.|has been living|is living|lives|lived|1|since/for-এর সঙ্গে present perfect continuous।
+Tense|I ___ him yesterday.|met|have met|had met|meet|1|নির্দিষ্ট অতীত সময়ে simple past।
+Tense|Look! The baby ___.|is sleeping|sleeps|slept|has slept|1|চলমান কাজ।
+Tense|He will have finished the work ___ next Monday.|by|since|from|at|1|future perfect-এ by।
+Right Form of Verb|Had I known it, I ___ you.|would have told|would tell|will tell|had told|1|third conditional।
+Right Form of Verb|I wish I ___ a bird.|were|was|am|had|1|অবাস্তব ইচ্ছায় were।
+Right Form of Verb|He talks as if he ___ everything.|knew|knows|know|had know|1|as if + past।
+Right Form of Verb|The committee ___ divided in their opinion.|were|was|is|has|1|সদস্যরা আলাদা মত দিলে collective noun বহুবচন।
+Right Form of Verb|Bread and butter ___ my favourite breakfast.|is|are|were|have|1|একক ধারণা বোঝালে একবচন।
+Subject-Verb Agreement|Each of the boys ___ a prize.|gets|get|are getting|have got|1|each একবচন।
+Subject-Verb Agreement|The news ___ good.|is|are|were|have been|1|news একবচন।
+Subject-Verb Agreement|Mathematics ___ my favourite subject.|is|are|were|have|1|বিষয়ের নাম একবচন।
+Subject-Verb Agreement|Either you or he ___ responsible.|is|are|am|were|1|কাছের subject অনুযায়ী।
+Subject-Verb Agreement|The cattle ___ grazing in the field.|are|is|was|has|1|cattle সর্বদা বহুবচন।
+Article|He is ___ honest man.|an|a|the|no article|1|h অনুচ্চারিত।
+Article|She is ___ European.|a|an|the|no article|1|উচ্চারণ 'ইউ', ব্যঞ্জনধ্বনি।
+Article|___ Nile is the longest river in Africa.|The|A|An|No article|1|নদীর নামের আগে the।
+Article|He goes to ___ bed at ten.|no article|the|a|an|1|উদ্দেশ্য অনুযায়ী ব্যবহারে article বসে না।
+Preposition|He is fond ___ music.|of|for|with|in|1|fond of।
+Preposition|She is good ___ mathematics.|at|in|on|for|1|good at।
+Preposition|I have been waiting ___ two hours.|for|since|from|by|1|সময়ের দৈর্ঘ্যে for।
+Preposition|He died ___ cholera.|of|from|by|with|1|রোগে মৃত্যু: die of।
+Preposition|The thief was sentenced ___ death.|to|for|with|of|1|sentenced to।
+Preposition|He congratulated me ___ my success.|on|for|at|with|1|congratulate on।
+Narration|He said to me, "Where are you going?" (Indirect)|He asked me where I was going.|He asked me where was I going.|He said me where I was going.|He asked to me where I am going.|1|প্রশ্নবোধক থেকে assertive ক্রম।
+Narration|She said, "I am tired." (Indirect)|She said that she was tired.|She said that I am tired.|She said that she is tired.|She told that she was tired.|1|tense পরিবর্তন।
+Narration|He said, "Let's go out." (Indirect)|He proposed that they should go out.|He said let's go out.|He told that they go out.|He ordered to go out.|1|Let's → propose/suggest।
+Voice|Passive of 'Open the door':|Let the door be opened.|The door is opened.|The door was opened.|Let the door opened.|1|imperative-এর passive।
+Voice|Passive of 'They are building a bridge':|A bridge is being built by them.|A bridge is built by them.|A bridge was being built by them.|A bridge has been built by them.|1|present continuous passive।
+Voice|Active of 'The letter was written by her':|She wrote the letter.|She writes the letter.|She has written the letter.|She had written the letter.|1|past simple।
+Vocabulary|Synonym of 'ephemeral'—|short-lived|eternal|essential|enormous|1|ক্ষণস্থায়ী।
+Vocabulary|Antonym of 'verbose'—|concise|wordy|lengthy|talkative|1|verbose = বাগাড়ম্বরপূর্ণ।
+Vocabulary|Synonym of 'ubiquitous'—|omnipresent|rare|unique|hidden|1|সর্বব্যাপী।
+Vocabulary|Synonym of 'candid'—|frank|cunning|shy|rude|1|অকপট।
+Vocabulary|Antonym of 'frugal'—|extravagant|thrifty|economical|careful|1|frugal = মিতব্যয়ী।
+Vocabulary|Synonym of 'meticulous'—|careful|careless|hasty|lazy|1|খুঁতখুঁতে, যত্নশীল।
+Vocabulary|Antonym of 'benevolent'—|malevolent|generous|kind|charitable|1|benevolent = দয়ালু।
+Vocabulary|One who cannot be corrected is—|incorrigible|invincible|inaudible|illegible|1|অসংশোধনীয়।
+Vocabulary|A person who looks on the bright side is—|an optimist|a pessimist|a fatalist|a cynic|1|আশাবাদী।
+Vocabulary|A speech made without preparation is—|extempore|verbatim|monologue|soliloquy|1|উপস্থিত বক্তৃতা।
+Vocabulary|'A bolt from the blue' means—|an unexpected event|a lightning strike|a happy event|a planned attack|1|অপ্রত্যাশিত ঘটনা।
+Vocabulary|'To bury the hatchet' means—|to make peace|to hide weapons|to start a war|to dig a hole|1|শত্রুতা ভুলে যাওয়া।
+Vocabulary|'At sixes and sevens' means—|in confusion|in a hurry|at a fixed time|in order|1|বিশৃঙ্খল অবস্থা।
+Vocabulary|'A white elephant' means—|a costly but useless possession|a rare animal|a peaceful person|a valuable gift|1|ব্যয়বহুল অথচ অকেজো।
