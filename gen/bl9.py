@@ -1,5 +1,7 @@
 # নবম-দশম শ্রেণির বাংলা ভাষার ব্যাকরণ ও নির্মিতি (২০২৬) থেকে প্রশ্ন তৈরি
-import random
+import random,sys
+sys.path.insert(0,'gen')
+from bl9v import HV
 R = random.Random(99)
 OUT = []
 def add(ch, q, a, ds, e):
@@ -175,7 +177,7 @@ for w, v, t in SM:
     lab = t
     ds = pick([x for x in ALLT if FAM[x] != f], 3, lambda d: False)
     add(CH, f"'{w}' কোন সমাস?", lab, ds, f"ব্যাসবাক্য: {v}; তাই এটি {t} সমাস।")
-    add(CH, f"'{w}' সমস্তপদের ব্যাসবাক্য কোনটি?", v, pick([x[1] for x in SM if x[0] != w], 3, lambda d: False), f"{w} = {v} ({t})।")
+    add(CH, f"'{w}' সমস্তপদের ব্যাসবাক্য কোনটি?", v, HV[w].split(','), f"{w} = {v} ({t})।")
 SUBK = ['দ্বিগু কর্মধারয়','মধ্যপদলোপী কর্মধারয়','উপমান কর্মধারয়','উপমিত কর্মধারয়','রূপক কর্মধারয়']
 SUBB = ['সমানাধিকার বহুব্রীহি','ব্যধিকরণ বহুব্রীহি','পদলোপী বহুব্রীহি','ব্যতিহার বহুব্রীহি','অলুক বহুব্রীহি','সংখ্যাবাচক বহুব্রীহি']
 for w, v, t in SM:
