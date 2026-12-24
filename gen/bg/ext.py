@@ -4,7 +4,7 @@ import json,glob,sys,os
 D=os.path.dirname(os.path.abspath(__file__));N,C=sys.argv[1:3];L=[];seen=set()
 for f in sorted(glob.glob(D+'/../../qx/*.json')):
     for x in json.load(open(f,encoding='utf-8')).get('docs',[]):
-        if x.get('s')!='bl' or C not in str({k:v for k,v in x.items() if k not in('pk','q')}): continue
+        if x.get('s')!='bl' or (C[1:]!=(x.get('ch') or x.get('c') or x.get('t')) if C[0]=='=' else C not in str({k:v for k,v in x.items() if k not in('pk','q')})): continue
         for q in x.get('pk') or [x['q']]:
             k=(q[0],tuple(q[1]))
             if '📖' in (q[3] or '') or k in seen: continue
