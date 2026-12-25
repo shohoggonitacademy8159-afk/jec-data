@@ -1,0 +1,66 @@
+A bright|shiny=;brilliant=;brittle:সহজে ভাঙে এমন
+A clever|smart=;intelligent=;cunning:ধূর্ত
+A scarce|rare=;insufficient=;scary:ভীতিকর
+A hollow|empty=;void=;shallow:অগভীর
+A honest|truthful=;sincere=;modest:বিনয়ী
+A knowledge|wisdom=;learning=;education:শিক্ষা
+A polite|courteous=;civil=;polished:মার্জিত
+A optimist|idealist:আদর্শবাদী;realist:বাস্তববাদী;opportunist:সুযোগসন্ধানী
+A exterior|outer=;external=;superior:উচ্চতর
+A artificial|synthetic=;fake=;artistic:শিল্পসম্মত
+A permanent|lasting=;eternal:চিরন্তন;prominent:বিশিষ্ট
+A majority|most=;plurality:সর্বাধিক কিন্তু অর্ধেকের কম ভোট;maturity:পরিপক্বতা
+A generous|liberal=;charitable:দানশীল;genuine:খাঁটি
+A false|untrue=;fake=;faulty:ত্রুটিপূর্ণ
+A crooked|bent=;curved=;cruel:নিষ্ঠুর
+A inferior|lower=;poor:নিম্নমানের;interior:ভেতরের
+A lend|loan=;send:পাঠানো;grant:মঞ্জুর করা
+A mercy|pity=;compassion=;charity:দানশীলতা
+A cheap|low-priced=;inexpensive=;cheerful:আনন্দিত
+A expand|enlarge=;extend=;expend:ব্যয় করা
+A rural|rustic=;pastoral=;plural:বহুবচন
+A poverty|need:অভাব;hardship:কষ্ট;property:সম্পত্তি
+A rare|scarce=;unusual=;raw:কাঁচা
+A wise|sensible=;prudent=;witty:রসিক
+A hatred|enmity:শত্রুতা;dislike=;jealousy:ঈর্ষা
+A vice|sin:পাপ;evil=;voice:কণ্ঠস্বর
+A guilty|criminal:অপরাধী;ashamed:লজ্জিত;blameworthy=
+A brave|bold=;courageous=;brief:সংক্ষিপ্ত
+A strong|powerful=;sturdy=;stern:কঠোর
+A safe|secure=;protected=;saved:রক্ষা পাওয়া
+A seldom|rarely=;hardly=;sometimes:মাঝে মাঝে
+S brief|long!;brisk:চটপটে;belief:বিশ্বাস
+S shrewd|foolish!;shy:লাজুক;rude:অভদ্র
+S rude|polite!;crude:অপরিশোধিত;ruthless:নির্দয়
+S zeal|apathy!;seal:সিলমোহর;zone:অঞ্চল
+S humble|proud!;humid:আর্দ্র;noble:মহৎ
+S victory|defeat!;victim:ভুক্তভোগী;history:ইতিহাস
+S kind|cruel!;kindred:আত্মীয়;keen:আগ্রহী
+S hinder|assist!;hide:লুকানো;hurry:তাড়া করা
+S assist|hinder!;resist:প্রতিরোধ করা;insist:জোর দেওয়া
+S adequate|insufficient!;accurate:নির্ভুল;advanced:অগ্রসর
+S generous|miserly!;genuine:খাঁটি;general:সাধারণ
+S fake|genuine!;faint:ক্ষীণ;fatal:মারাত্মক
+S chief|subordinate!;cheap:সস্তা;principle:নীতি
+S mend|damage!;bend:বাঁকানো;amend:আইন বা লেখা সংশোধন করা
+S error|accuracy!;terror:আতঙ্ক;horror:বিভীষিকা
+S enormous|tiny!;numerous:অসংখ্য;anonymous:নামহীন
+S honest|deceitful!;honorary:অবৈতনিক;humble:বিনয়ী
+S wealthy|poor!;healthy:সুস্থ;worthy:যোগ্য
+S weary|fresh!;wary:সতর্ক;worried:চিন্তিত
+S buy|sell!;borrow:ধার নেওয়া;bring:আনা
+S neat|messy!;near:নিকটে;net:জাল, নিট
+S delicate|sturdy!;delicious:সুস্বাদু;dedicated:নিবেদিত
+S obstinate|flexible!;obvious:স্পষ্ট;obsolete:অপ্রচলিত
+S begin|finish!;belong:অধিকারে থাকা;behave:আচরণ করা
+S dangerous|safe!;disastrous:সর্বনাশা;generous:উদার
+S jealous|content!;zealous:উদ্যমী;generous:উদার
+S brave|timid!;grave:গুরুতর;brief:সংক্ষিপ্ত
+S gloomy|cheerful!;glossy:চকচকে;greedy:লোভী
+S peculiar|ordinary!;popular:জনপ্রিয়;particular:নির্দিষ্ট
+S attempt|abandon!;tempt:প্রলুব্ধ করা;attend:উপস্থিত থাকা
+S sorrow|joy!;sore:ব্যথাযুক্ত;borrow:ধার নেওয়া
+S end|commence!;extend:বাড়ানো;exclude:বাদ দেওয়া
+S courteous|rude!;courageous:সাহসী;curious:কৌতূহলী
+S prompt|slow!;proper:সঠিক;prone:প্রবণ
+S friend|enemy!;fiend:শয়তান;stranger:অপরিচিত
