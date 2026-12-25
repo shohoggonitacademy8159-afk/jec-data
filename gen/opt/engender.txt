@@ -1,0 +1,73 @@
+F god|godess;goddes;deity:common gender; a god or goddess
+F gentleman|gentlelady;gentlemaid;gentlewife
+F ram|lamb:a young sheep;rammess;doe:feminine of 'buck'
+F steward|stewardes;stewardine;stewarda
+F bull|ox:a castrated bull;bullock:a young or castrated bull;calf:a young cow or bull
+F father-in-law|stepmother:feminine of 'stepfather';godmother:feminine of 'godfather';mother-in-laws
+F tiger|tigeress;tigres;leopardess:feminine of 'leopard'
+F wizard|wizardess;wich;enchantress:feminine of 'enchanter'
+F husband|bride:feminine of 'bridegroom';widow:feminine of 'widower';fiancée:feminine of 'fiancé'
+F duke|dukess;dutchess;dukine
+F sir|sirress;lady:feminine of 'lord' or 'gentleman';mistress:feminine of 'master'
+F fox|foxess;foxen;cub:a young fox
+F king|kingess;princess:feminine of 'prince';empress:feminine of 'emperor'
+F hero|heroin:a drug, not a person;heroess;heroyne
+F bridegroom|bridegroomess;bridesmaid:the bride's attendant;wife:feminine of 'husband'
+F poet|poetes;poetine;poetrix
+F uncle|niece:feminine of 'nephew';ant:an insect;uncless
+F lad|ladess;ladie;lash:not a person; a whip stroke
+F sultan|sultaness;sultanine;sultanate:the state ruled by a sultan
+F actor|actoress;actres;actrine
+F peacock|peacockess;peafowl:common gender;peachen
+F czar|czaress;czarine;czarevna:daughter of a czar
+F waiter|waiteress;waitres;waitrix
+F widower|widowess;wife:feminine of 'husband';widowen
+F monk|monkess;non;abbess:feminine of 'abbot'
+F emperor|emperess;emperoress;queen:feminine of 'king'
+F son|daughter-in-law:feminine of 'son-in-law';sister:feminine of 'brother';doughter
+F heir|heires;heirine;heirloom:property handed down in a family
+F lord|lordess;landlady:feminine of 'landlord';ladyship:a title of respect
+F cock|chicken:the young one, or its meat;cockess;peahen:feminine of 'peacock'
+F master|masteress;mistres;mastress
+F landlord|landlordess;land-mistress;lady:feminine of 'lord'
+F host|hostes;hosten;hostel:a lodging house
+F horse|horsess;foal:a young horse;colt:a young male horse
+F stag|stagess;fawn:a young deer;mare:feminine of 'horse'
+F nephew|nephewess;neice;aunt:feminine of 'uncle'
+F priest|priestes;prioress:feminine of 'prior';preistess
+F count|counteress;countes;duchess:feminine of 'duke'
+F he-goat|her-goat;goatess;kid:a young goat
+F signor|signoress;signorina:an unmarried Italian lady;signorita
+F gander|gosling:a young goose;ganderess;geese:plural of 'goose'
+F milkman|milkwife;milkmade;milkwomaness
+F lion|liones;lionness;lioncub
+F manager|managress;managerine;manageres
+F bachelor|bacheloress;widow:feminine of 'widower';bride:feminine of 'bridegroom'
+F prince|princes:plural of 'prince';prinsess;queen:feminine of 'king'
+F author|authores;authorine;authority:power or a body in charge
+F drake|duckling:a young duck;drakess;goose:feminine of 'gander'
+M niece|cousin:common gender;uncle:masculine of 'aunt';nefew
+M milkmaid|milkboy;milker:one who milks; common gender;milkmaster
+M queen|prince:masculine of 'princess';emperor:masculine of 'empress';duke:masculine of 'duchess'
+M lady|laddie:a young boy;landlord:masculine of 'landlady';duke:masculine of 'duchess'
+M mistress|mister:a title before a man's name;host:masculine of 'hostess';mistor
+M landlady|landowner:common gender;lord:masculine of 'lady';landmaster
+M goddess|godson:a male godchild;godfather:masculine of 'godmother';goddesser
+M goose|gosling:a young goose;drake:masculine of 'duck';gooser
+M wife|bridegroom:masculine of 'bride';widower:masculine of 'widow';housewife:a woman who manages a home
+M actress|acter;actist;activist:one who works for a cause
+M mother-in-law|stepfather:masculine of 'stepmother';godfather:masculine of 'godmother';fathers-in-law:plural form
+M peahen|peafowl:common gender;peachick:a young peafowl;cock:masculine of 'hen'
+M hostess|hoster;guest:common gender;hostel:a lodging house
+M mare|stag:masculine of 'hind';foal:a young horse;pony:a small horse; common gender
+M cow|bison:a wild animal; common gender;calf:a young cow or bull;ram:masculine of 'ewe'
+M sultana|sultanate:the state ruled by a sultan;sultor;sheikh:masculine of 'sheikha'
+M empress|empire:the state ruled by an emperor;king:masculine of 'queen';emperess
+M czarina|czarist:a supporter of the czar;czarevich:son of a czar;czarer
+M princess|principal:head of a college;king:masculine of 'queen';princer
+M witch|witcher;magician:common gender;wizzard
+M authoress|authority:power or a body in charge;authorer;editor:common gender
+M countess|counter:a table for service;county:a district;duke:masculine of 'duchess'
+M heroine|heroic:adjective of 'hero';heron:a bird;heroin:a drug
+M lioness|lionheart:a brave person;leopard:masculine of 'leopardess';lioner
+M daughter|son-in-law:masculine of 'daughter-in-law';brother:masculine of 'sister';sun:the star
