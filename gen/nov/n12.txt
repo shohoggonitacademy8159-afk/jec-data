@@ -1,0 +1,40 @@
+@dbbl-tco|ডাচ্-বাংলা ব্যাংক পিএলসি (DBBL)|ট্রেইনি ক্যাশ অফিসার|2026-11-20
+I|Antonym|Choose the word opposite in meaning to 'humble': Despite his considerable achievements, the scientist remained humble.|Respectful|Modest|Grateful|Arrogant|Reserved|4|Humble = বিনয়ী; বিপরীত arrogant = অহংকারী। Modest সমার্থক।
+I|Antonym|Choose the word opposite in meaning to 'cooperate': The two departments agreed to cooperate to complete the project before the deadline.|Communicate|Compete|Participate|Coordinate|Question|2|Cooperate = সহযোগিতা করা; compete = প্রতিযোগিতা করা।
+I|Antonym|Choose the word opposite in meaning to 'prohibit': Company regulations prohibit employees from disclosing confidential customer information.|Permit|Discourage|Restrict|Penalize|Prevent|1|Prohibit = নিষেধ করা; permit = অনুমতি দেওয়া।
+I|Synonym|Choose the word that can substitute 'precise': The engineer provided a precise estimate of the materials required for the project.|Accurate|Achievement|Approximate|Reliable|Major|1|Precise = accurate = নিখুঁত; approximate = আনুমানিক (বিপরীত)।
+I|Synonym|Choose the word that can substitute 'vacant': The warehouse remained vacant for several months after the company relocated.|Available|Occupied|Abandoned|Spacious|Empty|5|Vacant = empty = খালি; occupied বিপরীত।
+I|Synonym|Choose the word that can substitute 'polite': The receptionist remained polite despite the customer's repeated complaints.|Rude|Reserved|Courteous|Optimistic|Sad|3|Polite = courteous = ভদ্র; rude বিপরীত।
+I|Synonym|Choose the word that can substitute 'strengthen': The government introduced new measures to strengthen the country's banking sector.|Regulate|Improve|Monitor|Expand|Contract|2|এখানে strengthen = অবস্থা ভালো করা = improve।
+I|Prefix, Suffix|Choose the option where the prefix or suffix has been wrongly used.|Misplace|Unlogical|Useful|Incomplete|Nonverbal|2|শুদ্ধ: illogical। l-এর আগে il- বসে: illegal, illiterate।
+I|Prefix|Choose the option where the prefix has been wrongly used.|Unfair|Irregular|Inregular|Irrelevant|Impolite|3|r-এর আগে ir- বসে: irregular। m, p-এর আগে im-: impolite।
+I|Suffix|Choose the option where the suffix has been wrongly used.|Movement|Agreement|Peaceful|Bravement|Kindness|4|শুদ্ধ noun: bravery।
+I|Suffix|Choose the option where the word formation is wrong.|Payation|Appreciation|Sadness|Development|Happiness|1|শুদ্ধ noun: payment।
+I|Vocabulary|The team continued working on the assignment despite several unexpected ...|benefits|assets|achievements|improvements|obstacles|5|despite বিপরীত ভাব চায়: বাধা (obstacles) সত্ত্বেও কাজ চলল।
+I|Preposition|The report was prepared ... the basis of information collected from different branches.|in|on|by|at|for|2|on the basis of = ভিত্তিতে।
+I|Preposition|The employees worked ... pressure to meet the approaching deadline.|with|inside|within|under|below|4|under pressure = চাপের মধ্যে।
+I|Vocabulary|The applicant's lack of communication skills was considered a major ... during the interview.|weakness|benefit|advantage|achievement|action|1|lack (ঘাটতি) নেতিবাচক, তাই weakness।
+M|সম্ভাব্যতা|A bag contains 7 red balls and 5 blue balls. If one ball is selected randomly, what is the probability of selecting a blue ball?|5/12|7/12|5/7|1/4|None of these|1|5/(7 + 5) = 5/12।
+M|গড়|The average of five numbers is 24. If four of the numbers are 18, 20, 25, and 27, what is the fifth number?|28|30|32|34|None of these|2|120 − 90 = 30।
+M|সুদ|A person deposits Tk 8,000 in a bank at a simple interest rate of 5% per annum. How much interest will be earned after three years?|Tk 600|Tk 800|Tk 1000|Tk 1200|None of these|4|I = Prt/100 = 8000 × 5 × 3/100 = 1200।
+M|অনুপাত|The ratio of male to female employees in a company is 4:5. If there are 44 male employees, how many employees are there in total?|55|66|99|129|None of these|3|44/4 = 11; মোট 9 × 11 = 99।
+M|শতকরা|A store offers a 20% discount on a product originally priced at Tk 1,500. What is the selling price after the discount?|Tk 1100|Tk 1200|Tk 1300|Tk 1440|None of these|2|1500 × 0.8 = 1200।
+M|পরিমিতি|The base of a triangle is 20 m, and its perpendicular height is 9 m. What is its area?|60 m²|90 m²|144 m²|180 m²|None of these|2|½ × 20 × 9 = 90।
+M|লাভ-ক্ষতি|A shopkeeper buys an article for Tk 500 and sells it for Tk 575. What is the profit percentage?|10%|12%|15%|20%|None of these|3|75/500 × 100 = 15%।
+M|ভগ্নাংশ|A water tank is 3/5 full. If its total capacity is 500 liters, how much more water is needed to fill it completely?|150 liters|180 liters|200 liters|250 liters|None of these|3|বাকি 2/5 × 500 = 200।
+M|বীজগণিত: সমীকরণ|The total cost of 4 pens and 3 notebooks is Tk 340. If each pen costs Tk 25, what is the price of one notebook?|Tk 60|Tk 68|Tk 72|Tk 80|None of these|4|(340 − 100)/3 = 80।
+M|বীজগণিত: সমীকরণ|The sum of the ages of two brothers is 54 years. If the elder brother is 8 years older than the younger brother, what is the age of the younger brother?|21 years|23 years|28 years|30 years|None of these|2|(54 − 8)/2 = 23।
+M|বীজগণিত: সমীকরণ|The sum of four consecutive even numbers is 76. What is the largest number?|14|18|20|22|None of these|4|গড় 19 ⇒ 16, 18, 20, 22।
+M|শতকরা|A store sold 70% of its available stock. If 90 units remain unsold, how many units were originally available?|240|280|300|480|None of these|3|30% = 90 ⇒ 100% = 300।
+IT|হার্ডওয়্যার: মেমোরি|Which of the following types of computer memory loses its stored data when the power is turned off?|RAM|ROM|Hard Disk|Flash Drive|None of these|1|RAM অস্থায়ী (volatile); ROM, hard disk ও flash drive স্থায়ী।
+BD|প্রত্নস্থল|How many UNESCO World Heritage Sites are there in Bangladesh?|3|4|5|7|None of these|1|৩টি: ষাট গম্বুজ মসজিদ (বাগেরহাট, ১৯৮৫), পাহাড়পুর বৌদ্ধবিহার (১৯৮৫), সুন্দরবন (১৯৯৭)।
+BD|ইতিহাস|Who founded the Mughal Empire in the Indian subcontinent?|Aurangzeb|Akbar|Humayun|Babar|None of these|4|বাবর, ১৫২৬, পানিপথের প্রথম যুদ্ধ। শেষ সম্রাট দ্বিতীয় বাহাদুর শাহ জাফর।
+IN|ইতিহাস|Which country appointed the first female Prime Minister in the world?|Germany|New Zealand|Sri Lanka|Argentina|None of these|3|সিরিমাভো বন্দরনায়েকে, শ্রীলঙ্কা, ১৯৬০।
+IN|ভূগোল|Which is the largest ocean in the world?|Indian Ocean|Atlantic Ocean|Southern Ocean|Arctic Ocean|None of these|5|বৃহত্তম ও গভীরতম প্রশান্ত মহাসাগর, অপশনে নেই। ক্ষুদ্রতম আর্কটিক।
+IN|জলবায়ু সম্মেলন|Which city hosted the COP31 in 2026?|Istanbul|Adana|Ankara|Antalya|None of these|4|তুরস্কের আনতালিয়া।
+IN|টেকসই উন্নয়ন|Which Sustainable Development Goal (SDG) is related with poverty alleviation?|SDG 1|SDG 3|SDG 7|SDG 10|None of these|1|SDG 1 দারিদ্র্য বিলোপ, 2 ক্ষুধামুক্তি, 3 স্বাস্থ্য, 4 শিক্ষা, 5 লিঙ্গসমতা, 13 জলবায়ু।
+IN|ভূগোল|Which one of the following is a Nordic but not a Scandinavian country?|Denmark|Finland|Norway|Sweden|None of these|2|স্ক্যান্ডিনেভিয়ান: ডেনমার্ক, নরওয়ে, সুইডেন। নর্ডিক: এ তিনটি + ফিনল্যান্ড ও আইসল্যান্ড।
+IN|সংস্থা|In which year was the Asian Development Bank (ADB) established?|1966|1970|1971|1975|None of these|1|১৯৬৬; সদর ম্যানিলা, ফিলিপাইন। বাংলাদেশ সদস্য হয় ১৯৭৩ সালে।
+IN|সংস্থা|Which United Nations organization primarily focuses on international public health?|UNICEF|UNDP|FAO|WHO|None of these|4|WHO, জেনেভা; বিশ্ব স্বাস্থ্য দিবস ৭ এপ্রিল। FAO খাদ্য ও কৃষি (রোম)।
+BD|স্থাপনা|Who designed the National Parliament Building (Jatiya Sangsad Bhaban) of Bangladesh?|F. R. Khan|Louis I. Kahn|Muzharul Islam|Le Corbusier|None of these|2|লুই আই কান (যুক্তরাষ্ট্র); উদ্বোধন ২৮ জানুয়ারি ১৯৮২, এলাকা ২১৫ একর, ভবন ৯ তলা। এফ আর খান সিয়ার্স টাওয়ারের প্রকৌশলী।
+S|পরিবেশ|Which of the following is a renewable source of energy?|Coal|Natural Gas|Solar Energy|Petroleum|None of these|3|নবায়নযোগ্য: সৌর, বায়ু, জলবিদ্যুৎ, বায়োগ্যাস। কয়লা, গ্যাস, তেল জীবাশ্ম জ্বালানি।

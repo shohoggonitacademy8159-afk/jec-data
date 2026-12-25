@@ -1,0 +1,38 @@
+@coast-nurse|বাংলাদেশ কোস্ট গার্ড (পিএসসি)|সিনিয়র স্টাফ নার্স|2026-11-19
+=include n10.txt
+নার্সিং|রোগী পরিচর্যা|Which one is the sign of severe dehydration?|normal blood pressure|sunken eyes|moist tongue|craving for water|2|তীব্র পানিশূন্যতায় চোখ বসে যায়, জিভ শুকায়, চামড়া টানলে ধীরে ফেরে, প্রস্রাব কমে।
+নার্সিং|রক্ত সঞ্চালন|What should be your first step if a transfusion reaction occurs?|call the doctor|give steroid|stop transfusion|give antihistamine|3|আগে রক্ত দেওয়া বন্ধ, এরপর স্যালাইনে শিরাপথ চালু রেখে চিকিৎসককে জানানো।
+নার্সিং|ফ্লুইড|Normal saline contains:|5% dextrose solution|0.45% NaCl solution|0.9% NaCl solution|10% dextrose solution|3|0.9% NaCl রক্তের সমঘনত্বের (isotonic); 0.45% হলো half normal saline।
+S|জীব: মানবদেহ|Bile is produced by which organ?|liver|gall bladder|stomach|spleen|1|পিত্তরস যকৃতে তৈরি, পিত্তথলিতে জমা হয়; চর্বি হজমে সাহায্য করে।
+নার্সিং|ইনজেকশন|At an injection site, before giving an injection, the cleaning motion is-|circular|zig-zag|up-down|random|1|মাঝখান থেকে বাইরের দিকে বৃত্তাকারে পরিষ্কার করা হয়, যাতে জীবাণু ভেতরে না ফেরে।
+নার্সিং|জরুরি সেবা|In case of cardiac arrest your first reaction should be-|medicine|oxygen|CPR|opening I/V cannula|3|দ্রুত CPR রক্ত চলাচল ধরে রাখে; প্রাপ্তবয়স্কে চাপ ও শ্বাসের অনুপাত ৩০:২।
+নার্সিং|হাসপাতাল|Heart disease is treated in-|ICU|CCU|PICU|HDU|2|CCU = Coronary Care Unit; PICU শিশুদের নিবিড় পরিচর্যা; HDU = High Dependency Unit।
+S|জীব: মানবদেহ|Function of WBC is-|to carry oxygen|to control bleeding|to prevent infection|to produce vitamins|3|শ্বেত কণিকা রোগ প্রতিরোধ করে; লোহিত কণিকা অক্সিজেন বহন করে; অণুচক্রিকা রক্ত জমাট বাঁধায়।
+S|জীব: স্বাস্থ্য|Most common organism causing urinary tract infection (UTI) is-|Staph aureus|E. coli|Candida albicans|Pseudomonas aeruginosa|2|অন্ত্রের ব্যাকটেরিয়া E. coli অধিকাংশ মূত্রনালির সংক্রমণ ঘটায়।
+S|জীব: মানবদেহ|Adrenal gland is located in-|brain|neck|abdomen|thorax|3|উদরে প্রতিটি বৃক্কের ওপরে; অ্যাড্রেনালিন নিঃসরণ করে। পিটুইটারি মস্তিষ্কে, থাইরয়েড গলায়।
+S|জীব: মানবদেহ|Which bone is commonly referred to as the "Breast bone"?|scapula|femur|clavicle|sternum|4|Sternum = উরঃফলক; scapula = কাঁধের হাড়; clavicle = কলারবোন; femur = দীর্ঘতম হাড়।
+S|জীব: মানবদেহ|Which is an endocrine gland?|thyroid gland|parotid gland|sublingual gland|mammary gland|1|অন্তঃক্ষরা গ্রন্থি নালিহীন, হরমোন রক্তে দেয়: থাইরয়েড, পিটুইটারি, অ্যাড্রেনাল। লালাগ্রন্থি নালিযুক্ত।
+S|জীব: মানবদেহ|Which organ is the primary site of drug metabolism in the human body?|kidneys|lungs|liver|spleen|3|ওষুধ ভাঙে যকৃতে, বের হয় প্রধানত বৃক্ক দিয়ে।
+নার্সিং|রক্ত সংগ্রহ|Best site for collection of venous blood-|basilic vein|cephalic vein|median cephalic vein|median cubital vein|4|কনুইয়ের ভাঁজে median cubital vein বড়, ওপরের দিকে ও স্থির।
+S|জীব: মানবদেহ|Normal saturation of oxygen in blood is-|70-80%|85-90%|90-92%|97-100%|4|সুস্থ মানুষের SpO₂ সাধারণত ৯৫-১০০%; pulse oximeter দিয়ে মাপা হয়।
+S|জীব: মানবদেহ|Normal blood pH in a healthy adult ranges within-|6.80-7.20|7.35-7.45|7.50-7.60|7.80-8.00|2|রক্ত সামান্য ক্ষারীয়; ৭.৩৫-এর নিচে acidosis, ৭.৪৫-এর ওপরে alkalosis।
+S|জীব: মানবদেহ|Which of the following organs is responsible for insulin production and secretion?|liver|kidney|pancreas|heart|3|অগ্ন্যাশয়ের বিটা কোষ; অভাবে ডায়াবেটিস।
+S|জীব: মানবদেহ|Part of the large intestine is-|esophagus|stomach|duodenum|ascending colon|4|বৃহদন্ত্র: সিকাম, কোলন, মলাশয়। Duodenum ক্ষুদ্রান্ত্রের প্রথম অংশ।
+S|জীব: স্বাস্থ্য|Which infection is transmitted by blood transfusion?|hepatitis A|tuberculosis|measles|hepatitis B|4|রক্তে ছড়ায়: হেপাটাইটিস বি ও সি, এইচআইভি, সিফিলিস, ম্যালেরিয়া। হেপাটাইটিস এ ও ই দূষিত পানি-খাবারে।
+S|জীব: স্বাস্থ্য|Which one of the following is a communicable disease?|diabetes mellitus|mental disease|tuberculosis|hypertension|3|যক্ষ্মা বাতাসে ছড়ায়; জীবাণু Mycobacterium tuberculosis, আবিষ্কারক রবার্ট কখ (১৮৮২)।
+S|জীব: ভিটামিন|Fat soluble vitamin is-|vit A|vit C|riboflavin|pyridoxine|1|চর্বিতে দ্রবণীয়: এ, ডি, ই, কে। পানিতে দ্রবণীয়: বি কমপ্লেক্স ও সি।
+নার্সিং|টিকা|Which route is appropriate for BCG vaccination?|I/M|I/V|subcutaneous|intradermal|4|বিসিজি বাম বাহুর ওপরের অংশে ত্বকের মধ্যে দেওয়া হয়; যক্ষ্মার টিকা।
+নার্সিং|টিকা|Vaccine not included in EPI schedule-|measles|hepatitis B|oral polio virus|hepatitis C|4|হেপাটাইটিস সি-র টিকা নেই। বাংলাদেশে EPI চালু ৭ এপ্রিল ১৯৭৯।
+S|পদার্থ: যন্ত্র, স্বাস্থ্য|Instrument used to measure BP is-|thermometer|stethoscope|sphygmomanometer|manometer|3|Sphygmomanometer রক্তচাপ মাপে; stethoscope হৃৎস্পন্দন শোনে; manometer গ্যাসের চাপ মাপে।
+S|জীব: স্বাস্থ্য|Normal fasting blood sugar is-|7 mmol/L|7.8 mmol/L|11.1 mmol/L|3.5-5.6 mmol/L|4|খালি পেটে ৭.০ mmol/L বা বেশি হলে ডায়াবেটিসের মাত্রা; মাঝেরটি pre-diabetes।
+S|জীব: মানবদেহ|Normal daily urine output in an adult male is-|500 ml|800 ml|1200-1500 ml|3500 ml|3|দিনে গড়ে ১.২-১.৫ লিটার; ৪০০ মিলি-র কম হলে oliguria।
+S|জীব: মানবদেহ|Where is the production site of RBC?|liver|spleen|red bone marrow|lymph node|3|প্রাপ্তবয়স্কে লাল অস্থিমজ্জা; আয়ু ১২০ দিন।
+S|জীব: স্বাস্থ্য|Hyperglycaemia means:|decreased blood glucose|increased blood glucose|normal blood glucose|glucose in CSF|2|Hyper = বেশি, hypo = কম। Hypoglycaemia = রক্তে গ্লুকোজ কমে যাওয়া।
+S|জীব: মানবদেহ|Which structure prevents food and liquid from entering the trachea during swallowing?|pharynx|epiglottis|uvula|vocal cord|2|Epiglottis (উপজিহ্বা) গেলার সময় শ্বাসনালির মুখ ঢেকে দেয়।
+S|জীব: স্বাস্থ্য|Blue discoloration of skin and mucous membrane indicates-|cyanosis|jaundice|pallor|rash|1|Cyanosis: রক্তে অক্সিজেন কম। Jaundice হলুদ (বিলিরুবিন), pallor ফ্যাকাশে (রক্তশূন্যতা)।
+S|জীব: মানবদেহ|Normal physiological range for adult resting heart rate is:|40-60 beats/min|60-100 beats/min|100-120 beats/min|120-140 beats/min|2|গড়ে ৭২ বার; ১০০-র বেশি tachycardia, ৬০-এর কম bradycardia।
+S|জীব: স্বাস্থ্য|Platelet count is decreased in-|rheumatic fever|pneumonia|dengue fever|tuberculosis|3|ডেঙ্গুতে অণুচক্রিকা কমে রক্তক্ষরণের ঝুঁকি হয়; বাহক এডিস মশা।
+S|জীব: মানবদেহ|Where does gas exchange primarily take place in the lungs?|larynx|trachea|bronchi|alveoli|4|বায়ুথলির (alveoli) পাতলা দেয়ালে O₂ ও CO₂ বিনিময় হয় ব্যাপন প্রক্রিয়ায়।
+S|জীব: মানবদেহ|Primary route of elimination of metabolites for most water-soluble drugs is:|fecal|pulmonary|sweat|kidney|4|পানিতে দ্রবণীয় পদার্থ প্রস্রাবের সঙ্গে বৃক্ক দিয়ে বের হয়।
+S|জীব: স্বাস্থ্য|Recommended minimum time for scrubbing hands with soap is-|5 sec|20 sec|2 min|5 min|2|সাবান দিয়ে কমপক্ষে ২০ সেকেন্ড হাত ঘষতে বলা হয়।
+S|জীব: স্বাস্থ্য|PPE means:|personal protective equipment|patient protective equipment|public protective equipment|permanent protective equipment|1|PPE: মাস্ক, গ্লাভস, গাউন, গগলস, ফেস শিল্ড।
