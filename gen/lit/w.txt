@@ -1,0 +1,98 @@
+Edward VII|Victoria-র ছেলে; রাজা হন ১৯০১ সালে, কবির মৃত্যুর ৯ বছর পর।
+Elizabeth I|শাসন ১৫৫৮–১৬০৩; তখন Poet Laureate পদ ছিল না, বড় কবি Spenser।
+George III|শাসন ১৭৬০–১৮২০; তখনকার Poet Laureate Robert Southey (১৮১৩ থেকে)।
+Thomas Hardy|১৮৪০–১৯২৮; Tess of the d'Urbervilles, Far from the Madding Crowd।
+Jane Austen|১৭৭৫–১৮১৭; Pride and Prejudice, Emma।
+George Eliot|Mary Ann Evans, ১৮১৯–৮০; Middlemarch, Silas Marner।
+Great Expectations|Dickens, ১৮৬০–৬১; এতিম Pip, Miss Havisham ও Estella।
+Hard Times|Dickens, ১৮৫৪; কারখানার শহর Coketown, শিক্ষক Gradgrind।
+Bleak House|Dickens, ১৮৫২–৫৩; আদালতের মামলা Jarndyce and Jarndyce।
+David Copperfield|Dickens, ১৮৪৯–৫০; আত্মজীবনীমূলক, চরিত্র Uriah Heep ও Mr Micawber।
+Anne Brontë|ছোট বোন; Agnes Grey, The Tenant of Wildfell Hall।
+Emily Brontë|মেজো বোন; Wuthering Heights।
+Of Truth|Bacon-এর প্রবন্ধ; শুরু What is truth? said jesting Pilate।
+Of Friendship|Bacon-এর প্রবন্ধ; ভাব: বন্ধুর সঙ্গে ভাগ করলে আনন্দ দ্বিগুণ, দুঃখ অর্ধেক।
+Of Love|Bacon-এর প্রবন্ধ; ভাব: প্রেমে পড়ে একসঙ্গে জ্ঞানী থাকা যায় না।
+Oscar Wilde|১৮৫৪–১৯০০; The Importance of Being Earnest।
+J. M. Synge|১৮৭১–১৯০৯; Riders to the Sea, The Playboy of the Western World।
+Sean O'Casey|১৮৮০–১৯৬৪; Juno and the Paycock, The Plough and the Stars।
+Pre-Raphaelite|১৮৪৮ সালের দল; D. G. Rossetti।
+Romantic|1798–1832; Wordsworth, Coleridge, Byron, Shelley, Keats।
+Lake|Wordsworth, Coleridge ও Southey।
+John Milton|১৬০৮–৭৪; Paradise Lost, Lycidas।
+Milton|১৬০৮–৭৪; Paradise Lost, Samson Agonistes।
+George Herbert|১৫৯৩–১৬৩৩; Metaphysical কবি, The Temple, The Collar।
+Andrew Marvell|১৬২১–৭৮; Metaphysical কবি, To His Coy Mistress।
+Henry Vaughan|১৬২১–৯৫; Metaphysical কবি, The Retreat, Silex Scintillans।
+John Donne|১৫৭২–১৬৩১; Metaphysical কবি, The Sun Rising, The Flea।
+To Autumn|Keats-এর ode, ১৮১৯; শুরু Season of mists and mellow fruitfulness।
+Ode on a Grecian Urn|Keats-এর ode, ১৮১৯; শেষে Beauty is truth, truth beauty।
+Hyperion|Keats-এর অসমাপ্ত মহাকাব্য; বিষয় Titan দেবতাদের পতন।
+Endymion|Keats, ১৮১৮; শুরু A thing of beauty is a joy for ever।
+Ode to a Nightingale|Keats, ১৮১৯; শুরু My heart aches।
+Scott|Sir Walter Scott; কাব্য The Lady of the Lake, উপন্যাস Ivanhoe।
+Shelley|১৭৯২–১৮২২; Ode to the West Wind, Adonais।
+P. B. Shelley|১৭৯২–১৮২২; Ode to the West Wind, To a Skylark, Ozymandias।
+Keats|১৭৯৫–১৮২১; Ode to a Nightingale, Endymion।
+John Keats|১৭৯৫–১৮২১; Ode to a Nightingale, Endymion।
+Byron|১৭৮৮–১৮২৪; Don Juan, Childe Harold's Pilgrimage।
+Lord Byron|১৭৮৮–১৮২৪; Don Juan, Childe Harold's Pilgrimage।
+Wordsworth|১৭৭০–১৮৫০; Daffodils, Tintern Abbey, The Prelude।
+William Wordsworth|১৭৭০–১৮৫০; Daffodils, Tintern Abbey, The Prelude।
+Coleridge|১৭৭২–১৮৩৪; Kubla Khan, Christabel।
+S. T. Coleridge|১৭৭২–১৮৩৪; Kubla Khan, The Rime of the Ancient Mariner।
+Blake|১৭৫৭–১৮২৭; Songs of Innocence, The Tyger।
+G. B. Shaw|১৮৫৬–১৯৫০; Pygmalion, Arms and the Man, Man and Superman।
+H. G. Wells|১৮৬৬–১৯৪৬; বিজ্ঞান কল্পকাহিনি The Time Machine, The War of the Worlds।
+R. L. Stevenson|১৮৫০–৯৪; Treasure Island, Dr Jekyll and Mr Hyde।
+Ozymandias|Shelley-র সনেট, ১৮১৮; মিসরের রাজা Ramesses II-এর ভাঙা মূর্তি।
+To a Skylark|Shelley, ১৮২০; শুরু Hail to thee, blithe Spirit!
+Adonais|Shelley, ১৮২১; Keats-এর মৃত্যুতে শোককাব্য।
+Dejection: An Ode|Coleridge, ১৮০২; সৃজনশক্তি হারানোর বেদনা।
+Christabel|Coleridge-এর অসমাপ্ত Gothic কবিতা; রহস্যময়ী Geraldine।
+Kubla Khan|Coleridge; শুরু In Xanadu did Kubla Khan।
+Christopher Fry|১৯০৭–২০০৫; কাব্যনাটক The Lady's Not for Burning।
+W. B. Yeats|১৮৬৫–১৯৩৯; The Second Coming, Sailing to Byzantium।
+D. H. Lawrence|১৮৮৫–১৯৩০; Sons and Lovers, Women in Love।
+Charles Dickens|১৮১২–৭০; Oliver Twist, A Tale of Two Cities।
+King Lear|তিন মেয়ে Goneril, Regan ও Cordelia; রাজ্য ভাগের ভুল।
+Macbeth|স্কটল্যান্ড; Lady Macbeth, Banquo, তিন ডাইনি।
+Othello|ভেনিস ও সাইপ্রাস; Desdemona, Iago, ঈর্ষার ট্র্যাজেডি।
+Hamlet|ডেনমার্ক; Ophelia, Claudius, প্রতিশোধের ট্র্যাজেডি।
+Romeo and Juliet|Verona; What's in a name, Parting is such sweet sorrow।
+The Tempest|Prospero, Miranda, Ariel ও Caliban; পটভূমি এক দ্বীপ।
+As You Like It|Rosalind, Orlando ও Jaques; Forest of Arden।
+Twelfth Night|Viola, Orsino, Olivia ও Malvolio; শুরু If music be the food of love।
+T. S. Eliot|১৮৮৮–১৯৬৫; The Waste Land, Four Quartets।
+Eliot|T. S. Eliot, ১৮৮৮–১৯৬৫; The Waste Land।
+A. S. Hornby|১৮৯৮–১৯৭৮; Oxford Advanced Learner's Dictionary-র প্রণেতা।
+William Shakespeare|১৫৬৪–১৬১৬; Hamlet, Macbeth, ১৫৪ সনেট।
+W. Shakespeare|১৫৬৪–১৬১৬; Hamlet, Macbeth, ১৫৪ সনেট।
+Shakespeare|১৫৬৪–১৬১৬; Hamlet, Macbeth, ১৫৪ সনেট।
+1400-1485|Barren Age, পঞ্চদশ শতক; William Caxton-এর ছাপাখানা।
+1832-1901|Victorian যুগ; Tennyson, Dickens।
+1500-1660|Renaissance যুগ; Spenser, Shakespeare, Milton।
+Philip Sidney|১৫৫৪–৮৬; Astrophel and Stella, An Apology for Poetry।
+Sidney|১৫৫৪–৮৬; সনেটগুচ্ছ Astrophel and Stella।
+Spenser|১৫৫২–৯৯; সনেটগুচ্ছ Amoretti।
+Walter Raleigh|১৫৫২–১৬১৮; The Nymph's Reply to the Shepherd, অভিযাত্রী।
+Christopher Marlowe|১৫৬৪–৯৩; Doctor Faustus, Tamburlaine।
+Matthew Arnold|১৮২২–৮৮; Dover Beach, Culture and Anarchy।
+Alfred Tennyson|১৮০৯–৯২; In Memoriam, Ulysses।
+Robert Browning|১৮১২–৮৯; My Last Duchess, Andrea del Sarto।
+Robert Frost|১৮৭৪–১৯৬৩; মার্কিন কবি, The Road Not Taken, Mending Wall।
+Bacon|১৫৬১–১৬২৬; প্রবন্ধের জনক, Of Studies।
+Francis Bacon|১৫৬১–১৬২৬; প্রবন্ধের জনক, Of Studies।
+Alexander Pope|১৬৮৮–১৭৪৪; The Rape of the Lock, An Essay on Man।
+Edmund Spenser|১৫৫২–৯৯; The Faerie Queene, Amoretti।
+E. B. Browning|১৮০৬–৬১; Sonnets from the Portuguese, Aurora Leigh।
+Paradise Lost|John Milton, ১৬৬৭; blank verse-এ মহাকাব্য।
+Pride and Prejudice|Jane Austen, ১৮১৩; Elizabeth Bennet ও Mr Darcy।
+Wuthering Heights|Emily Brontë, ১৮৪৭; Heathcliff ও Catherine।
+Jane Eyre|Charlotte Brontë, ১৮৪৭; গভর্নেস Jane ও Mr Rochester।
+Tess of the D'Urbervilles|Thomas Hardy, ১৮৯১; Tess, Angel Clare ও Alec।
+Middlemarch|George Eliot, ১৮৭১–৭২; Dorothea Brooke।
+Emma|Jane Austen, ১৮১৫; Emma Woodhouse ও Mr Knightley।
+A Passage to India|E. M. Forster, ১৯২৪; Dr Aziz, শহর Chandrapore।
+Samson Agonistes|Milton, ১৬৭১; গ্রিক ধাঁচের ট্র্যাজেডি, অন্ধ বীর Samson।
+Lycidas|Milton, ১৬৩৭; বন্ধু Edward King-এর মৃত্যুতে শোককাব্য।

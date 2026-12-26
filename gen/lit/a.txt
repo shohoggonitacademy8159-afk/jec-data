@@ -1,0 +1,681 @@
+#0
+ভিয়েনায় ১৮৩৩ সালে, বয়স ২২; Cambridge-এর বন্ধু, কবির বোন Emily-র বাগদত্ত।
+@TEN ELE
+Edward King=Milton-এর বন্ধু; তাঁর মৃত্যুতে Lycidas।
+John Keats=তাঁর মৃত্যুতে Shelley লেখেন Adonais।
+his father=কবির বাবা মারা যান ১৮৩১ সালে; কাব্যটি তাঁকে নিয়ে নয়।
+#1
+১৮৫০ থেকে ১৮৯২, টানা ৪২ বছর; সবচেয়ে দীর্ঘ সময়।
+@TEN
+#2
+কিস্তিতে ছাপা ১৮৩৭–৩৯; Victorian সমাজের গরিব শিশুর কথা।
+@DIC OLI
+#3
+১৮৫৯ সালের ঐতিহাসিক উপন্যাস।
+@TWO DIC
+#4
+১৮৪৭ সাল; ছদ্মনাম Currer Bell, নায়ক Mr Rochester, বাড়ি Thornfield Hall।
+@BRO
+#5
+১৫৯৭ সালে প্রথম Essays, ১০টি রচনা; অনুপ্রেরণা ফরাসি Montaigne।
+@BCN
+poetry=ইংরেজি কবিতার জনক Geoffrey Chaucer।
+drama=আধুনিক নাটকের জনক Henrik Ibsen; ইংরেজি ট্র্যাজেডির জনক Marlowe।
+novel=ইংরেজি উপন্যাসের জনক Henry Fielding।
+#6
+পুরো কথা: পড়া মানুষকে পূর্ণ, আলোচনা প্রস্তুত আর লেখা নিখুঁত করে।
+@BCN
+#7
+১৯১৩ সাল; ফুলওয়ালি Eliza Doolittle-কে শুদ্ধ কথা শেখান Professor Higgins।
+@SHA
+#8
+নোবেলের টাকা দেন সুইডিশ সাহিত্যের ইংরেজি অনুবাদে।
+@SHA
+1913=পান রবীন্দ্রনাথ ঠাকুর, গীতাঞ্জলি।
+1907=পান Rudyard Kipling, ইংরেজি ভাষার প্রথম বিজয়ী।
+1948=পান T. S. Eliot।
+#9
+লেখেন সাধারণ মানুষের ইংরেজিতে, যখন দরবারে ফরাসির দাপট।
+@CHD
+Father of English novel=Henry Fielding।
+Father of English prose=King Alfred the Great।
+Father of English drama=আলাদা একজন নেই; ট্র্যাজেডির জনক Christopher Marlowe।
+#10
+General Prologue-এ বলা ২৯ জনের দল, সঙ্গে কবি নিজে।
+@CHD
+29=কবিকে বাদ দিলে তীর্থযাত্রীর সংখ্যা।
+24=লেখা গল্পের সংখ্যা।
+12=Paradise Lost-এর খণ্ডের সংখ্যা।
+#11
+জারের পতন, বিপ্লব ও পরে একনায়কতন্ত্র; পশুদের খামারের গল্পে।
+@ORW
+the French Revolution=১৭৮৯; এ নিয়ে Dickens-এর A Tale of Two Cities।
+World War I=১৯১৪–১৮; এ নিয়ে Hemingway-র A Farewell to Arms।
+the American Civil War=১৮৬১–৬৫; এ নিয়ে Stephen Crane-এর The Red Badge of Courage।
+#12
+কলম-নাম নেন ১৯৩৩ সালে; Orwell ইংল্যান্ডের একটি নদী।
+@ORW
+Mary Ann Evans=George Eliot-এর আসল নাম।
+H. H. Munro=ছোটগল্পকার Saki-র আসল নাম; The Open Window।
+Samuel Clemens=Mark Twain-এর আসল নাম।
+#13
+George Eliot, ১৮৭১–৭২; মফস্বল শহরের জীবন, নায়িকা Dorothea Brooke।
+@AUS
+Persuasion=Austen, ১৮১৭; Anne Elliot ও Captain Wentworth।
+Emma=Austen, ১৮১৫; Emma Woodhouse।
+Sense and Sensibility=Austen, ১৮১১; Elinor ও Marianne Dashwood।
+#14
+নামটির শুরু Dryden-এর মন্তব্যে, জনপ্রিয় হয় Samuel Johnson-এর লেখায়।
+@DON
+#15
+Holy Sonnet 10; মৃত্যুকে মানুষ ধরে (personification) তার অহংকার ভাঙা।
+@DON
+#16
+১৮১৮ সাল; গ্রিক পুরাণের মেষপালক ও চন্দ্রদেবী Cynthia।
+@KEA
+#17
+কবিতার শেষ দুই লাইনে; প্রাচীন গ্রিক ফুলদানির ছবি দেখে লেখা।
+@KEA
+#18
+অন্ত্যমিল ছাড়া iambic pentameter; অন্ত্যমিলকে কবি বলেন বন্ধন।
+@MIL
+free verse=মিল ও নির্দিষ্ট ছন্দ দুটিই নেই; Walt Whitman, T. S. Eliot।
+ballad meter=৪ লাইনের স্তবক, ৪ ও ৩ পায়ের লাইন; The Rime of the Ancient Mariner।
+heroic couplet=মিলযুক্ত দুই লাইনের iambic pentameter; Dryden ও Pope।
+#19
+Virgil-এর Aeneid-এর মতো; প্রথম সংস্করণের দুটি খণ্ড ভেঙে বাড়ানো হয়।
+@MIL
+10=প্রথম সংস্করণ, ১৬৬৭।
+9=এ খণ্ডে আদম-হাওয়ার নিষিদ্ধ ফল খাওয়া; মোট সংখ্যা নয়।
+24=Homer-এর Iliad ও Odyssey-র খণ্ড।
+#20
+বন্ধু Edward King আইরিশ সাগরে ডুবে মারা যান, ১৬৩৭; রাখালের ছদ্মবেশে শোক।
+@MIL ELE
+sonnet=১৪ লাইনের কবিতা; Milton-এর On His Blindness।
+ode=সম্বোধনমূলক কবিতা; Milton-এর On the Morning of Christ's Nativity।
+epic=মহাকাব্য; Milton-এর Paradise Lost।
+#21
+১৮১২–১৮ সালে চার সর্গ; বের হওয়ার পর কবির কথা: এক সকালে জেগে দেখি আমি বিখ্যাত।
+@BYR
+#22
+১৮৯৫ সাল; উপনাম A Trivial Comedy for Serious People, চরিত্র Jack, Algernon ও Lady Bracknell।
+@WIL
+epic=দীর্ঘ বীরত্বের কবিতা; এটি নাটক।
+tragedy=শেষে সব ভুল মিটে বিয়ে হয়, তাই নয়; Wilde-এর ট্র্যাজেডি Salome।
+novel=Wilde-এর উপন্যাস একটিই, The Picture of Dorian Gray।
+#23
+নায়ক তরুণ থাকে, বুড়ো ও কুৎসিত হয় তার ছবি; অন্য চরিত্র Lord Henry ও শিল্পী Basil Hallward।
+@WIL
+#24
+শেষ লাইন; ভাব: দুঃখের পর সুখ আসে। ১৮১৯ সালে Florence-এ লেখা।
+@SHE
+#25
+১৮২১ সালে রোমে যক্ষ্মায় মৃত্যু; নামটি গ্রিক Adonis থেকে।
+@SHE ELE
+Lord Byron=মারা যান ১৮২৪ সালে, Shelley-রও পরে।
+Arthur Hallam=তাঁর স্মরণে Tennyson-এর In Memoriam।
+Edward King=তাঁর স্মরণে Milton-এর Lycidas।
+#26
+লেখা ১৭৯৭, ছাপা ১৮১৬; আফিমের ঘোরে স্বপ্ন, Porlock থেকে লোক এসে পড়ায় অসমাপ্ত।
+@COL
+#27
+সমুদ্রের মাঝে জাহাজ থেমে গেলে নাবিকের তৃষ্ণা।
+@MAR COL
+#28
+একই বছর বের হয় James Joyce-এর Ulysses।
+@ELI
+1930=প্রকাশ Eliot-এর Ash Wednesday।
+1915=প্রকাশ Eliot-এর The Love Song of J. Alfred Prufrock।
+1940=প্রকাশ Eliot-এর East Coker, Four Quartets-এর অংশ।
+#29
+১৯৩৫ সাল; আর্চবিশপ Thomas Becket, ১১৭০ সালে Canterbury গির্জায় নিহত।
+@ELI
+#30
+১৮৯১ সাল; উপনাম A Pure Woman, শেষে নায়িকার ফাঁসি।
+@HAR
+#31
+দক্ষিণ-পশ্চিম ইংল্যান্ড; নামটি প্রাচীন Anglo-Saxon রাজ্যের।
+@HAR
+Lilliput=Swift-এর Gulliver's Travels; ছোট মানুষের দেশ।
+Yoknapatawpha=William Faulkner-এর কল্পিত কাউন্টি, Mississippi।
+Middlemarch=George Eliot-এর কল্পিত শহর।
+#32
+এক দিনের কাহিনি, লন্ডন, জুন ১৯২৩; Clarissa-র পার্টি ও যুদ্ধফেরত Septimus।
+@WOO
+picaresque=ভবঘুরে নায়কের অভিযান; Defoe-র Moll Flanders।
+epistolary=চিঠির আকারে লেখা; Richardson-এর Pamela।
+allegory=রূপক কাহিনি; Bunyan-এর The Pilgrim's Progress।
+#33
+১৯২৯ সাল; Cambridge-এর মেয়েদের কলেজে দেওয়া দুটি বক্তৃতা থেকে।
+@WOO
+a poem=Woolf কবি ছিলেন না।
+a play=Woolf-এর একমাত্র নাটক Freshwater।
+a novel=Woolf-এর উপন্যাস Mrs Dalloway, To the Lighthouse, The Waves।
+#34
+First Folio-র ৩৬টি ও Pericles; The Two Noble Kinsmen ধরলে ৩৮।
+@SHK
+30=প্রকৃত সংখ্যার চেয়ে কম।
+154=সনেটের সংখ্যা।
+40=প্রকৃত সংখ্যার চেয়ে বেশি।
+#35
+১৫৯৯ সাল; খ্রিস্টপূর্ব ৪৪ সালে Brutus ও Cassius-এর হাতে হত্যা; উক্তি Et tu, Brute?
+@SHK
+#36
+Act 1, Scene 2; বাবার মৃত্যুর দুই মাসের মধ্যে মায়ের বিয়ে দেখে বলা।
+@HAM SHK
+#37
+ইহুদি মহাজন; মেয়ে Jessica, উক্তি Hath not a Jew eyes?
+@MER SHK
+#38
+একা লেখা শেষ নাটক, প্রায় ১৬১১; পরের Henry VIII লেখেন John Fletcher-এর সঙ্গে।
+@TEM SHK
+#39
+বেনামে ছাপা; ২৩ কবিতার ৪টি Coleridge-এর, বাকি Wordsworth-এর।
+@WOR COL
+Keats and Shelley=দ্বিতীয় প্রজন্মের কবি; তখন বয়স ৩ ও ৬।
+Wordsworth and Southey=দুজনই Lake Poet, তবে বইটিতে Southey ছিলেন না।
+Byron and Shelley=দ্বিতীয় প্রজন্মের কবি; তখন বয়স ১০ ও ৬।
+#40
+উপনাম Growth of a Poet's Mind; ১৪ খণ্ড, ছাপা ১৮৫০, মৃত্যুর পর।
+@WOR
+drama=তাঁর একমাত্র নাটক The Borderers।
+novel=তিনি উপন্যাস লেখেননি।
+elegy=ভাইয়ের মৃত্যুতে তাঁর শোককবিতা Elegiac Stanzas।
+#41
+My Heart Leaps Up, ১৮০২; অর্থ: শৈশবের স্বভাবই বড় মানুষকে গড়ে।
+@WOR
+#42
+১৫৯০-এর দশকের কমেডি; Petruchio ও বদমেজাজি Katherina, শহর Padua।
+@SHK
+#43
+১৯১৯ সালে লেখা The Second Coming থেকে।
+@YEA
+#44
+২০২৫ সালের বই; বিশ্ববিদ্যালয়জীবন, বিয়ে ও মানসিক স্বাস্থ্যের কথা।
+@MAL
+Komola Harris=যুক্তরাষ্ট্রের সাবেক ভাইস প্রেসিডেন্ট Kamala Harris; বই 107 Days, ২০২৫।
+Prince Hari=ব্রিটিশ রাজপুত্র Harry; স্মৃতিকথা Spare, ২০২৩।
+None.=সঠিক নাম অপশনে আছে।
+#45
+রানি Victoria-র মৃত্যু থেকে দ্বিতীয় বিশ্বযুদ্ধের শুরু।
+@+MO
+#46
+শৈশবকে তিনি প্রকৃতির সবচেয়ে কাছের সময় ভাবতেন।
+@WOR
+#47
+১৫৯৭ সালে প্রথম ইংরেজি প্রবন্ধের বই Essays।
+@BCN
+J.S. Mill=১৮০৬–৭৩; দার্শনিক ও অর্থনীতিবিদ, On Liberty, Utilitarianism।
+Charles Dickens=১৮১২–৭০; ঔপন্যাসিক, Oliver Twist।
+W.H. Newman=John Henry Newman, ১৮০১–৯০; ধর্মতাত্ত্বিক, Oxford Movement-এর নেতা।
+#48
+Dickens, ১৮৪৯–৫০; লেখকের কথায় তাঁর সবচেয়ে প্রিয় সন্তান।
+@DIC
+Elizabethan=1558–1603; Shakespeare ও Marlowe।
+Romantic=1798–1832; উপন্যাসে Scott ও Austen।
+Modern=1901–1939; উপন্যাসে Joyce ও Woolf।
+#49
+নাটকের শেষে Prospero-র বিদায়ী কথা: Our revels now are ended।
+@TEM SHK
+#50
+সৈয়দ ওয়ালীউল্লাহর লালসালু-র ইংরেজি রূপ; মজিদ বাঁচার জন্য মিথ্যা মাজার গড়ে।
+@WAL
+A Farewell to Arms=Ernest Hemingway, ১৯২৯; প্রথম বিশ্বযুদ্ধ ও প্রেম।
+A Passage to India=E. M. Forster, ১৯২৪; ব্রিটিশ শাসন ও জাতিগত দূরত্ব।
+Lord of the Flies=William Golding, ১৯৫৪; মানুষের ভেতরের হিংস্রতা।
+#51
+Coleridge, ১৮১৭; নিজের জীবন, দর্শন ও Wordsworth-এর কবিতার আলোচনা।
+@COL
+a novel=কল্পিত দীর্ঘ কাহিনি; এটি তা নয়।
+a short story=ছোট কাহিনি; এটি তা নয়।
+a biography=অন্যের জীবনী; এখানে লেখক নিজের কথা লেখেন।
+#52
+বিশ শতকের কবি; ভাঙা কাঠামো, মিথ ও নগরজীবনের হতাশা।
+@ELI
+#53
+একজন বক্তা, নীরব শ্রোতা; বক্তা অজান্তে নিজের চরিত্র খুলে দেয়।
+@DRA
+drama=নাটকে একা কথা বলাকে বলে soliloquy।
+novel=উপন্যাসে মনের কথা দেখানো হয় interior monologue-এ।
+short story=গদ্য কাহিনি; এ রীতির ক্ষেত্র নয়।
+#54
+১৫৪টি, ছাপা ১৬০৯ সালে, প্রকাশক Thomas Thorpe।
+@SON SHK
+elegies=শোককাব্য; Milton, Gray, Tennyson।
+epics=মহাকাব্য; Milton।
+satires=ব্যঙ্গ; Dryden, Pope, Swift।
+#55
+উৎসর্গ রানি Elizabeth I-কে; প্রতি খণ্ডে এক নাইট, এক গুণ।
+@SPN
+#56
+লাতিন solus (একা) ও loqui (বলা) থেকে শব্দ।
+@DRA
+A dialogue between two characters=একে বলে dialogue বা সংলাপ।
+A concluding speech stating the moral lesson=শেষের এ ভাষণকে বলে epilogue।
+A brief remark by a character that is unheard by other character=একে বলে aside।
+#57
+১৯১৯ সালে লেখা, ছাপা ১৯২০; যুদ্ধের পর সভ্যতার ভাঙন।
+@YEA
+The Hollow Men=Eliot, ১৯২৫; শেষ Not with a bang but a whimper।
+Sailing to Byzantium=Yeats, ১৯২৭; শুরু That is no country for old men।
+The love song of J. Alfred Prufrock=Eliot, ১৯১৫; I have measured out my life with coffee spoons।
+#58
+১৮১৯ সাল; Winchester-এ লেখা তাঁর শেষ বড় ode।
+@KEA
+#59
+Act 2, Scene 2; Romeo শত্রু পরিবারের ছেলে জেনে বলা।
+@RJ SHK
+Romeo=ওই দৃশ্যে তার উক্তি But, soft! what light through yonder window breaks?
+Mercutio=Romeo-র বন্ধু; উক্তি A plague o' both your houses।
+Benvolio=Romeo-র চাচাতো ভাই; শান্তিপ্রিয়।
+#60
+১৯৫৪ সাল; নৈতিকতা ও রাজনীতির সম্পর্ক।
+@RUS
+Dostoevsky=১৮২১–৮১; রুশ ঔপন্যাসিক, Crime and Punishment, The Brothers Karamazov।
+Aristotle=খ্রিস্টপূর্ব ৩৮৪–৩২২; Politics, Nicomachean Ethics।
+Plato=খ্রিস্টপূর্ব ৪২৮–৩৪৮; The Republic।
+#61
+Don Juan, সর্গ ১৪; এ থেকেই প্রবাদ Truth is stranger than fiction।
+@BYR
+Robert Herrick=১৫৯১–১৬৭৪; Gather ye rosebuds, To Daffodils।
+Mark Twain=১৮৩৫–১৯১০; মার্কিন ঔপন্যাসিক, The Adventures of Tom Sawyer।
+Franz Kafka=১৮৮৩–১৯২৪; The Metamorphosis, The Trial।
+#62
+১৯০৩ সাল; চরিত্র John Tanner ও Ann Whitefield, তত্ত্ব Life Force।
+@SHA
+#63
+২৬ এপ্রিল নামকরণ, তাই জন্মদিন ধরা হয় ২৩ এপ্রিল।
+@SHK
+1562=তাঁর জন্মের দুই বছর আগে; Gorboduc মঞ্চস্থ হয়।
+1568=তাঁর বয়স তখন ৪।
+1566=তাঁর বয়স তখন ২।
+#64
+লেখা ১৮৩৩, ছাপা ১৮৪২; dramatic monologue, শেষ কথা To strive, to seek, to find, and not to yield।
+@TEN
+Novel=এ নামের উপন্যাস James Joyce-এর, ১৯২২।
+Short story=Tennyson ছোটগল্পের জন্য পরিচিত নন।
+Essay=Tennyson প্রাবন্ধিক ছিলেন না।
+#65
+বিপদ ও ষড়যন্ত্র আছে, শেষ হয় ক্ষমা ও মিলনে; একে romance-ও বলে।
+@TEM SHK
+Tragedy=শেষে মৃত্যু নেই; ট্র্যাজেডি Hamlet, Macbeth।
+Comedy=First Folio-তে এ তালিকায় ছাপা, পরে আলাদা ধরা হয়; কমেডি Twelfth Night।
+History=ইংল্যান্ডের রাজাদের নাটক; Henry V, Richard III।
+#66
+১৭২৬ সাল; জাহাজের ডাক্তার Lemuel Gulliver-এর চার যাত্রা।
+@SWI
+The Canterbury tales=Geoffrey Chaucer, ১৩৮৭–১৪০০; ২৪ গল্প।
+#67
+Shaw, ১৮৯৮; Three Plays for Puritans-এর একটি।
+@SHA
+a tragedy=হাস্যরসের ঐতিহাসিক নাটক; ট্র্যাজেডি Shakespeare-এর Antony and Cleopatra।
+a poem=সংলাপে লেখা, মঞ্চের জন্য।
+a novel=Shaw-এর উপন্যাস Cashel Byron's Profession।
+#68
+Endymion-এর প্রথম লাইন, ১৮১৮।
+@KEA
+#69
+প্রথম প্রকাশ ১৬৬৭; অন্ধ অবস্থায় মুখে বলে লেখানো।
+@MIL
+#70
+জীবনকাল আনুমানিক ১৩৪০–১৪০০; সময়টির নাম Age of Chaucer।
+@CHD
+17th century=প্রতিনিধি Milton, Donne ও Dryden।
+16th century=প্রতিনিধি Spenser ও Shakespeare।
+18th century=প্রতিনিধি Pope, Swift ও Johnson।
+#71
+মানুষের অহংকার ও রাজনীতির ব্যঙ্গ; ১৭২৬ সাল।
+@SWI
+#72
+Ode to the West Wind-এর শেষ দুই লাইন, ১৮১৯; ছন্দ terza rima।
+@SHE
+Robert Browing=Robert Browning, ১৮১২–৮৯; My Last Duchess।
+#73
+Highland-এর একা ফসল কাটা মেয়ের গান; লেখা ১৮০৫, শেষ দুই লাইন।
+@WOR
+Ode to a Nightingale by John Keats=শেষ লাইন Do I wake or sleep?
+To a lady with a guitar by P.B. Shelley=১৮২২; Jane Williams-কে গিটার উপহার দিয়ে লেখা।
+Elegy written in a country churchyard by Thomas Gray=১৭৫১; The paths of glory lead but to the grave।
+#74
+১৫৯৮ সাল; অন্য নাম A Woman Will Have Her Will।
+@HAU
+Thomas Kyd=১৫৫৮–৯৪; The Spanish Tragedy।
+Ben Johnson=Ben Jonson, ১৫৭২–১৬৩৭; Volpone, The Alchemist।
+#75
+জ্ঞানের সীমা ছাড়ানোর লোভে নায়কের পতন ও মৃত্যু।
+@MLW
+A Comedy=মাঝে হাসির দৃশ্য আছে, তবে শেষ করুণ।
+A Historical Novel=এটি নাটক; এ ধারার জনক Walter Scott।
+An Absurd Play=বিশ শতকের ধারা; Waiting for Godot।
+#76
+১৭৫৫ সাল; প্রায় একা, ৯ বছরে।
+@JON
+William Congreve=১৬৭০–১৭২৯; নাট্যকার, The Way of the World।
+John Dryden=১৬৩১–১৭০০; প্রথম সরকারি Poet Laureate, Mac Flecknoe।
+#77
+১৮৫৯ সালের উপন্যাস; এক শহরে শান্তি, আরেকটিতে বিপ্লব।
+@TWO DIC
+London and Edinburgh=Edinburgh স্কটল্যান্ডের রাজধানী; কাহিনিতে নেই।
+Paris and Tokyo=Tokyo জাপানের রাজধানী; কাহিনিতে নেই।
+Paris and Geneva=Geneva সুইজারল্যান্ডের শহর; Frankenstein-এর পটভূমি।
+#78
+Romantic যুগের কবি; Lyrical Ballads, ১৭৯৮।
+@VIC WOR
+Alfred Tennyson=Victorian কবি; In Memoriam, Poet Laureate ১৮৫০।
+Robert Browning=Victorian কবি; My Last Duchess।
+Matthew Arnold=Victorian কবি; Dover Beach।
+#79
+Romantic যুগের কবি; মারা যান ১৮৫০ সালে, তবে সেরা রচনা ১৮০৭-এর আগেই।
+@VIC WOR
+Alfred Tennyson=Victorian কবি; Ulysses, The Lotos-Eaters।
+Robert Browning=Victorian কবি; Andrea del Sarto।
+Matthew Arnold=Victorian কবি; The Scholar-Gipsy।
+#80
+১৯৪৯ সাল; Winston Smith, Julia, O'Brien ও Big Brother; দেশ Oceania।
+@ORW
+Brave New World=Aldous Huxley, ১৯৩২।
+A Clockwork Orange=Anthony Burgess, ১৯৬২।
+For Whom the Bell Tolls=Ernest Hemingway, ১৯৪০; স্পেনের গৃহযুদ্ধ।
+#81
+ছাপা ১৬৮১, মৃত্যুর পর।
+@MRV MET
+#82
+পাঁচ বোনের দ্বিতীয়; বুদ্ধিমতী, স্পষ্টভাষী, বিয়ে করে Mr Darcy-কে।
+@AUS
+#83
+১৮১৯–২৪; ১৬ সর্গ, ছন্দ ottava rima, অসমাপ্ত।
+@BYR
+#84
+১৮৪২ সাল; উৎস Homer-এর Odyssey ও Dante-র Inferno।
+@TEN
+#85
+১৮১৮ সালের সনেট; বিষয় ক্ষমতা ও অহংকারের শেষ পরিণতি।
+@SHE
+#86
+Paris থেকে নিজের গ্রামে ফেরে; Eustacia Vye-কে বিয়ে করে।
+@HAR
+Adam Bede=George Eliot, ১৮৫৯; ছুতার Adam ও Hetty Sorrel।
+#87
+Venice-এর সিনেটর Brabantio-র মেয়ে, নায়কের স্ত্রী।
+@OTH SHK
+#88
+১৮৬৭ সাল; সমুদ্রের ভাটার সঙ্গে ধর্মবিশ্বাস কমার তুলনা।
+@ARN
+Thyrsis=Arnold, ১৮৬৫; বন্ধু Arthur Hugh Clough-এর মৃত্যুতে।
+Rugby Chapel=Arnold; বাবা Thomas Arnold-এর স্মরণে।
+The Scholar-Gipsy=Arnold, ১৮৫৩; Oxford ছেড়ে জিপসিদের সঙ্গে যাওয়া ছাত্র।
+#89
+১৬৪৪ সাল; ছাপার আগে সরকারি অনুমতি (Licensing Order) নেওয়ার বিরুদ্ধে।
+@MIL
+#90
+Emily Brontë, ১৮৪৭; Heathcliff ও Catherine-এর প্রেম প্রতিশোধে রূপ নেয়।
+@WUT BRO
+#91
+Act 2, Scene 7; বিষণ্ন স্বভাবের দার্শনিক সভাসদ।
+@AYL SHK
+Touchstone=বিদূষক; দরবারের ভাঁড়।
+Orlando=নায়ক; গাছে গাছে প্রেমের কবিতা ঝোলায়।
+Rosalind=নায়িকা; Ganymede নামে ছেলের ছদ্মবেশ নেয়।
+#92
+E. M. Forster, ১৯২৪; ভারতীয় ও ইংরেজের বন্ধুত্ব সম্ভব কি না।
+@FOR
+Lord Jim=Joseph Conrad, ১৯০০; ডুবন্ত জাহাজ ছেড়ে পালানোর অপরাধবোধ।
+Heart of Darkness=Joseph Conrad, ১৮৯৯; আফ্রিকায় সাম্রাজ্যবাদের নিষ্ঠুরতা।
+Kim=Rudyard Kipling, ১৯০১; ভারতে বড় হওয়া আইরিশ এতিম ছেলে।
+#93
+সনেট ১১৬; সত্যিকার ভালোবাসা সময়ের সঙ্গে বদলায় না।
+@SON SHK
+Milton=১৬০৮–৭৪; সনেট On His Blindness।
+#94
+১৮৫৯ সাল; মূল ফারসির হুবহু নয়, স্বাধীন অনুবাদ।
+@FTZ
+#95
+Samuel Beckett, ১৯৫৩; আগের দিনের কথা চরিত্ররা মনে রাখতে পারে না।
+@BEC
+The Birthday Party=Harold Pinter, ১৯৫৭; Comedy of Menace, নায়ক Stanley।
+Look Back in Anger=John Osborne, ১৯৫৬; রাগী তরুণ Jimmy Porter।
+Pygmalion=G. B. Shaw, ১৯১৩; Eliza Doolittle ও Professor Higgins।
+#96
+Preface to Lyrical Ballads, ১৮০০।
+@WOR
+P. B. Shelley=তাঁর সংজ্ঞা: কবিতা কল্পনার প্রকাশ; A Defence of Poetry।
+S. T. Coleridge=তাঁর সংজ্ঞা: best words in the best order।
+John Keats=তাঁর কথা: কবিতা আসবে গাছে পাতা আসার মতো সহজে।
+#97
+An Essay on Criticism, ১৭১১; ভুল করা মানুষের, ক্ষমা করা দেবতার কাজ।
+@POP
+#98
+উদাহরণ: The wind whispered; Donne-এর Death, be not proud।
+@FIG
+Irony=বলা কথার উল্টো অর্থ; ঝড়ের দিনে What lovely weather!
+Simile=like বা as দিয়ে তুলনা; as brave as a lion।
+Hyperbole=অতিরঞ্জন; I have told you a million times।
+#99
+Iago-র সাজানো রুমালের প্রমাণে নির্দোষ স্ত্রীকে হত্যা; ঈর্ষাকে বলা হয় green-eyed monster।
+@OTH FLAW
+indecision=Hamlet-এর ত্রুটি।
+ambition=Macbeth-এর ত্রুটি।
+pride=King Lear-এর ত্রুটি।
+#100
+Locksley Hall, ১৮৪২; তথ্য দ্রুত আসে, প্রজ্ঞা আসে ধীরে।
+@TEN
+#101
+৩৭টি; ট্র্যাজেডি, কমেডি, ইতিহাস ও tragicomedy।
+@SHK
+Poetry=১৫৪ সনেট ও দুটি দীর্ঘ কবিতা আছে, তবে প্রধান পরিচয় নয়।
+Novels=তিনি লেখেননি; উপন্যাসের বিকাশ অষ্টাদশ শতকে।
+Autobiography=লেখেননি; তাঁর জীবনের তথ্য কম।
+#102
+১৮০৭ সালে ছাপা; Scotland-এর Highland-এ একা গান গাওয়া মেয়ে।
+@WOR
+W. H. Auden=১৯০৭–৭৩; Funeral Blues, September 1, 1939।
+Ezra Pound=১৮৮৫–১৯৭২; Imagist, The Cantos।
+#103
+১৯২২ সাল; সংশোধন করেন Ezra Pound।
+@ELI
+George Orwell=১৯০৩–৫০; Animal Farm, Nineteen Eighty-Four।
+#104
+লক্ষ্য মানুষের অহংকার, রাজনীতি ও ধর্মীয় দলাদলি।
+@SWI
+Alexander Pope=কবিতায় ব্যঙ্গকার; mock-heroic The Rape of the Lock।
+William Wordsworth=প্রকৃতির কবি; ব্যঙ্গ তাঁর ধারা নয়।
+Butler=Samuel Butler, ১৬১২–৮০; Puritan-দের ব্যঙ্গ Hudibras।
+#105
+ব্যাংকের টাকা আত্মসাতের দায়ে জেলে থাকার সময় ছদ্মনামটি ব্যবহার করেন।
+@OHE
+Samuel L. Clemens=Mark Twain, ১৮৩৫–১৯১০; Huckleberry Finn।
+Fitz-James O'Brien=আইরিশ-মার্কিন লেখক, ১৮২৬–৬২; The Diamond Lens।
+William Huntington Wright=ছদ্মনাম S. S. Van Dine; গোয়েন্দা Philo Vance।
+#106
+৫ সর্গ; চুল কাটার ঘটনাকে যুদ্ধের মতো করে বলা।
+@ROL POP
+epic poem=গুরুগম্ভীর বীরত্বের কাব্য; Paradise Lost।
+ballad=কাহিনির গান; Sir Patrick Spens।
+elegy=শোকগাথা; Lycidas।
+#107
+নায়কের ওপর একটি জাতির ভাগ্য নির্ভর করে।
+@EPI
+a prose composition=গদ্য রচনা; যেমন প্রবন্ধ।
+a romance=নাইটের প্রেম ও অভিযানের কাহিনি; Sir Gawain and the Green Knight।
+a novel=গদ্যে লেখা দীর্ঘ কল্পকাহিনি; Tom Jones।
+#108
+জন্ম Dublin, ২ ফেব্রুয়ারি ১৮৮২; মৃত্যু Zurich, ১৯৪১।
+@JOY
+British novelist=যেমন Virginia Woolf ও E. M. Forster।
+American novelist=যেমন Ernest Hemingway ও William Faulkner।
+French novelist=যেমন Victor Hugo ও Marcel Proust; Joyce ২০ বছর Paris-এ ছিলেন।
+#109
+Lyrical Ballads থেকে Reform Act ও Walter Scott-এর মৃত্যু পর্যন্ত।
+@+RO +RP
+1550-1558=Renaissance-এর প্রস্তুতি পর্বের শেষ দিক।
+1649-1660=Commonwealth বা Puritan শাসনের সময়।
+1910-1936=Georgian Period, রাজা George V।
+#110
+মঞ্চে নামটি বললে অমঙ্গল হয় বলে বিশ্বাস; পটভূমি স্কটল্যান্ড।
+@MAC SHK
+#111
+জন্ম Alloway, Ayrshire, ২৫ জানুয়ারি ১৭৫৯।
+@BUR
+England=জাতীয় কবি William Shakespeare।
+Ireland=জাতীয় কবি W. B. Yeats বা Thomas Moore।
+Wales=বিখ্যাত কবি Dylan Thomas, Do Not Go Gentle into That Good Night।
+#112
+ঘড়ি দেখে বলে সে দেরি করে ফেলেছে।
+@ALI
+A Cheshire cat=হাসি রেখে অদৃশ্য হয়; দেখা হয় Duchess-এর বাড়িতে।
+A mad hatter=চায়ের আসরের চরিত্র।
+A queen of hearts=কথায় কথায় বলে Off with their heads!
+#113
+তারা প্রতিবেশী Blefuscu-র সঙ্গে ডিম ভাঙার নিয়ম নিয়ে যুদ্ধ করে।
+@SWI
+pride=৬ ইঞ্চির সম্রাট নিজেকে মহাবিশ্বের ভয় ও আনন্দ বলে।
+lies=মন্ত্রীরা Gulliver-এর নামে মিথ্যা অভিযোগ আনে।
+silly rules=দড়ির ওপর নেচে সরকারি পদ পাওয়া যায়।
+#114
+অসার ও জাঁকালো ভাষা; Preface-এ Wordsworth এরই বিরোধিতা করেন।
+@+RO WOR
+Ordinary life=বৈশিষ্ট্য; গ্রামের সাধারণ মানুষ কবিতার বিষয়।
+Everyday language=বৈশিষ্ট্য; মানুষের আসল মুখের ভাষা।
+Expression of feelings rather than action or plot=বৈশিষ্ট্য; অনুভূতিই কাহিনিকে গুরুত্ব দেয়।
+#115
+তাঁর কাছে সৌন্দর্যই সত্য; পাঁচ ইন্দ্রিয়ের ছবিতে ভরা কবিতা।
+@KEA
+#116
+১৭৮৯; ১৭৯১–৯২ সালে নিজে ফ্রান্সে ছিলেন; লেখেন Bliss was it in that dawn to be alive।
+@WOR
+American Revolution=১৭৭৫–৮৩; তখন কবি শিশু।
+Industrial Revolution=কলকারখানার যন্ত্রসভ্যতার তিনি সমালোচক।
+Russian Revolution=১৯১৭; কবির মৃত্যুর ৬৭ বছর পর।
+#117
+১৯০৩ সাল; উপনাম A Comedy and a Philosophy।
+@SHA
+Monica Ali=জন্ম ঢাকা, ১৯৬৭; ব্রিটিশ-বাংলাদেশি ঔপন্যাসিক, Brick Lane, ২০০৩।
+#118
+Lake District-এর Grasmere-এ Dove Cottage-এ থাকতেন।
+@WOR +RP
+#119
+ren বা মানবিকতা তাঁর দর্শনের মূল।
+@CON
+Aristotle=মতে গুণ হলো দুই চরমের মাঝপথ (golden mean)।
+Socrates=মতে জ্ঞানই গুণ (knowledge is virtue)।
+Plato=চার গুণ: প্রজ্ঞা, সাহস, সংযম ও ন্যায়।
+#120
+নবম শতকে লাতিনের বদলে মাতৃভাষায় গদ্য লেখা ও অনুবাদ চালু করেন।
+@ALF
+Francis Bacon=প্রবন্ধের জনক; আধুনিক গদ্যের পথিকৃৎ।
+Geoffrey Chaucer=ইংরেজি কবিতার জনক।
+#121
+গ্রিক klimax মানে মই; উত্তেজনা এখানে সবচেয়ে বেশি।
+@PLOT
+the opening of a drama=একে বলে exposition বা prologue।
+a climbing apparatus=শব্দের মূল অর্থ মই, তবে সাহিত্যের অর্থ নয়।
+the last scene in a drama=একে বলে denouement বা catastrophe।
+#122
+গির্জায় গাওয়া হয়; প্রথম পরিচিত ইংরেজি উদাহরণ Caedmon's Hymn।
+@POE
+lyric=ব্যক্তিগত আবেগের ছোট কবিতা; গ্রিক বাদ্যযন্ত্র lyre থেকে নাম।
+ode=কাউকে সম্বোধন করে গম্ভীর কবিতা; To Autumn।
+ballad=কাহিনির গান; Lord Randal।
+#123
+পাঁচটি কবিতা, ১৭৯৮–১৮০১; বেশির ভাগ জার্মানিতে লেখা, Lucy-র আসল পরিচয় অজানা।
+@WOR
+#124
+Ode on a Grecian Urn, ১৮১৯; শেষ দুই লাইন।
+@KEA
+#125
+মিল aabba; জনপ্রিয় করেন Edward Lear, A Book of Nonsense, ১৮৪৬।
+@POE
+Quatrain=৪ লাইনের স্তবক।
+Sestet=৬ লাইন; Petrarchan সনেটের দ্বিতীয় অংশ।
+Haiku=৩ লাইনের জাপানি কবিতা; Matsuo Basho।
+#126
+অর্থ জাদুবিদ্যা বা গুপ্তবিদ্যা; কবিতার ধারা নয়।
+@POE
+The epic=বীরত্বের দীর্ঘ কাব্যধারা; Homer।
+The comic=হাস্যরসের ধারা; Aristophanes।
+The tragic=বিয়োগান্ত ধারা; Sophocles।
+#127
+১৮১৯ সাল; বাতাস একই সঙ্গে ধ্বংসকারী ও রক্ষাকারী।
+@SHE
+#128
+1558–1603; নাটক, সনেট ও গীতিকবিতা একসঙ্গে সেরা সময় পায়।
+@+EL
+The Victorian age=1832–1901; উপন্যাসের সেরা সময়, Dickens ও Hardy।
+The Restoration age=1660–1700; Dryden ও Congreve।
+The eighteenth century=Age of Reason; Pope, Swift ও Johnson।
+#129
+প্রাসাদ Elsinore; বাবা রাজা Hamlet, চাচা Claudius।
+@HAM SHK
+Norway=যুবরাজ Fortinbras; নাটকের শেষে সিংহাসন পায়।
+Scotland=Macbeth-এর পটভূমি।
+England=Claudius নায়ককে এখানে পাঠায় হত্যার জন্য।
+#130
+১৮৫১ সাল; উৎসর্গ Nathaniel Hawthorne-কে।
+@MEL
+Mark Twain=১৮৩৫–১৯১০; Tom Sawyer, Huckleberry Finn।
+Ernest Hemingway=১৮৯৯–১৯৬১; The Old Man and the Sea, নোবেল ১৯৫৪।
+Nathaniel Hawthorne=১৮০৪–৬৪; The Scarlet Letter।
+#131
+as … as দিয়ে তার গতি ট্রেনের গতির সঙ্গে তুলনা।
+@FIG
+Metaphor=like বা as থাকে না; He was a train।
+Exaggeration=বাড়িয়ে বলা, নাম hyperbole; faster than light।
+Personification=জড়ে মানুষের গুণ; The train screamed।
+#132
+লাতিন fingere (গড়া) থেকে; লেখকের কল্পনায় বানানো কাহিনি।
+@FIC
+fact=সত্য ঘটনা; এর ভিত্তিতে non-fiction।
+faction=সত্য ও কল্পনার মিশ্রণ, আবার উপদলও বোঝায়; Truman Capote-এর In Cold Blood।
+friction=ঘর্ষণ বা বিরোধ; সাহিত্যের শব্দ নয়।
+#133
+কানফাটানো ও নীরবতা, দুই বিপরীত শব্দ পাশাপাশি; আরও sweet sorrow, open secret।
+@FIG
+Paradox=পুরো বাক্যে আপাত অসম্ভব কথা; The Child is father of the Man।
+Irony=বলার উল্টো অর্থ; Brutus is an honourable man।
+Pun=এক শব্দে দুই অর্থ; Mercutio-র grave man।
+#134
+Endymion, ১৮১৮; প্রথম লাইন।
+@KEA
+#135
+রচনা আনুমানিক অষ্টম শতক; লেখক অজানা, পাণ্ডুলিপি প্রায় ১০০০ সালের।
+@+BEO +OE
+Juliana=Cynewulf-এর ধর্মীয় কবিতা; Exeter Book।
+Opus Majus=Roger Bacon-এর লাতিন বিজ্ঞানগ্রন্থ, ১২৬৭।
+Alchemy=ধাতুকে সোনা বানানোর বিদ্যা; The Alchemist নাটক Ben Jonson-এর, ১৬১০।
+#136
+নায়কের নির্দোষ স্ত্রী; হাতিয়ার করা হয় তার রুমাল।
+@OTH SHK
+#137
+মৃত্যুকে সরাসরি হিংস্র প্রাণীর মুখের সঙ্গে এক করা, like বা as নেই।
+@FIG
+Simile=like বা as লাগে; Death is like a beast।
+Rhyme=শেষের ধ্বনির মিল; bright ও night।
+Aphorism=অল্প কথায় জ্ঞানের বাক্য; Bacon-এর প্রবন্ধে বেশি।
+#138
+The Rape of the Lock ও The Dunciad।
+@ROL POP
+John Milton=গম্ভীর মহাকাব্যের কবি; Paradise Lost।
+#139
+Act 3, Scene 1; বেঁচে থাকা না মরে যাওয়া, এ দ্বিধার soliloquy।
+@HAM SHK
+#140
+১৮৩৭–৩৯; workhouse-এর ছেলে লন্ডনে চোরের দলে পড়ে।
+@OLI DIC
+#141
+কোনো কারণ ছাড়াই সে নিরীহ পাখিটি মারে, পরে নিজেও কারণ বলতে পারে না।
+@MAR COL
+a trigger-happy Mariner=অস্ত্র চালাতে উৎসুক বোঝায়; সে মারে crossbow দিয়ে, এটি কবিতার মূল ভাব নয়।
+a superstitious Mariner=কুসংস্কার ছিল সঙ্গী নাবিকদের; আগে দোষ দেয়, কুয়াশা কাটলে প্রশংসা করে।
+the Mariner as a skillful fowler=পাখি শিকারে দক্ষতা দেখানো কবিতার উদ্দেশ্য নয়।
+#142
+মৃত্যুকে সরাসরি হিংস্র প্রাণীর মুখ বলা; Tennyson-এর The Charge of the Light Brigade-এ আছে।
+@FIG
+simile=like বা as লাগে; like a red, red rose।
+satire=ব্যঙ্গে সমাজের দোষ দেখানো; Gulliver's Travels।
+oxymoron=পাশাপাশি দুই বিপরীত শব্দ; sweet sorrow।
+#143
+১৭৮৯; স্বাধীনতা, সাম্য ও ভ্রাতৃত্বের আদর্শ; ১৭৯১–৯২ সালে নিজে ফ্রান্সে ছিলেন।
+@WOR
+The American Revolution=১৭৭৫–৮৩; তখন কবি শিশু।
+The Industrial Revolution=যন্ত্রসভ্যতার তিনি সমালোচক।
+The Russian Revolution=১৯১৭; কবির মৃত্যুর ৬৭ বছর পর।

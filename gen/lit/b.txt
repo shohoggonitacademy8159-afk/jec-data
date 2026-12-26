@@ -1,0 +1,317 @@
+%%SHK
+William Shakespeare (১৫৬৪–১৬১৬):
+• জন্ম ও মৃত্যু Stratford-upon-Avon, ২৩ এপ্রিল; উপাধি Bard of Avon, ইংল্যান্ডের জাতীয় কবি; স্ত্রী Anne Hathaway
+• যুগ Elizabethan ও Jacobean; নাটক ৩৭টি, সনেট ১৫৪টি, দীর্ঘ কবিতা Venus and Adonis ও The Rape of Lucrece
+• ট্র্যাজেডি: Hamlet, Othello, King Lear, Macbeth, Romeo and Juliet; রোমান নাটক: Julius Caesar, Antony and Cleopatra, Coriolanus
+• কমেডি: As You Like It, Twelfth Night, The Merchant of Venice, A Midsummer Night's Dream, The Taming of the Shrew
+• শেষ পর্বের tragicomedy: The Winter's Tale, Cymbeline, The Tempest; প্রথম সংকলন First Folio, ১৬২৩
+%%HAM
+Hamlet (আনু. ১৬০০–০১):
+• ডেনমার্কের যুবরাজ; বাবার হত্যাকারী চাচা Claudius, মা Gertrude, প্রেমিকা Ophelia, বন্ধু Horatio
+• Shakespeare-এর সবচেয়ে বড় নাটক; নায়কের ত্রুটি সিদ্ধান্তহীনতা
+• উক্তি: To be, or not to be; Frailty, thy name is woman; Brevity is the soul of wit
+%%OTH
+Othello (আনু. ১৬০৩–০৪):
+• ভেনিসের সেনাপতি, উপনাম The Moor of Venice; স্ত্রী Desdemona, খলনায়ক Iago, সহকারী Cassio
+• রুমালের মিথ্যা প্রমাণে সন্দেহ, স্ত্রীকে হত্যা, শেষে আত্মহত্যা; পটভূমি ভেনিস ও সাইপ্রাস
+%%FLAW
+চার মহান ট্র্যাজেডির নায়কের ত্রুটি (hamartia):
+• Hamlet: সিদ্ধান্তহীনতা; Othello: ঈর্ষা; Macbeth: উচ্চাকাঙ্ক্ষা; King Lear: অহংকার ও ভুল বিচার
+%%TEM
+The Tempest (আনু. ১৬১১):
+• Prospero, মেয়ে Miranda, আত্মা Ariel, দ্বীপের আদি বাসিন্দা Caliban, প্রেমিক Ferdinand
+• শেষে Prospero জাদুর লাঠি ভাঙেন, একে লেখকের মঞ্চ ছাড়ার প্রতীক ভাবা হয়; উক্তি O brave new world
+%%MER
+The Merchant of Venice (আনু. ১৫৯৬–৯৭):
+• Shylock, ঋণ নেওয়া বণিক Antonio, Bassanio ও Portia; শর্ত এক পাউন্ড মাংস
+• উক্তি: All that glisters is not gold; The quality of mercy is not strained
+%%RJ
+Romeo and Juliet (আনু. ১৫৯৫):
+• পটভূমি Verona, ইতালি; শত্রু পরিবার Montague (Romeo) ও Capulet (Juliet)
+• বারান্দার দৃশ্যে (Act 2, Scene 2) নামের অর্থহীনতার কথা; শেষে দুজনের মৃত্যু
+%%CHD
+Geoffrey Chaucer (আনু. ১৩৪০–১৪০০):
+• যুগ Middle English; ইংরেজি কবিতার জনক; Poets' Corner-এ সমাহিত প্রথম কবি
+• রচনা: The Canterbury Tales, Troilus and Criseyde, The Book of the Duchess, The House of Fame, The Parliament of Fowls
+The Canterbury Tales:
+• শুরু ১৩৮৭; Southwark-এর Tabard Inn থেকে Canterbury, St Thomas Becket-এর সমাধি পর্যন্ত যাত্রা
+• তীর্থযাত্রী ২৯ জন ও কবি নিজে; পরিকল্পনা প্রায় ১২০ গল্প, আছে ২৪টি; চরিত্র Wife of Bath, Knight, Pardoner
+%%TEN
+Alfred Tennyson (১৮০৯–১৮৯২):
+• যুগ Victorian; Wordsworth-এর পর Poet Laureate, ১৮৫০–৯২
+• রচনা: In Memoriam, Ulysses, Locksley Hall, The Lotos-Eaters, The Lady of Shalott, Idylls of the King, The Charge of the Light Brigade
+• উক্তি: 'Tis better to have loved and lost; Old order changeth, yielding place to new
+%%DIC
+Charles Dickens (১৮১২–১৮৭০):
+• যুগ Victorian; জন্ম Portsmouth; ছোটবেলায় বাবা ঋণের জেলে, নিজে কাজ করেন কারখানায়; ছদ্মনাম Boz
+• উপন্যাস: The Pickwick Papers, Oliver Twist, David Copperfield (আত্মজীবনীমূলক), Bleak House, Hard Times, A Tale of Two Cities, Great Expectations
+• বড়দিনের গল্প A Christmas Carol, চরিত্র Scrooge
+%%TWO
+A Tale of Two Cities (১৮৫৯):
+• পটভূমি ফরাসি বিপ্লব; চরিত্র Sydney Carton, Charles Darnay, Lucie Manette, Madame Defarge
+• শুরু: It was the best of times, it was the worst of times
+%%OLI
+Oliver Twist (১৮৩৭–৩৯):
+• এতিম ছেলে workhouse থেকে লন্ডনে পালায়; চরিত্র Fagin, Bill Sikes, Nancy, Artful Dodger; উক্তি Please, sir, I want some more
+%%BRO
+Brontë তিন বোন:
+• Charlotte (১৮১৬–৫৫): Jane Eyre, Shirley, Villette; ছদ্মনাম Currer Bell
+• Emily (১৮১৮–৪৮): Wuthering Heights, একমাত্র উপন্যাস; ছদ্মনাম Ellis Bell
+• Anne (১৮২০–৪৯): Agnes Grey, The Tenant of Wildfell Hall; ছদ্মনাম Acton Bell
+%%BCN
+Francis Bacon (১৫৬১–১৬২৬):
+• ইংরেজি প্রবন্ধের জনক; দার্শনিক, আইনজীবী, Lord Chancellor; Pope তাঁকে বলেন the wisest, brightest, meanest of mankind
+• রচনা: Essays (১৫৯৭), The Advancement of Learning, Novum Organum, New Atlantis
+• প্রবন্ধ: Of Studies, Of Truth, Of Love, Of Marriage and Single Life, Of Revenge, Of Friendship
+Bacon-এর উক্তি:
+• Some books are to be tasted, others to be swallowed; Revenge is a kind of wild justice; Knowledge is power
+%%SHA
+George Bernard Shaw (১৮৫৬–১৯৫০):
+• আইরিশ নাট্যকার, জন্ম Dublin; যুগ Modern; নোবেল ১৯২৫, অস্কার ১৯৩৯ (Pygmalion-এর চিত্রনাট্য)
+• রচনা: Arms and the Man, Candida, Caesar and Cleopatra, Man and Superman, Major Barbara, Pygmalion, Saint Joan, The Doctor's Dilemma
+• Fabian সমাজতন্ত্রী; ধারা problem play বা drama of ideas; প্রভাব Ibsen-এর
+%%ORW
+George Orwell (১৯০৩–১৯৫০):
+• আসল নাম Eric Arthur Blair; জন্ম মতিহারি, বিহার, ব্রিটিশ ভারত; পুলিশের চাকরি বার্মায়
+• উপন্যাস: Animal Farm ১৯৪৫, Nineteen Eighty-Four ১৯৪৯, Burmese Days; স্মৃতিকথা Homage to Catalonia; প্রবন্ধ Shooting an Elephant
+Animal Farm:
+• Napoleon মানে Stalin, Snowball মানে Trotsky, Old Major মানে Marx ও Lenin
+• উক্তি: All animals are equal, but some animals are more equal than others
+%%AUS
+Jane Austen (১৭৭৫–১৮১৭):
+• যুগ Romantic; উপন্যাস ৬টি: Sense and Sensibility, Pride and Prejudice, Mansfield Park, Emma, Northanger Abbey, Persuasion
+• বিষয় গ্রামীণ ভদ্রসমাজের প্রেম ও বিয়ে; বই ছাপা হতো By a Lady নামে
+Pride and Prejudice (১৮১৩):
+• চরিত্র Elizabeth Bennet ও Mr Darcy, Jane ও Mr Bingley, Mr Collins, Wickham; প্রথম নাম First Impressions
+%%DON
+John Donne (১৫৭২–১৬৩১):
+• যুগ Jacobean; Metaphysical কবিদের নেতা; St Paul's Cathedral-এর Dean
+• রচনা: The Sun Rising, The Good-Morrow, The Canonization, A Valediction: Forbidding Mourning, Holy Sonnets
+• উক্তি: No man is an island; For whom the bell tolls (Devotions, ১৬২৪)
+%%KEA
+John Keats (১৭৯৫–১৮২১):
+• যুগ Romantic; সৌন্দর্যের কবি, ইন্দ্রিয়ময়তার (sensuousness) জন্য বিখ্যাত; পড়েন চিকিৎসাবিদ্যা; যক্ষ্মায় মৃত্যু রোমে, ২৫ বছরে
+• রচনা: Ode to a Nightingale, Ode on a Grecian Urn, To Autumn, Ode on Melancholy, Endymion, Hyperion, Lamia, The Eve of St. Agnes, La Belle Dame sans Merci
+• উক্তি: Beauty is truth, truth beauty; Heard melodies are sweet, but those unheard are sweeter
+%%MIL
+John Milton (১৬০৮–১৬৭৪):
+• যুগ Puritan; ইংরেজি ভাষার মহাকবি; অন্ধ হন ১৬৫২ সালে; Cromwell সরকারের Latin Secretary
+• রচনা: Paradise Lost, Paradise Regained, Samson Agonistes, Lycidas, Comus, L'Allegro, Il Penseroso, On His Blindness; গদ্য Areopagitica
+Paradise Lost (১৬৬৭):
+• বিষয় আদম-হাওয়ার পতন; উদ্দেশ্য justify the ways of God to men; ছন্দ blank verse; ১৬৬৭ সালে ১০ খণ্ড, ১৬৭৪ সালে ১২ খণ্ড
+• Satan-এর উক্তি: Better to reign in Hell than serve in Heaven
+%%BYR
+Lord Byron (১৭৮৮–১৮২৪):
+• যুগ Romantic; বিদ্রোহী কবি; গ্রিসের স্বাধীনতা যুদ্ধে যোগ দিয়ে Missolonghi-তে মৃত্যু
+• রচনা: Childe Harold's Pilgrimage, Don Juan (অসমাপ্ত ব্যঙ্গ মহাকাব্য), Manfred, She Walks in Beauty, The Vision of Judgment
+• উক্তি: Truth is stranger than fiction-এর উৎস Don Juan; Byronic hero তাঁর সৃষ্টি
+%%WIL
+Oscar Wilde (১৮৫৪–১৯০০):
+• আইরিশ, জন্ম Dublin; যুগ Victorian-এর শেষ ভাগ; Aestheticism-এর মুখপাত্র
+• নাটক: The Importance of Being Earnest ১৮৯৫, Lady Windermere's Fan, An Ideal Husband, A Woman of No Importance, Salome
+• একমাত্র উপন্যাস The Picture of Dorian Gray ১৮৯০; কারাগারের লেখা De Profundis ও The Ballad of Reading Gaol; গল্প The Happy Prince
+%%SHE
+Percy Bysshe Shelley (১৭৯২–১৮২২):
+• যুগ Romantic; বিপ্লবী কবি; স্ত্রী Mary Shelley; ইতালির উপকূলে নৌকাডুবিতে মৃত্যু
+• রচনা: Ode to the West Wind, To a Skylark, Ozymandias, Adonais, Prometheus Unbound, Queen Mab, The Cloud; গদ্য A Defence of Poetry
+• উক্তি: Our sweetest songs are those that tell of saddest thought; Look on my Works, ye Mighty, and despair
+%%COL
+Samuel Taylor Coleridge (১৭৭২–১৮৩৪):
+• যুগ Romantic; Lake Poet; অলৌকিকতার কবি ও বড় সমালোচক; আফিমে আসক্ত ছিলেন
+• রচনা: The Rime of the Ancient Mariner, Kubla Khan, Christabel, Dejection: An Ode, Frost at Midnight; গদ্য Biographia Literaria ১৮১৭
+• তত্ত্ব: willing suspension of disbelief; Fancy ও Imagination-এর পার্থক্য
+%%MAR
+The Rime of the Ancient Mariner (১৭৯৮):
+• বৃদ্ধ নাবিক অকারণে Albatross পাখি মারে; শাস্তি: জাহাজ থেমে যায়, পানি নেই, সঙ্গীরা মরে
+• জলসাপকে আশীর্বাদ করে মুক্তি পায়; শিক্ষা: সব প্রাণীকে ভালোবাসা; Lyrical Ballads-এর প্রথম কবিতা
+%%ELI
+T. S. Eliot (১৮৮৮–১৯৬৫):
+• যুগ Modern; জন্ম St Louis, যুক্তরাষ্ট্র, ব্রিটিশ নাগরিক ১৯২৭; নোবেল ১৯৪৮
+• কবিতা: The Love Song of J. Alfred Prufrock, The Waste Land, The Hollow Men, Ash Wednesday, Four Quartets
+• নাটক: Murder in the Cathedral ১৯৩৫, The Family Reunion, The Cocktail Party; প্রবন্ধ Tradition and the Individual Talent
+The Waste Land (১৯২২):
+• ৫ অংশ, ৪৩৪ লাইন; উৎসর্গ Ezra Pound-কে; শুরু April is the cruellest month; শেষ Shantih shantih shantih
+%%HAR
+Thomas Hardy (১৮৪০–১৯২৮):
+• যুগ Victorian; নিয়তিবাদী (fatalist) ও হতাশার ঔপন্যাসিক; পটভূমি কল্পিত Wessex, মূলত Dorset
+• উপন্যাস: Far from the Madding Crowd, The Return of the Native, The Mayor of Casterbridge, Tess of the d'Urbervilles ১৮৯১, Jude the Obscure
+• The Return of the Native: Clym Yeobright, Eustacia Vye, পটভূমি Egdon Heath; মহাকাব্যিক নাটক The Dynasts
+%%WOO
+Virginia Woolf (১৮৮২–১৯৪১):
+• যুগ Modern; Bloomsbury Group; রীতি stream of consciousness (চেতনাপ্রবাহ)
+• উপন্যাস: Mrs Dalloway ১৯২৫, To the Lighthouse ১৯২৭, Orlando, The Waves; প্রবন্ধ A Room of One's Own ১৯২৯
+• বিখ্যাত কথা: নারীকে লিখতে হলে টাকা ও নিজের একটি ঘর লাগবে; কল্পিত চরিত্র Judith Shakespeare
+%%WOR
+William Wordsworth (১৭৭০–১৮৫০):
+• যুগ Romantic; প্রকৃতির কবি ও শৈশবের কবি; Lake Poet; Poet Laureate ১৮৪৩–৫০
+• রচনা: Lyrical Ballads (Coleridge-এর সঙ্গে), Tintern Abbey, Daffodils, The Solitary Reaper, Ode: Intimations of Immortality, My Heart Leaps Up, Lucy Poems, The Prelude
+• কবিতার সংজ্ঞা: spontaneous overflow of powerful feelings, recollected in tranquillity; ফরাসি বিপ্লবে অনুপ্রাণিত, পরে রক্ষণশীল
+%%YEA
+W. B. Yeats (১৮৬৫–১৯৩৯):
+• আইরিশ কবি; যুগ Modern; নোবেল ১৯২৩; Abbey Theatre-এর সহপ্রতিষ্ঠাতা; গীতাঞ্জলির ইংরেজি ভূমিকা লেখেন
+• কবিতা: The Second Coming, Sailing to Byzantium, Easter 1916, The Lake Isle of Innisfree, Leda and the Swan, A Prayer for My Daughter
+The Second Coming (১৯২০):
+• প্রথম বিশ্বযুদ্ধের পরের ভাঙন; প্রতীক gyre (ঘূর্ণি); এ থেকে নাম Chinua Achebe-র Things Fall Apart, ১৯৫৮
+%%MAL
+Malala Yousafzai:
+• পাকিস্তানের নারীশিক্ষা কর্মী, জন্ম Mingora, Swat, ১২ জুলাই ১৯৯৭; তালেবানের গুলিতে আহত ৯ অক্টোবর ২০১২
+• নোবেল শান্তি ২০১৪, কৈলাস সত্যার্থীর সঙ্গে; সবচেয়ে কম বয়সী বিজয়ী (১৭ বছর)
+• বই: I Am Malala ২০১৩, We Are Displaced ২০১৯, Finding My Way ২০২৫
+%%WAL
+সৈয়দ ওয়ালীউল্লাহ (১৯২২–১৯৭১):
+• উপন্যাস লালসালু ১৯৪৮, নিজের ইংরেজি রূপ Tree without Roots ১৯৬৭; চাঁদের অমাবস্যা ১৯৬৪, কাঁদো নদী কাঁদো ১৯৬৮
+• লালসালুর চরিত্র মজিদ, রহিমা, জমিলা; গ্রাম মহব্বতনগর; নাটক বহিপীর, তরঙ্গভঙ্গ, সুড়ঙ্গ
+অস্তিত্ববাদ (Existentialism):
+• মানুষ নিজের সিদ্ধান্তে নিজের জীবনের অর্থ গড়ে; Kierkegaard, Sartre, Camus
+%%SPN
+Edmund Spenser (আনু. ১৫৫২–১৫৯৯):
+• যুগ Elizabethan; কবিদের কবি; The Shepheardes Calender, Amoretti, Epithalamion, Prothalamion
+The Faerie Queene (১৫৯০, ১৫৯৬):
+• রূপক মহাকাব্য, পরিকল্পনা ১২ খণ্ড, শেষ হয় ৬টি; Gloriana মানে রানি Elizabeth I; ছন্দ Spenserian stanza
+%%DRA
+নাটকের সংলাপের ধরন:
+• Soliloquy: মঞ্চে একা চরিত্র নিজের ভাবনা জোরে বলে; যেমন Hamlet-এর To be, or not to be
+• Aside: পাশের চরিত্র শোনে না, দর্শক শোনে; Monologue: একজনের দীর্ঘ কথা, অন্যরা শোনে
+• Dramatic monologue: কবিতা, একজন বক্তা ও নীরব শ্রোতা; Robert Browning-এর My Last Duchess
+%%PLOT
+নাটকের পাঁচ ধাপ (Freytag's Pyramid):
+• Exposition: পরিচয়; Rising action: জটিলতা বাড়া; Climax: চরম মুহূর্ত; Falling action: পরিণতির দিকে; Denouement বা Catastrophe: শেষ মীমাংসা
+%%RUS
+Bertrand Russell (১৮৭২–১৯৭০):
+• ব্রিটিশ দার্শনিক ও গণিতবিদ; সাহিত্যে নোবেল ১৯৫০; যুদ্ধবিরোধী, Russell-Einstein ইশতেহার ১৯৫৫
+• বই: Principia Mathematica (Whitehead-এর সঙ্গে), A History of Western Philosophy, The Conquest of Happiness, Human Society in Ethics and Politics ১৯৫৪
+%%SWI
+Jonathan Swift (১৬৬৭–১৭৪৫):
+• জন্ম Dublin; যুগ Augustan; গদ্যে ইংরেজি সাহিত্যের সেরা ব্যঙ্গকার; St Patrick's Cathedral-এর Dean
+• রচনা: Gulliver's Travels ১৭২৬, A Tale of a Tub, The Battle of the Books, A Modest Proposal, The Drapier's Letters
+Gulliver's Travels-এর চার যাত্রা:
+• Lilliput: ৬ ইঞ্চির মানুষ; Brobdingnag: দৈত্য; Laputa: উড়ন্ত দ্বীপ; Houyhnhnms: বুদ্ধিমান ঘোড়া, সঙ্গে Yahoo
+%%MLW
+Christopher Marlowe (১৫৬৪–১৫৯৩):
+• যুগ Elizabethan; University Wit; ইংরেজি ট্র্যাজেডির জনক; Tamburlaine, The Jew of Malta, Edward II
+Doctor Faustus (আনু. ১৫৯২):
+• জ্ঞান ও ক্ষমতার লোভে ২৪ বছরের জন্য আত্মা বিক্রি Lucifer-এর কাছে; সঙ্গী Mephistophilis
+• উক্তি: Was this the face that launched a thousand ships (Helen-কে নিয়ে)
+%%HAU
+William Haughton (মৃত্যু ১৬০৫):
+• Elizabethan নাট্যকার; Englishmen for My Money, ১৫৯৮, লন্ডনের নাগরিক জীবন নিয়ে প্রথম দিকের city comedy
+• কাহিনি: পর্তুগিজ মহাজন Pisaro-র তিন মেয়ে বিদেশি পাত্র ছেড়ে তিন ইংরেজকে বিয়ে করে
+%%JON
+Samuel Johnson (১৭০৯–১৭৮৪):
+• যুগ Age of Sensibility; নাম Dr Johnson; A Dictionary of the English Language ১৭৫৫
+• রচনা: Rasselas, The Vanity of Human Wishes, Lives of the Poets, The Rambler; জীবনী লেখেন James Boswell
+অভিধান:
+• প্রথম ইংরেজি অভিধান Robert Cawdrey, ১৬০৪; মার্কিন অভিধান Noah Webster, ১৮২৮; Oxford English Dictionary-র প্রথম সম্পাদক James Murray
+%%VIC
+Victorian কবি:
+• Alfred Tennyson, Robert Browning, Matthew Arnold, Elizabeth Barrett Browning, D. G. ও Christina Rossetti, G. M. Hopkins
+Romantic কবি:
+• William Blake, Wordsworth, Coleridge, Southey, Byron, Shelley, Keats
+%%MRV
+Andrew Marvell (১৬২১–১৬৭৮):
+• Metaphysical কবি; Milton-এর সহকারী; To His Coy Mistress, The Garden, The Definition of Love, An Horatian Ode
+To His Coy Mistress:
+• ভাব carpe diem (সময় থাকতে উপভোগ); উক্তি Had we but world enough and time
+%%ARN
+Matthew Arnold (১৮২২–১৮৮৮):
+• যুগ Victorian; কবি, সমালোচক ও স্কুল পরিদর্শক; কবিতার সংজ্ঞা criticism of life
+• কবিতা: Dover Beach, The Scholar-Gipsy, Thyrsis, Sohrab and Rustum; গদ্য Culture and Anarchy, Essays in Criticism
+Dover Beach (১৮৬৭):
+• Sea of Faith বা বিশ্বাসের সাগরে ভাটা; শেষ কথা ignorant armies clash by night
+%%WUT
+Wuthering Heights (১৮৪৭):
+• চরিত্র Heathcliff, Catherine Earnshaw, Edgar Linton; কথক Nelly Dean ও Lockwood; পটভূমি Yorkshire-এর জলাভূমি
+• উক্তি: Nelly, I am Heathcliff
+%%AYL
+As You Like It (আনু. ১৫৯৯):
+• Forest of Arden; Rosalind ও Orlando, বিদূষক Touchstone, বিষণ্ন Jaques; শুরু All the world's a stage
+সাত ধাপ:
+• শিশু, স্কুলছাত্র, প্রেমিক, সৈনিক, বিচারক, বৃদ্ধ, দ্বিতীয় শৈশব
+%%FOR
+E. M. Forster (১৮৭৯–১৯৭০):
+• যুগ Modern; Bloomsbury Group; A Room with a View, Howards End, A Passage to India ১৯২৪; সমালোচনা Aspects of the Novel (flat ও round চরিত্র)
+A Passage to India:
+• শহর Chandrapore, ঘটনা Marabar গুহা; Dr Aziz, Mrs Moore, Adela Quested, Fielding; তিন অংশ Mosque, Caves, Temple
+%%SON
+সনেট:
+• ১৪ লাইনের কবিতা; Petrarchan: octave ও sestet; Shakespearean: abab cdcd efef gg; Spenserian: abab bcbc cdcd ee
+Shakespeare-এর সনেট (১৬০৯):
+• ১৫৪টি; ১–১২৬ তরুণ বন্ধু Mr W. H., ১২৭–১৫৪ Dark Lady; বিখ্যাত ১৮: Shall I compare thee to a summer's day; ১১৬: Let me not to the marriage of true minds
+%%FTZ
+Edward FitzGerald (১৮০৯–১৮৮৩):
+• Victorian কবি ও অনুবাদক; Rubaiyat of Omar Khayyam, ১৮৫৯; ভাব carpe diem
+ওমর খৈয়াম (১০৪৮–১১৩১):
+• পারস্যের কবি, গণিতবিদ ও জ্যোতির্বিদ, নিশাপুর; রুবাই মানে চার লাইনের কবিতা; বাংলা অনুবাদ কান্তিচন্দ্র ঘোষ ও কাজী নজরুল ইসলাম
+%%BEC
+Samuel Beckett (১৯০৬–১৯৮৯):
+• আইরিশ, লিখতেন ফরাসি ও ইংরেজিতে; নোবেল ১৯৬৯; Theatre of the Absurd; Endgame, Krapp's Last Tape, Happy Days
+Waiting for Godot:
+• Vladimir ও Estragon অপেক্ষা করে, Godot আসে না; অন্য চরিত্র Pozzo, Lucky ও একটি ছেলে; উপনাম A Tragicomedy in Two Acts
+%%POP
+Alexander Pope (১৬৮৮–১৭৪৪):
+• যুগ Augustan; heroic couplet-এর সেরা কবি; mock-heroic কবি হিসেবে বিখ্যাত
+• রচনা: An Essay on Criticism, The Rape of the Lock, The Dunciad, An Essay on Man; অনুবাদ Iliad ও Odyssey
+• উক্তি: A little learning is a dangerous thing; Fools rush in where angels fear to tread
+%%ROL
+The Rape of the Lock (১৭১২, ১৭১৪):
+• Belinda-র এক গোছা চুল কাটেন Baron; বাস্তবে Arabella Fermor ও Lord Petre-এর ঝগড়া
+• Mock-heroic: তুচ্ছ বিষয় মহাকাব্যের গম্ভীর ভাষায়; আরও উদাহরণ Mac Flecknoe, The Dunciad
+%%FIG
+Figures of speech:
+• Simile: like বা as দিয়ে তুলনা; Metaphor: সরাসরি এক বলা; Personification: জড়ের মধ্যে মানুষের গুণ
+• Oxymoron: পাশাপাশি দুই বিপরীত শব্দ; Paradox: আপাত অসম্ভব কিন্তু সত্য কথা; Irony: বলার উল্টো অর্থ
+• Hyperbole: অতিরঞ্জন; Pun: এক শব্দের দুই অর্থ; Alliteration: একই ধ্বনির পুনরাবৃত্তি; Euphemism: কটু কথা নরম করে বলা
+%%OHE
+O. Henry (১৮৬২–১৯১০):
+• মার্কিন ছোটগল্পকার; শেষে চমক (surprise ending)-এর জন্য বিখ্যাত; The Gift of the Magi, The Last Leaf, The Ransom of Red Chief, After Twenty Years
+লেখকের আসল নাম:
+• George Eliot: Mary Ann Evans; George Orwell: Eric Arthur Blair; Lewis Carroll: Charles Lutwidge Dodgson; Saki: H. H. Munro; Mark Twain: Samuel L. Clemens
+%%EPI
+Epic (মহাকাব্য):
+• বীরের কীর্তি নিয়ে দীর্ঘ আখ্যান কবিতা, গম্ভীর ভাষা; শুরু মাঝখান থেকে (in medias res), দেবীর বন্দনা
+• Homer: Iliad, Odyssey; Virgil: Aeneid; Dante: Divine Comedy; Milton: Paradise Lost; Beowulf; ব্যাসদেব: মহাভারত; বাল্মীকি: রামায়ণ; মাইকেল মধুসূদন: মেঘনাদবধ
+%%JOY
+James Joyce (১৮৮২–১৯৪১):
+• জন্ম Dublin, আয়ারল্যান্ড; যুগ Modern; রীতি stream of consciousness ও epiphany
+• রচনা: Dubliners ১৯১৪, A Portrait of the Artist as a Young Man ১৯১৬, Ulysses ১৯২২, Finnegans Wake ১৯৩৯
+• Ulysses: এক দিনের কাহিনি, ১৬ জুন ১৯০৪; Leopold Bloom, Stephen Dedalus, Molly Bloom; দিনটি এখন Bloomsday
+%%MAC
+Macbeth (আনু. ১৬০৬):
+• স্কটল্যান্ডের সেনাপতি রাজা Duncan-কে মারে; Lady Macbeth, Banquo, Macduff, তিন ডাইনি; Shakespeare-এর সবচেয়ে ছোট ট্র্যাজেডি
+• উক্তি: Fair is foul, and foul is fair; Life's but a walking shadow; All the perfumes of Arabia
+%%BUR
+Robert Burns (১৭৫৯–১৭৯৬):
+• স্কটিশ কৃষক-কবি; Scots ভাষায় লেখেন; উপাধি Bard of Ayrshire; Burns Night ২৫ জানুয়ারি
+• রচনা: Auld Lang Syne, A Red, Red Rose, To a Mouse, Tam o' Shanter; Of Mice and Men নামটি To a Mouse থেকে
+%%ALI
+Lewis Carroll (১৮৩২–১৮৯৮):
+• আসল নাম Charles Lutwidge Dodgson; Oxford-এর গণিতের শিক্ষক; Alice's Adventures in Wonderland ১৮৬৫, Through the Looking-Glass ১৮৭১; কবিতা Jabberwocky
+%%CON
+Confucius (খ্রিস্টপূর্ব ৫৫১–৪৭৯):
+• চীনা দার্শনিক; শিষ্যদের সংকলিত বই The Analects; মূল গুণ ren (মানবিকতা), li (শিষ্টাচার)
+গ্রিক তিন দার্শনিক:
+• Socrates: Know thyself, নিজে কিছু লেখেননি; তাঁর ছাত্র Plato: The Republic, Academy; তাঁর ছাত্র Aristotle: Poetics, Politics, Lyceum; Aristotle-এর ছাত্র Alexander
+%%ALF
+King Alfred the Great (৮৪৯–৮৯৯):
+• Wessex-এর রাজা, Viking-দের ঠেকান; লাতিন থেকে অনুবাদ করেন Bede, Boethius ও Gregory-র বই; Anglo-Saxon Chronicle-এর উদ্যোক্তা
+সাহিত্যের জনক:
+• ইংরেজি কবিতা: Chaucer; প্রবন্ধ: Bacon; ট্র্যাজেডি: Marlowe; উপন্যাস: Henry Fielding; সমালোচনা: Dryden; ঐতিহাসিক উপন্যাস: Walter Scott; সনেট: Petrarch
+%%POE
+কবিতার ধরন:
+• Lyric: ছোট গীতিকবিতা; Ode: সম্বোধন করে গম্ভীর কবিতা; Elegy: শোকগাথা; Ballad: কাহিনির গান; Hymn: ধর্মীয় স্তুতি
+• Epic: মহাকাব্য; Satire: ব্যঙ্গ; Pastoral: রাখাল জীবনের কবিতা
+লাইনের সংখ্যা:
+• Couplet ২, Tercet ৩, Quatrain ৪, Limerick ৫, Sestet ৬, Octave ৮, Sonnet ১৪; Haiku ৩ লাইন, ৫-৭-৫ মাত্রা
+%%ELE
+বিখ্যাত ইংরেজি শোককাব্য (elegy):
+• Lycidas: Milton, বন্ধু Edward King; Adonais: Shelley, Keats; In Memoriam: Tennyson, Arthur Hallam; Thyrsis: Arnold, Arthur Hugh Clough
+• O Captain! My Captain!: Walt Whitman, Abraham Lincoln; Elegy Written in a Country Churchyard: Gray, সাধারণ মানুষ
+%%MEL
+Herman Melville (১৮১৯–১৮৯১):
+• মার্কিন ঔপন্যাসিক; Moby-Dick ১৮৫১, Billy Budd, Bartleby, the Scrivener
+Moby-Dick:
+• সাদা তিমির পেছনে প্রতিশোধ নিতে ছোটেন Captain Ahab; জাহাজ Pequod, কথক Ishmael; শুরু Call me Ishmael
+%%FIC
+সাহিত্যের ভাগ:
+• Fiction: কল্পিত কাহিনি; উপন্যাস, ছোটগল্প, novella; Non-fiction: সত্য ঘটনা; জীবনী, আত্মজীবনী, প্রবন্ধ, ভ্রমণকাহিনি
+• Science fiction: H. G. Wells, Jules Verne; Fable: পশুপাখির নীতিগল্প, Aesop
