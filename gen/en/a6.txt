@@ -1,0 +1,447 @@
+#0
+him হয় He, a fool জায়গায় থাকে; called past, তাই was called; কর্তা we হয় by us।
+@V_2 V_T
+1=had been called past perfect; মূল বাক্য past indefinite।
+2=কর্তা ও কর্ম উল্টে গেছে; অর্থ বদলে যায়।
+3=a fool complement, subject হয় না; was called him ভুল গঠন।
+#1
+Let + object + be + V3; Tell him-এর him জায়গায় থাকে, to go থেকে যায়।
+@V_IMP
+1=be বাদ গেছে; to told ভুল।
+3=Let-এর পরে object form him বসে, he নয়।
+4=tell active রয়ে গেছে; to be gone অর্থ বদলায়।
+#2
+Modal must + be + V3; the work বসে subject-এর জায়গায়।
+@V_T
+1=must বদলে will হয়েছে; বাধ্যবাধকতা হারায়।
+3=has been done perfect tense; মূলে must।
+4=এটি active বাক্য।
+#3
+let-এর passive-এ to বসে না; He was let go out: তাকে বাইরে যেতে দেওয়া হলো।
+@V_2
+1=to বসে see, hear, make-এর passive-এ; let-এ নয়।
+3=let-এর পরে V-ing বসে না।
+4=let-এর পরে V3 বসে না।
+#4
+How + can + subject + be + V3; can আগের মতোই থাকে।
+@V_Q
+1=can subject-এর পরে গেছে; প্রশ্ন থাকে না।
+2=can বদলে could হয়েছে; tense বদলে যায়।
+4=could হয়েছে, ক্রমও ভুল।
+#5
+Who হয় By whom; baked past, তাই was + V3।
+@V_Q V_T
+2=was বসবে subject-এর আগে; এটি প্রশ্নের ক্রম নয়।
+3=Who রেখে was baked করলে অর্থ হয় কাকে বেক করা হলো।
+4=has baked active রূপ; been নেই।
+#6
+Let + the door + be + opened।
+@V_IMP
+1=Let-এর পরে is নয়, be।
+3=open এখানে adjective; V3 opened লাগবে।
+4=should উপদেশ বোঝায়; আদেশের passive Let দিয়ে।
+#7
+How + can + this + be done; can বদলায় না।
+@V_Q
+1=can subject-এর পরে; প্রশ্নের ক্রম নেই।
+2=can বদলে could; tense মেলে না।
+4=could ও ক্রম দুটিই ভুল।
+#8
+has broken present perfect, তাই has + object + been + V3।
+@V_Q V_T
+1=been বাদ গেছে; তখন active হয়ে যায়।
+3=has বসবে this jug-এর আগে।
+4=By বাদ গেছে; Whom একা কর্তা বোঝায় না।
+#9
+play on-এর on থেকে যায়, তার পরে by her।
+@V_PREP
+1=on বাদ গেছে।
+2=was being played past continuous; মূল past indefinite।
+4=on বদলে to হয়েছে।
+#10
+that clause-এর he subject হয়, পরে to be; believed past, তাই was believed।
+@V_2 V_T
+1=is present; an leader-ও বাদ গেছে।
+3=he বাদ গেছে, বাক্য অসম্পূর্ণ।
+4=by-এর পরে ভুল কর্তা; অর্থ বদলায়।
+#11
+me এখানে আমার জন্য, তাই for me; a flower মূল object।
+@V_IMP
+1=by me বললে আমি ফুল তুলি; অর্থ বদলায়।
+3=Let-এর পরে দুই object; গঠন ভুল।
+4=is plucked বিবৃতি, আদেশ নয়।
+#12
+had been discussing perfect continuous, এর passive হয় past perfect দিয়ে।
+@V_T
+1=is discussed present।
+3=has been present perfect।
+4=was being past continuous; had-এর ভাব নেই।
+#13
+বিভ্রান্ত হওয়া passive অর্থ, তাই were confused by; অর্থ: নির্দেশনায় ছাত্ররা বিভ্রান্ত হয়।
+@V_PREP V_T
+1=confusing মানে যা বিভ্রান্ত করে; ছাত্ররা তা নয়।
+2=ছাত্ররা নির্দেশনা গুলিয়ে ফেলেছে, অর্থ আলাদা।
+4=কারণের আগে by বা with; at নয়।
+#14
+কেউ আমাদের অনুসরণ করছিল; past continuous passive: were being + V3।
+@V_T
+1=were following মানে আমরা অনুসরণ করছিলাম; উল্টো অর্থ।
+3=were followed চলমান কাজ বোঝায় না।
+4=have been present perfect; thought past-এর সঙ্গে মেলে না।
+#15
+Has + object + been + V3 + by + কর্তা।
+@V_Q V_T
+1=by a storm বাদ গেছে; কর্তা জানা থাকলে রাখতে হয়।
+2=been subject-এর আগে বসে না।
+4=A tree দিয়ে শুরু, প্রশ্ন থাকে না।
+#16
+shock-এর passive-এ at; অর্থ: খবরটি শুনে সে স্তম্ভিত হয়।
+@V_PREP
+1=অনেক অভিধানে by-ও আছে; ব্যাকরণ বইয়ের প্রচলিত রূপ at।
+3=has been present perfect; মূল past।
+4=had been past perfect; with-ও বসে না।
+#17
+Did + play মানে past, তাই Was + subject + V3।
+@V_Q
+1=Did ও was একসঙ্গে বসে না।
+2=Did played ভুল; did-এর পরে V1।
+3=Had been past perfect।
+#18
+By whom + were + you + taught + French; French জায়গায় থাকে।
+@V_Q V_2
+1=were বসবে you-এর আগে।
+3=was বসবে subject-এর আগে।
+4=by whom শেষে; প্রশ্নের মান্য রূপ শুরুতে।
+#19
+প্রধান অংশ Let it be done; as I say আলাদা clause, বদলায় না।
+@V_IMP
+1=as is said by me চালু রূপ নয়; subject it নেই।
+3=should উপদেশ বোঝায়।
+4=Let বাদ গেছে।
+#20
+যাত্রীরা আহত হয়েছে, নিজেরা আঘাত করেনি; last night past, তাই were injured।
+@V_T T_CH
+1=injured active হলে object লাগত: injured someone।
+2=last night থাকলে present perfect বসে না।
+4=had injured active; অর্থ তারা আঘাত করেছিল।
+#21
+By whom + was + object + V3।
+@V_Q
+1=by-এর পরে whom বসে, who নয়; প্রশ্নের মান্য রূপ শুরুতে।
+2=was বসবে Television-এর আগে।
+3=Who was invented মানে কাকে উদ্ভাবন করা হলো।
+#22
+Nobody ভেঙে not … by anybody; trusts present, তাই is not trusted।
+@V_2 V_T
+1=was past; মূল present।
+2=should মূল বাক্যে নেই।
+3=by nobody else-এ else বাড়তি; অর্থ বদলায়।
+#23
+was written past indefinite, active-এ V2 wrote।
+@V_T
+1=writes present।
+3=writing একা মূল verb হয় না।
+4=had written-এর passive had been written।
+#24
+had killed-এর passive had been + V3; I হয় by me।
+@V_T
+1=was killed past indefinite।
+2=কর্তা ও কর্ম উল্টে গেছে।
+3=was being past continuous।
+#25
+ought to have informed-এর passive ought to have been informed।
+@V_T
+1=to be informed বর্তমানের কথা; মূলে have অতীতের।
+2=been বাদ গেছে; তখন active।
+4=have-এর পরে been বসে, being নয়।
+#26
+hurt এখানে past (V1, V2, V3 একই), তাই was; himself থাকে by-এর পরে।
+@V_2
+1=He hurt-এ s নেই, তাই past; is বসবে না।
+2=reflexive pronoun subject হয় না।
+4=reflexive pronoun subject হয় না।
+#27
+Let not + the door + be + closed।
+@V_IMP
+1=be ও V3 নেই।
+3=be ও the বাদ গেছে।
+4=Let-এর পরে closes বসে না।
+#28
+will do-র passive will be done; By whom দিয়ে শুরু।
+@V_Q V_T
+1=Who will be done মানে কাকে করা হবে।
+2=will-এর পরে done বসে না।
+4=By বাদ গেছে।
+#29
+Never + V1-এর passive Let not … be; উপদেশমূলক আদেশ।
+@V_IMP
+1=not ও ever একসঙ্গে বাড়তি; মান্য রূপ Let not বা Let never।
+2=not ও never দুই না-বাচক; be নেই।
+4=এটি active উপদেশ বাক্য।
+#30
+see-র active-এ V1, passive-এ to + V1।
+@V_2
+1=মূলে play, playing নয়; seen playing হয় saw him playing থেকে।
+2=play object নয়, him object।
+4=by me মাঝে, to-ও নেই।
+#31
+Let + a letter + be + written + by us।
+@V_IMP
+1=to write active।
+2=V3 written লাগবে, write নয়।
+3=Let-এর পরে is বসে না।
+#32
+By whom + will + subject + be + V3।
+@V_Q
+2=Who will be done অর্থ বদলায়।
+3=will-এর পরে done বসে না।
+4=be বাদ গেছে।
+#33
+are building continuous, তাই is being + V3; the house একবচন।
+@V_T
+1=house একবচন, are বসে না।
+2=is built present indefinite।
+3=house একবচন, are being ভুল।
+#34
+By whom + was + the house + built।
+@V_Q
+1=by-এর পরে whom বসে।
+2=was বসবে subject-এর আগে।
+4=the house কর্তা হয়ে গেছে; অর্থহীন।
+#35
+are repairing continuous; the bridge একবচন, তাই is being।
+@V_T
+1=is repaired present indefinite, চলমান নয়।
+2=is been হয় না; is being বা has been।
+3=কর্তা They রয়ে গেছে।
+#36
+কর্তা উহ্য ও না-বাচক, তাই None বা Nobody; কেউ তাকে এখানে চেনে না।
+@V_2 V_PREP
+1=not unknown মানে পরিচিত; উল্টো অর্থ।
+2=এটিও passive, active নয়।
+4=সঠিক উত্তর অপশনে আছে।
+#37
+By whom + was + the door + opened।
+@V_Q
+2=বানান They ভুল; by whom শেষে।
+3=was বসবে subject-এর আগে।
+4=opened বসবে subject-এর পরে।
+#38
+have killed-এর passive has been killed; the bird একবচন, তাই has।
+@V_T
+1=মূলে একটি পাখি, birds নয়।
+2=been বাদ গেছে; তখন পাখি মেরেছে।
+3=been being চালু গঠন নয়।
+#39
+Let + the door + be + shut; shut-এর V3-ও shut।
+@V_IMP
+1=is to be shut মানে বন্ধ করতে হবে; আদেশ নয়।
+2=be বাদ গেছে।
+3=may সম্ভাবনা বা অনুমতি।
+#40
+me হয় I, তাই am called; প্রথমে by him, পরে by my nickname।
+@V_2 V_T
+1=মূল object me, nickname নয়।
+3=active বাক্য; অর্থও আলাদা।
+4=কর্তা by him বাদ গেছে।
+#41
+wrote past, তাই was + subject + written।
+@V_Q
+1=Who ও শেষে by; মান্য রূপ By whom।
+2=was being past continuous।
+3=been বাদ গেছে; tense-ও আলাদা।
+5=was বসবে subject-এর আগে।
+#42
+sings present indefinite, তাই is + sung।
+@V_T
+2=V3 sung, sang V2।
+3=was past।
+4=has been present perfect।
+5=is being continuous।
+#43
+Let + a lie + never + be + told।
+@V_IMP
+1=Let ও be নেই।
+2=is ও be একসঙ্গে বসে না।
+3=বিবৃতি: মিথ্যা কখনো বলা হয় না; আদেশ নয়।
+#44
+must + be + V3; shut-এর V3 shut।
+@V_T
+1=শব্দের ক্রম ভুল।
+2=doors-এর আগে shut বসে অর্থ বদলায়।
+3=be বাদ গেছে; these-ও the হয়ে গেছে।
+#45
+know-এর passive-এ to; them হয় they, তাই Are।
+@V_PREP V_Q
+1=they বহুবচন, Is নয়; V3-ও নেই।
+2=known-এর পরে by নয়, to।
+3=known with হয় না।
+#46
+Let + a song + be + sung + by her।
+@V_IMP
+2=V3 sung, sang V2।
+3=be ও V3 নেই।
+4=be বাদ গেছে।
+#47
+at this very moment মানে এখন চলছে; is being + V3।
+@V_T T_CH
+1=had been past perfect।
+2=was past।
+3=has been শেষ হওয়া কাজ।
+#48
+last year past; machines বহুবচন, তাই were + V3।
+@V_T
+2=last year থাকলে present perfect বসে না।
+3=machines বহুবচন, was ভুল।
+4=had replaced active; যন্ত্র নিজে বদলায় না।
+#49
+speak present, তাই is spoken; English একবচন।
+@V_T
+1=was past।
+3=had been past perfect।
+4=People কর্তা, তাদের বলা হয় না।
+#50
+wh-শব্দ থেকে যায়, পরে subject + verb; were থেকে had been।
+@N_S N_T
+1=was subject-এর আগে; প্রশ্নের ক্রম রয়ে গেছে।
+2=প্রশ্নে said that বসে না।
+4=had subject-এর আগে, শেষে প্রশ্নচিহ্ন।
+#51
+Please থাকায় requested; until I return থেকে till he returned।
+@N_S N_T
+1=said to me wait ভুল গঠন।
+2=asked-এর পরে to বসে না; wait-এর আগে to লাগে।
+3=he return ভুল; past-এ returned; Please-এর ভাবও কম।
+#52
+Let me অনুমতি চাওয়া; may থেকে might, reporting verb requested।
+@N_S N_T
+1=অনুরোধের ভাব নেই; she come-ও ভুল।
+2=requested past, তাই may নয় might।
+3=may be allowed-এ may বদলায়নি।
+#53
+হ্যাঁ/না প্রশ্নে if; do know থেকে knew; you হয় I, me হয় him।
+@N_S N_T
+1=know past হয়নি।
+2=if-এর পরে do বসে না।
+4=know present থেকে knew হয়, had known নয়।
+#54
+died থেকে had died; the night থেকে যায়।
+@N_T
+1=died past perfect হয়নি।
+3=was died হয় না; die-এর passive নেই।
+4=said past-এর সঙ্গে has বসে না।
+#55
+Do … like থেকে if … liked; you হয় I।
+@N_S N_T
+2=did ও liked একসঙ্গে বসে না; if নেই।
+3=if বাদ গেছে।
+4=whether-এর পরে do বসে না।
+#56
+Did attend থেকে had attended; last week থেকে the previous week।
+@N_S N_T N_P
+1=did দিয়ে প্রশ্নের ক্রম; if নেই।
+3=had subject-এর আগে; last week বদলায়নি।
+4=attended past perfect হয়নি।
+#57
+took থেকে had taken; I, me থেকে she, her।
+@N_T N_P
+1=took past perfect হয়নি।
+3=has taken present perfect; confirmed মূলে নেই।
+4=told-এর পরে object লাগে; গঠনও বদলে গেছে।
+#58
+শিক্ষকের আদেশ, তাই ordered + object + to be।
+@N_S
+2=object them বাদ গেছে।
+3=আদেশ, অনুরোধ নয়; Please নেই।
+4=said-এর পরে সরাসরি object ও to বসে না।
+#59
+had encountered এসেছে have encountered থেকে; he হয় I, his হয় my।
+@N_T N_P
+1=encountered-এর indirect-ও had encountered; তবে never ও গবেষণার অভিজ্ঞতায় present perfect বেশি মানানসই।
+3=had-এর পরে V3 লাগে, encounter নয়।
+4=would never have কল্পনা বোঝায়।
+#60
+am writing থেকে was writing; I হয় he।
+@N_T N_P
+2=had been writing আসে was writing থেকে।
+3=I বদলায়নি; বক্তা He।
+4=said past, তাই is থাকে না।
+#61
+ইচ্ছা প্রকাশ, তাই wished that … might।
+@N_S
+2=prayed বসে আল্লাহর কাছে দোয়ায়: May Allah bless you।
+3=অর্থ কাছাকাছি, তবে মান্য indirect গঠন নয়।
+4=সব কটি মান্য রূপ নয়।
+#62
+শুভেচ্ছা, তাই wished; may থেকে might, পরে V1 have।
+@N_S N_T
+2=might-এর পরে V1 বসে, had নয়।
+3=may থেকে should হয় না।
+4=শুভেচ্ছার ভাব নেই।
+#63
+told past, তাই will থেকে would।
+@N_T
+2=said past-এর সঙ্গে have been বসে না।
+3=will বদলায়নি।
+4=are বদলায়নি।
+#64
+am থেকে was; I হয় he।
+@N_T N_P
+1=said past, is থাকে না।
+3=reporting verb says হয়ে গেছে।
+4=I বক্তা He অনুযায়ী বদলায়নি।
+#65
+চিরন্তন সত্য, তাই will বদলায় না।
+@N_T
+1=would করলে চিরন্তন সত্যের নিয়ম মানা হয় না।
+2=will বদলে past হয়েছে।
+4=be always prevailing ভুল; prevail অবস্থা বোঝায়।
+#66
+where-এর পরে subject + verb; were born এখানে জন্ম, was born-ই থাকে।
+@N_S N_T
+1=was subject-এর আগে।
+3=said me ভুল; had born-ও ভুল।
+4=had subject-এর আগে।
+#67
+How থাকে, পরে subject + had done; enquired of = জিজ্ঞাসা করা।
+@N_S N_T
+2=how বাদ দিয়ে if বসেছে; অর্থ বদলায়।
+3=প্রশ্নে that বসে না।
+4=how বাদ দিয়ে if বসেছে।
+#68
+came here থেকে had gone there; yesterday থেকে the previous day।
+@N_P N_T
+1=here থাকলে come চলে, তবে বই অনুযায়ী here থেকে there হয়।
+3=tense, জায়গা ও সময় কিছুই বদলায়নি।
+4=yesterday বদলায়নি।
+#69
+can থেকে could; I হয় he।
+@N_T N_P
+2=I বদলায়নি; can হয়ে গেছে will।
+3=I বদলায়নি।
+4=can বদলায়নি।
+#70
+হ্যাঁ/না প্রশ্নে if + subject + verb।
+@N_S
+1=if নেই; had subject-এর আগে।
+3=কথা Javed-কে নিয়ে, তাই he।
+4=that ও had দুটিই ভুল জায়গায়।
+#71
+have finished থেকে had finished; I হয় he।
+@N_T
+1=had been finishing আসে have been finishing থেকে।
+2=told-এর পরে object লাগে; tense-ও ভুল।
+4=said past-এর সঙ্গে has বসে না।
+5=I বদলায়নি।
+#72
+shall থেকে would (he-র সঙ্গে); I হয় he।
+@N_T N_P
+2=shall ও I বদলায়নি।
+3=will বদলায়নি।
+4=I বদলায়নি; বক্তা Amin।
+#73
+শ্রোতা me, তাই you হয় I; are থেকে was।
+@N_P N_T
+1=told-এর পরে me নেই; are বদলায়নি।
+2=am বদলায়নি।
+4=you শ্রোতা অনুযায়ী I হবে।

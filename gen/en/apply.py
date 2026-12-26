@@ -70,7 +70,7 @@ for a in sys.argv[1:]:
             if t not in('Synonym','Antonym') or len(c)!=1:print('নেই',a,n,c);continue
             A[n]=c[0]
         if isinstance(A[n],str):T[key(q)]=auto(n,t,q,A[n]);continue
-        f,bs,ph,o=A[n];O={n1(k):v for k,v in o.items()};assert set(O)<={n1(x) for i,x in enumerate(q[1]) if i!=q[2]},(a,n,set(O)-{n1(x) for x in q[1]})
+        f,bs,ph,o=A[n];tx={n1(x) for x in q[1]};o={(n1(q[1][int(k)-1]) if re.fullmatch('[1-5]',k) and k not in tx else k):v for k,v in o.items()};O={n1(k):v for k,v in o.items()};assert set(O)<={n1(x) for i,x in enumerate(q[1]) if i!=q[2]},(a,n,set(O)-{n1(x) for x in q[1]})
         W={}
         for i,x in enumerate(q[1]):
             if i==q[2]:continue

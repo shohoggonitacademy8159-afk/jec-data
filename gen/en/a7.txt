@@ -1,0 +1,513 @@
+#0
+ফেরার সময় ঘুম চলছিল, তাই past continuous।
+@T_2
+2=slept মানে ফেরার পর ঘুমাল; একসঙ্গে চলা বোঝায় না।
+3=has been sleeping present; returned past।
+4=sleeps present।
+#1
+yesterday থাকলে past indefinite।
+@T_CH
+1=নির্দিষ্ট অতীত সময়ের সঙ্গে present perfect বসে না।
+2=had come বসে দুই অতীত কাজের আগেরটিতে।
+3=have She-এর সঙ্গে বসে না।
+#2
+before মানে আগে কখনো দেখা; অর্থ: তুমি কি নিশ্চিত, খুনিকে আগে দেখেছিলে?
+@T_2
+1=will have ভবিষ্যৎ।
+3=would have কল্পনা।
+4=must have অনুমান; নিজের কথায় মানায় না।
+#3
+have passed + since + past indefinite।
+@T_2
+1=since-এর পরে had died নয়, died।
+3=গঠন উল্টো হয়েছে।
+4=dies present; মৃত্যু অতীত।
+#4
+see ইন্দ্রিয়ের verb, continuous হয় না।
+@T_STAT
+2=am seeing পাখি দেখা অর্থে ভুল; সাক্ষাৎ অর্থে চলে।
+3=yesterday থাকলে saw।
+4=have-এর পরে V3 seen।
+#5
+yet থাকায় present perfect; have (খাওয়া)-র V3 had।
+@T_CH
+1=yet-এর সঙ্গে Do বসে না।
+2=had বাদ গেছে।
+4=yet-এর সঙ্গে ব্রিটিশ ইংরেজিতে present perfect।
+#6
+since 2018 থেকে এখনো চলছে, তাই has been + V-ing।
+@T_CH
+1=since-এর সঙ্গে present indefinite বসে না।
+2=lived শেষ হওয়া কাজ।
+3=was lived ভুল গঠন।
+#7
+decided past, তাই সূর্যও was shining; অর্থ: রোদ ছিল বলে বের হওয়ার সিদ্ধান্ত নিলাম।
+@T_2
+1=shines present, decided past; মেলে না।
+2=sun একবচন, shine ভুল।
+4=As ও so একসঙ্গে বসে না।
+#8
+It was the first time + past perfect।
+@T_2
+2=It is the first time হলে have been।
+3=were এ গঠনে বসে না।
+4=visited-এর পরে to বসে না।
+#9
+By the time + past, তার আগের কাজ past perfect।
+@T_2
+1=has submerged present perfect।
+2=was submerging চলমান; পুরো ডুবে গিয়েছিল।
+3=submerges present।
+#10
+হাঁপানোর কারণ একটু আগে চলা কাজ, তাই present perfect continuous।
+@T_CH
+1=কাজের ফল নয়, চলার কথা বলা; continuous মানায়।
+2=এখন দৌড়াচ্ছে না।
+4=এখনকার অবস্থার সঙ্গে যোগ বোঝায় না।
+#11
+জন্ম অতীত ঘটনা ও passive: was born।
+@T_VB
+2=has born ভুল; been নেই।
+3=নির্দিষ্ট সাল থাকলে present perfect বসে না।
+4=borne মানে বহন করা।
+#12
+have been + V-ing + since।
+@T_CH
+1=গঠন have + V3।
+2=গঠন had + V3।
+3=গঠন am/is/are + V-ing।
+#13
+পড়া চলছিল, এর মধ্যে আলো গেল; while-এর পরে past continuous।
+@T_2
+1=read ঘটনার একসঙ্গে চলা বোঝায় না।
+2=had read মানে পড়া শেষ হয়েছিল।
+4=had been reading-এর সঙ্গে when ও সময় লাগে।
+#14
+will be + V-ing।
+@T_CH
+1=past indefinite।
+2=present continuous।
+4=future indefinite।
+#15
+for two days থেকে এখনো চলছে।
+@T_CH
+1=for বা since থাকলে is raining বসে না।
+2=rained মানে থেমে গেছে; অর্থ আলাদা।
+4=was raining এখনকার কথা নয়।
+#16
+By + ভবিষ্যৎ সময়: will have + V3।
+@T_CH
+1=By next year-এর সঙ্গে present বসে না।
+2=past; সময় ভবিষ্যৎ।
+4=এখন শেষ হয়েছে বোঝায়।
+#17
+স্কুল শেষ আগে, পড়া শুরু পরে; আগেরটি past perfect।
+@T_2
+2=after থাকলে finished-ও চলে, তবে নিয়মে had finished।
+3=would finish অতীতের ভবিষ্যৎ।
+4=would have কল্পনা।
+#18
+শর্ত এখনকার; If + present, may + V1।
+@T_WISH
+2=were হলে might লাগত।
+3=have been-এর দরকার নেই; এখনকার অবস্থা।
+4=had been অতীতের অসম্ভব শর্ত।
+#19
+since থাকায় perfect; know continuous হয় না।
+@T_STAT
+1=since-এর সঙ্গে present indefinite বসে না।
+3=know-এর continuous হয় না।
+4=knew মানে এখন আর চিনি না।
+#20
+It is high time + subject + V2; অর্থ: এখনই তার আচরণ বদলানো উচিত।
+@T_WISH
+1=subject থাকলে V1 বসে না; to change হতো।
+2=has changed এ গঠনে বসে না।
+4=did change জোর দেওয়া রূপ; এখানে নয়।
+#21
+looked past, গড়াগড়ি তার আগে; as if + had + V3।
+@T_WISH
+1=rolled একই সময়ের কথা বোঝায়।
+2=as if-এর পরে has rolled বসে না।
+4=is rolling present।
+#22
+চিরন্তন সত্য, তাই present indefinite।
+@N_T
+2=said past হলেও চিরন্তন সত্য বদলায় না।
+3=has moved একবারের কাজ।
+4=will be moving ভবিষ্যৎ।
+#23
+How long + have you been + V-ing: কত দিন ধরে শিখছ?
+@T_CH
+1=সময়ের দৈর্ঘ্যে present indefinite বসে না।
+3=How long-এর সঙ্গে এখন পর্যন্ত বোঝাতে perfect লাগে।
+4=প্রশ্নে do বা have নেই।
+#24
+Look ও now চলমান কাজ বোঝায়।
+@T_CH
+2=writes অভ্যাস।
+3=wrote past।
+4=had written past perfect।
+5=has written শেষ হওয়া কাজ।
+#25
+অভ্যাস; V1 + s।
+@T_CH
+1=present perfect।
+2=past indefinite।
+4=present continuous।
+#26
+আগে ঠিক করা ভবিষ্যৎ কাজ; are going।
+@T_CH
+1=went past।
+2=gone একা বসে না; have লাগে।
+3=had gone past perfect।
+#27
+had been + V-ing + when + V2।
+@T_2
+1=come V1; friend একবচন।
+3=has come present perfect।
+4=comes present।
+#28
+ট্রেন ছাড়া আগে, পৌঁছানো পরে।
+@T_2
+1=leaves present।
+2=has left present perfect; reached past।
+4=before থাকলে left-ও শোনা যায়, নিয়মে had left।
+#29
+By next year + for ten years: will have + V3।
+@T_CH
+1=works present।
+2=will work মোট দশ বছর পূর্ণ হওয়া বোঝায় না।
+4=working একা বসে না।
+#30
+গুঁড়ি গুঁড়ি বৃষ্টি drizzle; সকাল থেকে, তাই has been + V-ing + since।
+@T_CH SIN
+1=since লাগবে, from নয়; tense-ও ভুল।
+2=seen বানান ভুল; since-ও নেই।
+4=since থাকলে is drizzling বসে না।
+#31
+with-এর আগের subject Masum একবচন; daily অভ্যাস।
+@A_FAR
+2=children গোনা হয় না।
+3=went past; daily অভ্যাসে present।
+4=will go ভবিষ্যৎ।
+#32
+More than one + একবচন noun + একবচন verb; yesterday past।
+@A_ONE
+1=is present।
+2=are বহুবচন ও present।
+4=অর্থে বহু হলেও গঠনে একবচন।
+#33
+All এখানে সব জিনিস মিলিয়ে, একবচন; প্রবাদ: চকচক করলেই সোনা হয় না।
+@A_ONE
+1=All মানে মানুষ হলে are: All are happy।
+2=were past ও বহুবচন।
+4=have not gold অর্থহীন।
+#34
+of-এর পরে work uncountable, তাই একবচন।
+@A_FR
+1=have been বসে of the boys হলে।
+2=had finished active; কাজ নিজে শেষ করে না।
+4=were বহুবচন।
+#35
+insisted that + subject + V1।
+@A_SUB
+1=subjunctive-এ has বসে না।
+3=s বসে না, subject একবচন হলেও।
+4=will বসে না।
+#36
+A number of বহুবচন, the number of একবচন; সময় past।
+@A_PL A_ONE
+2=দুই জায়গায় উল্টো।
+3=has, have-এর পরে absent বসে না।
+4=দুটিই উল্টো।
+#37
+All of it একবচন, verb depends।
+@A_ONE T_STAT
+1=depend-এ s নেই।
+2=it একবচন; depend continuous হয় না।
+4=are depended ভুল।
+#38
+Neither of + বহুবচন noun + একবচন verb।
+@A_ONE
+1=boys দেখে are বসানো ভুল।
+2=were বহুবচন।
+4=be একা মূল verb হয় না।
+#39
+nor-এর পরে chairperson একবচন, তাই is।
+@A_NEAR
+1=were বহুবচন।
+2=members দূরের subject।
+3=have been বহুবচন।
+#40
+মূল subject A bouquet একবচন; along with গোনা হয় না; yesterday past।
+@A_FAR A_ONE
+2=orchids বা plants subject নয়।
+3=yesterday থাকলে have been বসে না।
+4=are present।
+#41
+Slow and steady এক ভাব, একবচন; প্রবাদ, তাই present।
+@A_ONE
+1=has won প্রবাদের tense নয়।
+2=win বহুবচন।
+3=won past।
+#42
+All এখানে একবচন।
+@A_ONE
+2=make-এর সঙ্গে not gold বসে না।
+3=look বহুবচন; do not লাগত।
+4=are বহুবচন।
+#43
+Each একবচন; passive has been।
+@A_ONE V_T
+1=scripts subject নয়।
+2=have বহুবচন।
+4=are বহুবচন।
+#44
+One subject, একবচন; has + V3।
+@A_ONE
+1=would-এর পরে V1।
+2=will-এর পরে V1।
+3=have বহুবচন।
+#45
+always অভ্যাস, subject একবচন, তাই speaks।
+@T_CH
+1=একবচনে s লাগে।
+3=spoken একা বসে না।
+4=is speak ভুল গঠন।
+#46
+Each একবচন।
+@A_ONE
+2=players subject নয়।
+3=were বহুবচন।
+4=have fit অর্থহীন।
+#47
+বইয়ের নাম একবচন; Gulliver একজন, তাই 's।
+@A_ONE
+1=Travels দেখে are বসানো ভুল।
+2=Gullivers' মানে বহু Gulliver।
+4=Travel-এর পরে apostrophe বাড়তি।
+#48
+One of + বহুবচন noun + একবচন verb।
+@A_ONE
+1=verb is হবে।
+2=noun ও verb দুটিই ভুল।
+3=sisters হবে।
+#49
+who-র আগে I, তাই am; অর্থ: দোষ আমারই।
+@A_FR
+1=is বসে he, she-এর সঙ্গে।
+2=are বসে you, they-এর সঙ্গে।
+4=were past ও বহুবচন।
+#50
+nor-এর পরে Simi একবচন।
+@A_NEAR
+1=দুজন মিলে নয়, আলাদা করে ধরা হয়।
+3=were বহুবচন।
+4=had qualified for active; is qualified মানে যোগ্য।
+#51
+nor-এর পরে his friends বহুবচন; দোষী সাব্যস্ত হওয়া passive, তাই have been found।
+@A_NEAR V_T
+1=have found active; অর্থ তারা খুঁজে পেয়েছে।
+2=has একবচন।
+4=had found active।
+#52
+One of + বহুবচন films; won past।
+@A_ONE
+1=films হবে।
+3=films have-এ একবচন has ও won নেই।
+4=film একবচন।
+#53
+The number একবচন, তাই is increasing।
+@A_ONE
+1=schools subject নয়।
+3=is increases ভুল গঠন।
+4=are increase ভুল গঠন।
+#54
+মূল subject The quality একবচন।
+@A_ONE
+1=oranges subject নয়।
+3=have not good অর্থহীন।
+4=were বহুবচন।
+#55
+টাকার মোট পরিমাণ একবচন।
+@A_ONE
+2=Fifty দেখে are বসানো ভুল; নোট গুনলে are।
+3=were বহুবচন।
+4=have enough হলেও subject একবচন ও অর্থ আলাদা।
+#56
+মতভেদ বোঝাচ্ছে, their-ও আছে, তাই সদস্যরা আলাদা।
+@A_PL
+1=has divided active; অর্থ আলাদা।
+2=একমত হলে is: The committee is unanimous।
+4=was একবচন।
+#57
+এক ভাব, একবচন।
+@A_ONE
+1=win বহুবচন।
+3=had won past perfect।
+4=won past; প্রবাদে present।
+#58
+The number একবচন, তাই has।
+@A_ONE
+1=are বহুবচন।
+2=were বহুবচন; increase এখানে active।
+3=have বহুবচন।
+#59
+The report একবচন; along with গোনা হয় না; yesterday past।
+@A_FAR
+1=have বহুবচন।
+2=are বহুবচন ও present।
+4=being একা মূল verb হয় না।
+#60
+He একবচন, তাই doesn't + V1।
+@A_ONE
+1=don't বসে I, you, we, they-এর সঙ্গে।
+3=do ছাড়া শুধু not বসে না।
+4=is not like মানে কফির মতো নয়।
+#61
+applications ও criteria দুটিই বহুবচন; একবচন criterion।
+@A_PL
+1=applications বহুবচন, is ভুল।
+2=criteria বহুবচন, is ভুল।
+3=দুটিই ভুল।
+#62
+their individual opinions-এ মতভেদ, তাই বহুবচন।
+@A_PL
+1=একসঙ্গে সিদ্ধান্ত নিলে is: The board has decided।
+2=was একবচন।
+4=has been একবচন।
+#63
+the + adjective = ধনীরা, বহুবচন।
+@A_PL COM
+1=the বাদ; Rich একা subject হয় না।
+2=is একবচন।
+3=is একবচন; অর্থও উল্টো।
+#64
+The rich = ধনী মানুষেরা, are।
+@A_PL COM
+1=the বাদ গেছে।
+2=is একবচন।
+3=is একবচন; always-এর জায়গাও ভুল।
+#65
+nor-এর পরে stars বহুবচন; last night past।
+@A_NEAR
+1=was moon-এর সঙ্গে মেলে, কাছের stars-এর সঙ্গে নয়।
+3=had been-এর দরকার নেই; একটিই সময়।
+4=are present।
+#66
+Each … and each একবচন।
+@A_ONE
+1=have ভুল; pens-ও বহুবচন।
+2=have ভুল।
+4=has had মানে অনেক দিন ছিল; অর্থ বদলায়।
+#67
+or-এর পরে his friends বহুবচন; done-এর আগে have।
+@A_NEAR
+1=has He-এর সঙ্গে মেলে, দূরের subject।
+2=are done passive; it object বসত না।
+3=is একবচন ও passive।
+#68
+surface একবচন; passive is covered; শুদ্ধ রূপ Three-fourths।
+@A_FR V_T
+1=are বহুবচন।
+2=covered একা active past।
+4=has covered active।
+#69
+One একবচন; yesterday past।
+@A_ONE
+1=were বহুবচন।
+2=is present।
+4=boys হবে।
+#70
+The number একবচন।
+@A_ONE
+1=have বহুবচন।
+2=have বহুবচন; passive-ও দরকার নেই।
+3=is increased ভুল; is increasing হয়।
+#71
+কাছের subject accountants বহুবচন; নিয়মে neither-এর সঙ্গে nor বসে, or নয়।
+@A_NEAR
+1=was একবচন।
+2=is একবচন।
+3=has been একবচন।
+4=has aware অর্থহীন।
+#72
+Each of + বহুবচন + has; pronoun his।
+@A_ONE
+1=Each-এর ঠিক পরে একবচন: Each officer।
+2=have বহুবচন।
+3=have বহুবচন।
+4=officers হবে; have-ও ভুল।
+#73
+Each একবচন।
+@A_ONE
+1=boys subject নয়।
+3=were বহুবচন।
+4=have present অর্থহীন।
+#74
+news দেখতে বহুবচন, আসলে একবচন ও uncountable।
+@A_ONE P_NUM
+1=were বহুবচন।
+2=are বহুবচন।
+4=be একা মূল verb হয় না।
+#75
+students বহুবচন; always অভ্যাস, তাই V1।
+@T_CH
+1=working একা বসে না।
+2=works একবচনে।
+4=has একবচনে।
+#76
+A collection একবচন; is being + V3।
+@A_ONE A_FAR
+1=The coach একবচন, was হবে।
+2=nor-এর পরে principal একবচন, is হবে।
+4=Every student একবচন, has হবে।
+#77
+Each একবচন।
+@A_ONE
+1=students subject নয়।
+2=were বহুবচন।
+4=have been বহুবচন।
+#78
+could have worked অতীতের অসম্ভব শর্ত, তাই If + had + V3।
+@T_WISH
+1=have বসে না; কল্পনায় had।
+3=if অংশে might বসে না।
+4=if অংশে would বসে না।
+#79
+শোয়া অর্থে lie-lay-lain; yesterday, তাই lay।
+@T_VB
+1=lies present।
+2=lied মানে মিথ্যা বলেছিল।
+3=layed ভুল বানান; রাখা অর্থে laid।
+#80
+be used to = অভ্যস্ত; to preposition, তাই V-ing।
+@T_VB GER
+1=was না থাকলে used to help হতো।
+3=to-এর পরে V2 বসে না।
+4=to দুবার হয়ে যায়।
+#81
+It is high time + subject + V2।
+@T_WISH
+1=should এ গঠনে প্রচলিত নয়।
+3=had changed অতীতের কথা।
+4=subject থাকলে V1 বসে না।
+#82
+অবাস্তব কল্পনায় সব subject-এর সঙ্গে were; পরে would + V1।
+@T_WISH
+1=had been হলে would have understood।
+2=is বাস্তব শর্ত; সঙ্গে will বসত।
+3=was কথ্য রূপ; ব্যাকরণে were।
+#83
+বহন করা অর্থে borne; জীবাণু মাছি দিয়ে ছড়ায়।
+@T_VB V_T
+1=born মানে জন্মানো।
+3=have borne active; by-এর সঙ্গে passive লাগে।
+4=born জন্ম অর্থে।
+#84
+suggest (that) + subject + V1; stop + V-ing = ছেড়ে দেওয়া।
+@A_SUB GER
+1=stop to smoke মানে সিগারেট খেতে থামা; উল্টো অর্থ।
+2=stopped to smoking ভুল গঠন।
+4=subjunctive-এ V1, stopped নয়।

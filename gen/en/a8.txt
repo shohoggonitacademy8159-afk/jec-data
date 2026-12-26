@@ -1,0 +1,565 @@
+#0
+stories-এর আগে বসে কী ধরনের গল্প তা বলে; noun এখানে adjective-এর কাজ করছে।
+@POS
+1=একা থাকলে noun: I saw a ghost।
+2=verb বা adjective-কে বিশেষিত করছে না।
+4=কোনো কাজ বোঝায় না।
+#1
+অর্থ বহু রচনা বা সন্তানের জনক; a prolific writer; শেষে -ic adjective-এর চিহ্ন।
+@POS
+1=noun রূপ prolificacy।
+2=pronoun হলো he, it, who।
+4=preposition হলো in, on, at।
+#2
+gerund (leaving)-এর আগে possessive adjective বসে।
+@PRON GER
+1=he subject-এর রূপ; preposition-এর পরে বসে না।
+2=him কথ্য ভাষায় চলে; ব্যাকরণে his।
+4=himself-এর এখানে কোনো কাজ নেই।
+#3
+the up-এ up noun; on the up মানে উন্নতির দিকে।
+@POS2
+1=Time is up-এ adjective বা adverb: শেষ।
+2=up the stairs-এ preposition।
+3=Pick up-এ adverb, phrasal verb-এর অংশ।
+#4
+পরে noun (the books); অর্থ সহ; একই রকম excluding, regarding, concerning।
+@POS PART
+2=verb include-এর V-ing, তবে এখানে কর্তা নেই।
+3=conjunction clause জোড়ে; এখানে clause নেই।
+4=gerund noun-এর কাজ করে; এখানে তা নয়।
+#5
+পরে noun Friday; অর্থ ছাড়া।
+@POS EXC
+1=কোনো noun-এর গুণ বলে না।
+2=নাম নয়; noun রূপ exception।
+4=কোনো noun-এর বদলে বসেনি।
+#6
+বিশ্বাস; বহুবচন beliefs, ves হয় না।
+@NFORM
+1=verb: বিশ্বাস করা।
+3=adjective: বিশ্বাসযোগ্য।
+4=adverb।
+#7
+পাশে; পরে pronoun me। besides মানে এ ছাড়াও।
+@POS EXC
+1=নাম নয়।
+2=adverb হলে পরে object থাকে না।
+4=clause জোড়েনি।
+#8
+সাহস; His-এর পরে ও verb inspired-এর subject।
+@POS NFORM
+2=verb brave: সাহসে মোকাবিলা করা।
+3=adjective brave: সাহসী।
+4=adverb bravely।
+#9
+প্রাণবন্ত; debate noun-এর গুণ বলে।
+@LYADJ POS
+1=-ly দেখে adverb ভাবা ভুল।
+2=noun রূপ life বা liveliness।
+4=clause জোড়ে না।
+#10
+লাগোয়া; -ous adjective-এর চিহ্ন; contiguous to।
+@POS
+1=noun রূপ contiguity।
+3=কোনো কাজ বোঝায় না।
+4=adverb রূপ contiguously।
+#11
+man noun-এর গুণ বলে।
+@POS
+1=noun রূপ richness বা riches।
+3=কোনো noun-এর বদলে বসেনি।
+4=adverb রূপ richly।
+#12
+noun: চোখ; verb: তাকিয়ে দেখা, He eyed me with suspicion।
+@POS2
+1=শুধু noun নয়, verb হিসেবেও চলে।
+2=শুধু verb নয়; মূল অর্থ চোখ।
+3=adjective রূপ ocular।
+#13
+সংক্ষিপ্ততা; Brevity is the soul of wit, Hamlet-এর উক্তি।
+@NFORM
+1=adverb: সংক্ষেপে।
+3=এমন শব্দ নেই।
+4=briefing মানে তথ্য জানানোর সভা; আলাদা noun।
+#14
+গল্প; আগে article a। উচ্চারণ এক: tail (লেজ)।
+@POS HOMO
+1=বলা অর্থে verb tell।
+2=verb-কে বিশেষিত করে না।
+3=noun-এর আগে বসে গুণ বলছে না।
+#15
+কীভাবে দৌড়ায় তা বলে; fast-এর adverb-ও fast, fastly নয়।
+@POS2 LYADJ
+1=noun হলে উপবাস: a day's fast।
+2=pronoun নয়।
+3=adjective হলে noun-এর আগে: a fast runner।
+#16
+দুর্যোগ; adjective disastrous।
+@POS
+1=adjective: ব্যাপক।
+3=adjective, superlative: সবচেয়ে মারাত্মক।
+4=সঠিক উত্তর অপশনে আছে।
+#17
+কুখ্যাতভাবে; notorious + ly।
+@POS
+2=noun রূপ notoriety।
+3=adjective রূপ notorious।
+4=gerund V-ing দিয়ে হয়।
+#18
+open (adjective)-কে বিশেষিত করে; অর্থ পুরোপুরি খোলা।
+@POS2
+1=noun-এর গুণ বললে adjective: a wide door।
+3=পরে object নেই।
+4=সঠিক উত্তর অপশনে আছে।
+#19
+কখন আসবে তা বলে, will come-কে বিশেষিত করে।
+@POS
+1=noun-এর গুণ বলে না।
+3=কাজ will come।
+4=noun হলে subject হতো: Tomorrow is Friday।
+#20
+money noun-এর পরিমাণ বলে।
+@POS
+2=verb বা adjective-এর আগে হলে adverb: much better।
+3=noun হলে একা বসে: Much has been done।
+4=পরে object নেওয়ার সম্পর্ক বোঝায় না।
+#21
+my right = আমার ডান পাশ; possessive my-এর পরে noun বসে।
+@POS2
+1=the right person-এ adjective: উপযুক্ত।
+3=right on time-এ adverb: ঠিক।
+4=can right-এ verb: শোধরানো।
+#22
+to-এর পরে V1; অর্থ উন্নত করা: শ্রমিকদের অবস্থার উন্নতি করো।
+@POS2
+1=adjective হলে noun-এর আগে: a better life।
+2=adverb হলে verb-এর পরে: works better।
+3=noun হলে বহুবচন betters: গুরুজন।
+#23
+from-এর পরে noun; অর্থ: আরবি ডান দিক থেকে পড়া হয়।
+@POS2
+1=right decision-এ adjective।
+2=guessed right-এ adverb।
+4=cannot right-এ verb।
+#24
+ইচ্ছা; আগে article a। প্রবাদ: ইচ্ছা থাকলে উপায় হয়।
+@POS PROV
+2=verb হলে পরে V1 থাকে: I will go।
+3=noun-এর গুণ বলে না।
+4=verb-কে বিশেষিত করে না।
+#25
+noun-কে বিশেষিত করে adjective।
+@POS
+1=very good: adverb adjective-কে বিশেষিত করে।
+2=runs fast: adverb verb-কে বিশেষিত করে।
+3=very slowly: adverb আরেক adverb-কে বিশেষিত করে।
+#26
+noun বা pronoun-এর দোষ, গুণ, সংখ্যা, পরিমাণ বলে।
+@POS
+1=এটি verb-এর কাজ।
+3=এটি conjunction-এর কাজ।
+4=এটি interjection-এর কাজ: Alas!
+#27
+hereditary = বংশগত; is-এর পরে বসে Depression-এর গুণ বলে।
+@POS
+1=noun রূপ heredity।
+2=adverb এখানে often।
+4=verb এখানে is; মূল verb রূপ inherit।
+#28
+disagreeable = অপ্রীতিকর; man-এর গুণ বলে।
+@POS
+1=noun রূপ disagreement।
+2=verb রূপ disagree।
+4=adverb এখানে rather।
+#29
+went-কে বিশেষিত করে; পরে object নেই।
+@POS POS2
+1=object থাকলে preposition: went down the hill।
+3=noun হলে ups and downs।
+4=clause জোড়েনি।
+#30
+জমা দেওয়া; noun submission।
+@POS
+2=adverb: সাবধানে।
+3=noun; verb publish।
+4=noun; verb postpone।
+#31
+travels verb-কে বিশেষিত করে; শব্দ বাতাসের চেয়ে পানিতে চার গুণের বেশি দ্রুত চলে।
+@POS2
+1=to better-এ verb: উন্নত করা।
+2=is better-এ adjective: সুস্থ।
+3=your betters-এ noun: গুরুজন।
+#32
+দুই clause জোড়ে ও আগের noun-এর বদলে বসে।
+@PRON
+1=this, that, these, those: দেখিয়ে দেয়।
+3=some, any, none: অনির্দিষ্ট।
+4=myself, himself: নিজে।
+#33
+stone-এর গুণ বলে; participle এখানে adjective-এর কাজ করে।
+@POS PROV
+1=gerund noun-এর কাজ করে: Swimming is good।
+3=গঠনে present participle, তবে প্রশ্নে কাজ চাওয়া হয়েছে: adjective।
+4=verb-কে বিশেষিত করে না।
+#34
+পানি দেওয়া; subject I-এর কাজ।
+@POS2
+1=noun হলে: Water is life।
+3=কোনো noun-এর বদলে বসেনি।
+4=কাজের ধরন বলে না।
+#35
+গভীর; sleep noun-এর গুণ বলে। sleep এখানে cognate object।
+@POS
+1=adverb হলে: sound asleep।
+3=noun হলে শব্দ: a loud sound।
+4=কোনো noun-এর বদলে বসেনি।
+#36
+কারণ; দুই clause জোড়ে।
+@POS BEC
+1=adjective: সুন্দর।
+3=adverb: দ্রুত।
+4=verb: দৌড়ানো।
+#37
+গবাদিপশুর দল ও সেনাদল; দুটিই দল বোঝায়।
+@NKIND
+1=দুটিই abstract।
+3=Team collective, Steel material।
+4=দুটিই material।
+#38
+হাম রোগ; রূপে সব সময় s, তবু verb একবচন।
+@P_NUM
+2=একবচন horse।
+3=একবচন man।
+4=শুদ্ধ brethren; একবচন brother।
+#39
+his-এর পরে; অর্থ চেহারা বা চাহনি।
+@POS2
+2=verb হলে: Look at me।
+3=noun-এর গুণ বলে না।
+4=verb-কে বিশেষিত করে না।
+#40
+সৌন্দর্য; Keats: Beauty is truth।
+@NFORM
+1=verb: সুন্দর করা।
+2=এমন শব্দ নেই।
+4=adverb: সুন্দরভাবে।
+#41
+গরু-মহিষের দল; verb বহুবচন: Cattle are grazing।
+@NKIND
+1=নির্দিষ্ট নাম নয়।
+2=একটি প্রাণী বোঝালে cow common noun।
+3=জিনিস তৈরির উপাদান নয়।
+#42
+বীরত্ব; মনের গুণ।
+@NFORM
+2=adjective: বীরত্বপূর্ণ।
+3=স্ত্রীবাচক: নায়িকা।
+4=adjective: বীরের মতো।
+#43
+কুদৃষ্টি; adjective + noun মিলে compound noun।
+@POS PLU2
+2=adjective রূপ evil-eyed।
+3=verb-কে বিশেষিত করে না।
+4=সঠিক উত্তর অপশনে আছে।
+#44
+দারিদ্র্য; মোট তিন রূপ: poor (adj), poorly (adv), poverty (noun)।
+@NFORM
+1=এমন শব্দ নেই।
+2=এমন শব্দ নেই।
+4=adverb: খারাপভাবে।
+#45
+খেলোয়াড়দের দল।
+@NKIND GROUP
+1=proper noun; মাসের নাম।
+3=common noun।
+4=common noun: খাম।
+#46
+মানুষ; common noun।
+@POS
+1=adjective: বড়।
+3=adjective: খারাপ।
+4=pronoun: আমাকে।
+#47
+যন্ত্রণাদাতা; -or ব্যক্তি বোঝায়: actor, inventor।
+@POS NFORM
+1=verb-কে বিশেষিত করে না।
+3=কোনো noun-এর বদলে বসে না।
+4=verb রূপ torment।
+#48
+শৃঙ্খলা; ধরা বা ছোঁয়া যায় না।
+@NKIND
+2=common হলো student, teacher।
+3=collective হলো class, team।
+4=proper হলো Dhaka, Rahim।
+#49
+one of the + বহুবচন noun; honest-এর পরে men।
+@A_ONE P_IRR
+1=man একবচন।
+2=mans ভুল বহুবচন।
+4=men নিজেই বহুবচন।
+#50
+বাদুড়ের দল; পিঁপড়ার দলও colony।
+@GROUP
+1=pack: নেকড়ে, কুকুর, তাস।
+2=gang: চোর, ডাকাত, শ্রমিক।
+3=flock: ভেড়া, পাখি।
+#51
+আসবাব; uncountable, s বসে না।
+@UNC P_NUM
+1=furnishers: আসবাব সরবরাহকারীরা।
+3=furnisher: সরবরাহকারী একজন।
+4=furnitures ভুল।
+#52
+সৌন্দর্য; গুণের নাম।
+@NKIND
+1=common হলো girl, flower।
+2=proper হলো Rahima।
+3=collective হলো team।
+#53
+শিশু; সব শিশুর সাধারণ নাম।
+@NKIND
+1=নির্দিষ্ট একজনের নাম নয়।
+3=উপাদান নয়।
+4=দল নয়।
+#54
+খাসির মাংস; পশুটি sheep, মাংস mutton।
+@NKIND
+1=পশুর নাম sheep common noun।
+2=ভেড়ার দল flock collective।
+3=নির্দিষ্ট নাম নয়।
+#55
+বাঁশি; common noun।
+@POS
+1=adjective: নিঃশব্দ, বোবা।
+3=adjective: মিষ্টি দেখতে।
+4=adjective: তীব্র।
+#56
+সোনা; যা দিয়ে গয়না তৈরি হয়। adjective golden।
+@NKIND
+1=গয়না (ornament) common noun।
+2=ধরা যায়, তাই abstract নয়।
+4=নির্দিষ্ট নাম নয়।
+#57
+ছাত্রদের দল।
+@NKIND GROUP
+1=নির্দিষ্ট নাম নয়।
+3=গুণ বা অবস্থা নয়।
+4=সঠিক উত্তর অপশনে আছে।
+#58
+সুখ; adjective happy + ness।
+@NKIND NFORM
+1=collective: দল।
+3=common: বই।
+4=material: পানি।
+#59
+পদার্থবিজ্ঞান; ics থাকলেও একবচন।
+@P_NUM
+1=roof-এর বহুবচন।
+2=bush-এর বহুবচন।
+3=box-এর বহুবচন।
+#60
+হরিণ; একবচন ও বহুবচন একই।
+@P_NUM PLU2
+1=deers প্রচলিত নয়।
+2=ভুল রূপ।
+4=ভুল রূপ।
+#61
+বামন; dwarfs-ও শুদ্ধ, আধুনিক ইংরেজিতে বেশি চলে।
+@P_F
+2=অসম্পূর্ণ শব্দ।
+3=f বদলে ves হবে।
+4=ভুল বানান।
+#62
+সিন্দুক; বহুবচন safes।
+@P_F
+1=wives।
+3=wolves।
+4=leaves।
+#63
+মোড়; একটি বা একাধিক, দুটিতেই crossroads।
+@PLU2 P_LG
+1=প্রাক্তন ছাত্র; বহুবচন alumni।
+2=শেষ স্টেশন; বহুবচন termini।
+3=দণ্ডাকার ব্যাকটেরিয়া; বহুবচন bacilli।
+#64
+উপাত্ত; একবচন datum।
+@P_LG P_NUM
+1=একবচন; বহুবচন syllabi।
+2=একবচন।
+3=খেলার নাম; একবচন।
+#65
+দৃশ্য; uncountable, একটি বোঝাতে scene।
+@P_NUM
+1=shots: গুলি বা শট।
+3=forces: বাহিনী।
+4=lights: বাতি।
+#66
+রাজত্ব বা রাজপদ; -ship যোগে: friendship, leadership।
+@NFORM
+2=common noun: রাজা।
+3=অভিধানে বিরল; প্রচলিত রূপ kingship।
+4=adjective: রাজকীয়।
+#67
+কেন্দ্র; us থেকে i।
+@P_LG
+1=nucleuses অভিধানে থাকলেও পরীক্ষায় nuclei।
+2=এমন শব্দ নেই।
+4=nuclei নিজেই বহুবচন।
+#68
+পথচারী; মূল শব্দ passer-এ s বসে।
+@PLU2
+2=বানান ভুল, s-ও ভুল জায়গায়।
+3=দুই জায়গায় s বসে না।
+4=শেষে es বসে না।
+#69
+পাঠ্যসূচিগুলো; একবচন syllabus।
+@P_LG
+1=একবচন; বহুবচন curricula।
+2=একবচন; বহুবচন alumni।
+3=একবচন; বহুবচন nuclei।
+#70
+প্রাকৃতিক দৃশ্য; The scenery is beautiful।
+@P_NUM NKIND
+1=গবাদিপশু; সব সময় বহুবচন verb।
+3=অভিজাত শ্রেণি; বহুবচন verb।
+4=মানুষ; বহুবচন, একবচন person।
+#71
+হরিণ; one deer, two deer।
+@P_NUM PLU2
+2=horses।
+3=elephants।
+4=tigers।
+#72
+ব্যাসার্ধ; বহুবচন radii।
+@P_LG
+1=agendum-এর বহুবচন।
+2=oasis-এর বহুবচন।
+4=formula-র বহুবচন।
+#73
+ভেড়া; one sheep, two sheep।
+@P_NUM PLU2
+1=sheeps ভুল।
+2=ভুল রূপ।
+3=এমন শব্দ নেই।
+5=ভুল রূপ।
+#74
+সম্ভাব্যতা; feasibility study: সম্ভাব্যতা যাচাই।
+@NFORM
+1=adjective: বাস্তবায়নযোগ্য।
+3=এমন শব্দ নেই।
+4=adverb।
+#75
+অনুসারী বা সমর্থক; huge-এর পরে noun লাগে; অর্থ: বাংলাদেশে ক্রিকেটের বিশাল সমর্থকগোষ্ঠী।
+@POS PART
+1=phrase নয়।
+2=full out মানে পুরোদমে; এখানে noun দরকার।
+3=follow verb।
+#76
+bad বা ill-worse-worst।
+@DEG2
+1=good-better-best।
+3=far-farther-farthest।
+4=little-less-least।
+#77
+as + adjective + as; পরে subject-এর রূপ he (is)।
+@DEG LIKE
+2=his possessive; তুলনা মানুষে মানুষে।
+3=him কথ্য রূপ; ব্যাকরণে he।
+4=প্রথম as বাদ গেছে।
+#78
+রিমা নিজের চার বোনের দলে নেই, তাই all of her four sisters।
+@DEG3
+1=her four sisters-ও শোনা যায়; উত্তরমালায় all of স্পষ্ট করে বলা।
+3=শুদ্ধ রূপ any one of (আলাদা)।
+4=either দুজনের মধ্যে; এখানে চারজন।
+#79
+আগে the ও পরে in the village, তাই superlative।
+@DEG
+1=comparative; than বা of the two লাগত।
+2=positive; the good person-এ তুলনা নেই।
+4=positive; তুলনা বোঝায় না।
+#80
+of the two থাকলে the + comparative।
+@DEG
+1=positive; তুলনা নেই।
+3=superlative তিন বা বেশি হলে।
+4=the-এর পরে comparative লাগবে।
+#81
+than থাকায় comparative greater হবে; অর্থ: মানুষের চেয়ে মহৎ কিছু নেই।
+@DEG
+2=than ঠিক; তুলনা বোঝায়।
+3=nor-এর পরে anything ঠিক।
+4=more glorious ঠিক comparative।
+#82
+bad-worse-worst।
+@DEG2
+1=good-এর comparative।
+2=far-এর comparative।
+3=little-এর comparative।
+#83
+senior-এর আগে more ও পরে than বসে না, to বসে।
+@THAN DEG
+1=more বাড়তি।
+2=than বসে না।
+4=more ও than দুটিই ভুল।
+#84
+as high as = এত বেশি যে; অর্থ: সাইকেলের দাম দুই হাজার টাকা পর্যন্ত হতে পারে।
+@DEG
+2=so … as শুধু না-বাচক বাক্যে।
+3=as-এর জোড়া as, to নয়।
+4=as-এর জোড়া as, for নয়।
+#85
+না-বাচকে so … as; নীল তিমি পৃথিবীর সবচেয়ে বড় প্রাণী।
+@DEG DEG3
+1=than বসে comparative-এ: bigger than।
+2=from বসে different-এর পরে।
+3=but এখানে তুলনা বোঝায় না।
+#86
+than আছে, expensive বড় শব্দ, তাই more।
+@DEG
+1=much বসে comparative-এর আগে: much more expensive।
+3=high দাম (price)-এর সঙ্গে বসে।
+4=higher expensive দ্বৈত ও ভুল।
+#87
+একই ব্যক্তির দুই গুণের তুলনা, তাই more + positive।
+@DEG
+2=faster than বসে অন্য কারও সঙ্গে তুলনায়।
+3=more ও -er একসঙ্গে বসে না।
+4=less ও -er একসঙ্গে বসে না।
+#88
+little-less-least।
+@DEG2
+1=more little শুদ্ধ নয়।
+2=late আলাদা শব্দ: late-later-latest।
+3=less comparative।
+#89
+on earth থাকায় superlative; the লাগে; বাক্যাংশ the greatest show on earth।
+@DEG
+1=positive; the-ও নেই।
+2=comparative; than নেই।
+3=thrill noun বা verb।
+#90
+than আছে, তাই comparative; than-এর সঙ্গে শুদ্ধ রূপ older, উত্তরমালায় elder।
+@DEG2
+1=not old-এর সঙ্গে than বসে না।
+2=eldest superlative।
+4=oldest superlative।
+#91
+একই পরিবারের ভাইদের মধ্যে, the ও of আছে; শুদ্ধ রূপ of the brothers।
+@DEG2
+1=elder দুই ভাইয়ের মধ্যে।
+2=old positive।
+3=oldest পরিবারের বাইরে সবার ক্ষেত্রে।
+#92
+much-more-most; uncountable-এর সঙ্গে।
+@DEG2
+1=little-এর superlative।
+2=much বা many-র comparative।
+3=much বা many-র superlative।
+#93
+in Bangladesh ও the থাকায় superlative; the least expensive = সবচেয়ে সস্তা।
+@DEG DEG2
+1=less comparative; than লাগে।
+2=lesser মানে কম গুরুত্বের; noun-এর আগে।
+4=more comparative; than লাগে।

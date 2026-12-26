@@ -1,0 +1,139 @@
+%%V_T
+Tense অনুযায়ী passive:
+• Present: is/am/are + V3; continuous: is/are being + V3; perfect: has/have been + V3
+• Past: was/were + V3; continuous: was/were being + V3; perfect: had been + V3
+• Future: will be + V3; perfect: will have been + V3; Modal: must/can/may be + V3; ought to have been + V3
+• Perfect continuous-এর নিজস্ব passive নেই, তাই perfect দিয়ে করা হয়
+%%V_Q
+প্রশ্নবোধক বাক্যের passive:
+• Who থাকলে: By whom + be/have + object + V3: By whom was the cake baked?
+• What, How, When: একই শব্দ আগে, তারপর সাহায্যকারী verb, তারপর subject: How can this be done by you?
+• Do, Did থাকলে: Are, Was দিয়ে শুরু: Was football played by you?
+• সব ক্ষেত্রে সাহায্যকারী verb subject-এর আগে বসে
+%%V_IMP
+আদেশ ও অনুরোধের passive:
+• Let + object + be + V3: Let the door be opened
+• না-বাচক: Let not + object + be + V3; Never থাকলে: Let a lie never be told
+• Let us/her-সহ: Let a letter be written by us; Let a song be sung by her
+• আদেশের কর্তা you উহ্য থাকে, by you লেখা হয় না
+%%V_PREP
+by-এর বদলে অন্য preposition:
+• known to, surprised at, shocked at, pleased with, satisfied with, interested in, contained in, covered with, filled with, married to
+• Phrasal verb-এর preposition থেকে যায়: played on by her, laughed at by them, looked after by him
+%%V_2
+Object দুটি বা object complement থাকলে:
+• We called him a fool: him হয় He, a fool জায়গায় থাকে: He was called a fool by us
+• Active-এ see, hear, make, let + V1; passive-এ see, hear, make-এর পরে to: He was seen to play; let-এর পরে to নয়: He was let go
+• Reflexive object: He was hurt by himself, himself কখনো subject হয় না
+• Nobody, None থাকলে passive-এ not … by anybody
+%%N_T
+Indirect speech-এ tense বদল (reporting verb past হলে):
+• am/is/are থেকে was/were; V1 থেকে V2; have/has থেকে had; V2 থেকে had + V3; was/were থেকে had been
+• will থেকে would, shall থেকে should বা would, can থেকে could, may থেকে might; must প্রায়ই had to
+• বদলায় না: চিরন্তন সত্য, ঐতিহাসিক ঘটনা, আর said যখন says বা will say
+%%N_P
+Person ও সময় বদল:
+• 1st person বদলায় বক্তা অনুযায়ী, 2nd person শ্রোতা অনুযায়ী, 3rd person বদলায় না
+• now থেকে then; today থেকে that day; yesterday থেকে the previous day; tomorrow থেকে the next day; last week থেকে the previous week
+• here থেকে there; this থেকে that; ago থেকে before; come থেকে go (জায়গা বদলালে)
+%%N_S
+বাক্যের ধরন অনুযায়ী reporting verb:
+• বিবৃতি: said that, told + object + that; প্রশ্ন: asked + if/whether বা wh-শব্দ, তারপর subject + verb, শেষে প্রশ্নচিহ্ন নয়
+• আদেশ ও অনুরোধ: ordered, advised, requested, forbade + object + to + V1
+• Let: proposed that … should, বা requested that … might; ইচ্ছা ও দোয়া: wished বা prayed that … might; আবেগ: exclaimed with joy বা sorrow that
+%%T_CH
+Tense চেনার শব্দ:
+• Present indefinite: always, daily, every day; Present continuous: now, look, at this moment
+• Present perfect: just, already, yet, ever, never, since, for; Past indefinite: yesterday, ago, last year, in 1985
+• Present perfect continuous: have/has been + V-ing + since/for; Future perfect: by next year
+%%T_2
+দুই কাজের tense:
+• আগের কাজ past perfect, পরেরটি past indefinite: The train had left before we reached
+• চলতে থাকা কাজে হঠাৎ আরেকটি: was/were + V-ing … when/while + V2: The light went out while I was reading
+• অনেকক্ষণ চলার পর আরেকটি: had been + V-ing + when + V2
+• present perfect + since + past indefinite: Many years have passed since he died
+%%T_WISH
+অবাস্তব ও বিশেষ গঠন:
+• It is time, It is high time + subject + V2, বা + to + V1: It is high time we changed
+• as if, as though, I wish + past (এখনকার কথা) বা past perfect (আগের কথা)
+• If + past, would + V1; If + were: If he were a human being; If + had + V3, would have + V3
+%%T_STAT
+Continuous হয় না এমন verb:
+• জানা ও ভাবা: know, believe, understand, remember; অনুভূতি: love, hate, want; ইন্দ্রিয়: see, hear, smell; মালিকানা: have, own, belong
+• তাই: I have known him since 2020; have been knowing ভুল
+%%T_VB
+গুলিয়ে যাওয়া verb:
+• lie-lay-lain (শোয়া), lay-laid-laid (রাখা, ডিম পাড়া), lie-lied-lied (মিথ্যা বলা)
+• bear-bore-born (জন্ম: was born), bear-bore-borne (বহন: borne by flies)
+• used to + V1: আগে করত; be used to + V-ing: অভ্যস্ত; suggest + that + subject + V1
+%%A_ONE
+একবচন verb নেয়:
+• each, every, either, neither, everyone, nobody; one of + বহুবচন noun; more than one + একবচন noun
+• the number of; বই, দেশ ও রোগের নাম; দূরত্ব, সময় ও টাকার মোট পরিমাণ: Fifty taka is enough
+• দুটি শব্দে এক ভাব: Slow and steady wins; bread and butter is; All (জিনিস) + is: All that glitters is not gold
+• news, physics, mathematics; the quality of oranges: verb মূল noun quality অনুযায়ী
+%%A_PL
+বহুবচন verb নেয়:
+• a number of + বহুবচন noun; both, many, few; the + adjective: The rich are not always happy
+• criteria, data, people, cattle, police; মতভেদ বা আলাদা সদস্য বোঝালে committee, board, jury: are divided
+%%A_NEAR
+কাছের subject অনুযায়ী verb:
+• or, nor, either … or, neither … nor, not only … but also: পরের subject দেখে: Neither he nor his friends are
+%%A_FAR
+প্রথম subject অনুযায়ী verb:
+• with, along with, together with, as well as, in addition to, besides, accompanied by: এর পরের noun গোনা হয় না: The report, along with documents, was sent
+%%A_FR
+ভগ্নাংশ ও who:
+• Three-fourths, half, most, some, all + of + noun: noun দেখে verb: of the work is, of the boys are
+• who, which, that-এর verb তার আগের noun বা pronoun অনুযায়ী: It is I who am to blame
+%%A_SUB
+that-এর পরে V1 (subjunctive):
+• insist, suggest, demand, recommend, propose, order + that + subject + V1: insisted that the CEO submit
+• It is essential, necessary, important that + subject + V1; না-বাচক: that he not go
+%%POS
+Parts of speech চেনার উপায়:
+• Noun: নাম; article, adjective বা preposition-এর পরে বসে; শেষে -tion, -ness, -ity, -ment, -ty
+• Adjective: noun-এর আগে বা be verb-এর পরে; শেষে -ous, -ful, -ive, -able, -ary; Verb: কাজ
+• Adverb: verb, adjective বা অন্য adverb-কে বিশেষিত করে; কীভাবে, কখন, কোথায়; বেশির ভাগের শেষে -ly
+• Preposition: পরে noun বা pronoun; Conjunction: দুই শব্দ বা clause জোড়ে; Interjection: আবেগ
+%%POS2
+এক শব্দের একাধিক রূপ:
+• right: adjective (the right man), adverb (right on time), noun (on my right), verb (right a wrong)
+• better: adjective (a better pen), adverb (travels better), verb (better the lot), noun (your betters)
+• fast: adjective (a fast car), adverb (runs fast), verb ও noun (উপবাস); well, round, up, down, water, eye-ও একাধিক
+%%LYADJ
+-ly থাকলেও adjective:
+• lively, lovely, friendly, lonely, ugly, silly, cowardly, costly, elderly, manly, womanly
+• adverb ও adjective দুটিই: daily, weekly, early, fast, hard, late; hardly মানে প্রায় না, lately মানে সম্প্রতি
+%%NFORM
+Noun বানানো:
+• believe ও belief, brief ও brevity, poor ও poverty, brave ও bravery, beautiful ও beauty, feasible ও feasibility, hero ও heroism, king ও kingship
+• long ও length, strong ও strength, wide ও width, high ও height, true ও truth, honest ও honesty, proud ও pride, wise ও wisdom
+%%NKIND
+Noun-এর ধরন:
+• Proper: নির্দিষ্ট নাম: Dhaka, June; Common: এক শ্রেণির সবাই: man, infant, book
+• Collective: দল: team, army, class, committee, cattle, jury; Material: যা দিয়ে জিনিস তৈরি বা খাওয়া হয়: gold, mutton, water, milk
+• Abstract: ধরা যায় না, গুণ বা অবস্থা: beauty, happiness, discipline, poverty, unity, heroism
+%%PRON
+Pronoun-এর ধরন:
+• Relative: who, which, that, what: clause জোড়ে; Interrogative: প্রশ্ন করে; Demonstrative: this, that, these
+• Indefinite: some, any, one, none; Reflexive: myself, himself; Possessive adjective: my, his, her: noun ও gerund-এর আগে
+%%DEG
+Degree-র নিয়ম:
+• Positive: as + adjective + as; না-বাচকে so … as-ও চলে; Comparative: than, দুজনের মধ্যে of the two হলে the + comparative
+• Superlative: the + -est বা most; of, in-সহ; -er বা -est-এর সঙ্গে more বা most বসে না
+• একই মানুষের দুই গুণ তুলনায় more: more fast than accurate; senior, junior, superior-এর পরে to
+%%DEG2
+অনিয়মিত degree:
+• good/well-better-best; bad/ill-worse-worst; little-less-least; much/many-more-most
+• far-farther-farthest (দূরত্ব), far-further-furthest (আরও); late-later-latest (সময়), late-latter-last (ক্রম)
+• old-elder-eldest: একই পরিবারে, elder-এর পরে than নয় to; old-older-oldest: সবার ক্ষেত্রে
+%%DEG3
+তুলনায় একই জিনিস আলাদা রাখা:
+• than any other + একবচন noun: taller than any other boy; than all other + বহুবচন
+• নিজের দলে ধরলে superlative: the tallest of the sisters; নিজেকে নিজের সঙ্গে তুলনা করা যায় না
+%%PLU2
+Compound noun-এর বহুবচন:
+• মূল শব্দে s: passers-by, sons-in-law, mothers-in-law, commanders-in-chief, lookers-on
+• দুই শব্দেই: men-servants, women-doctors; শেষে: handfuls, step-brothers
+• একবচন ও বহুবচন একই: deer, sheep, crossroads, series, species, aircraft, means
