@@ -1,0 +1,127 @@
+%%I_ANI
+প্রাণী দিয়ে idiom:
+• black sheep: কুলাঙ্গার; white elephant: খরচের বোঝা; dark horse: অচেনা প্রতিদ্বন্দ্বী; red herring: মনোযোগ সরানোর কৌশল
+• cry wolf: মিথ্যা বিপদসংকেত; bell the cat: ঝুঁকির কাজ নেওয়া; go to the dogs: ধ্বংস হওয়া; a wild goose chase: পণ্ডশ্রম
+• fish out of water: অস্বস্তিকর পরিবেশে; let the cat out of the bag: গোপন কথা ফাঁস; the lion's share: সিংহভাগ; swan song: শেষ কাজ
+%%I_COL
+রং দিয়ে idiom:
+• blue blood: অভিজাত বংশ; once in a blue moon: কালেভদ্রে; a bolt from the blue: বিনা মেঘে বজ্রপাত
+• red tape: আমলাতান্ত্রিক জটিলতা; red-letter day: স্মরণীয় দিন; caught red-handed: হাতেনাতে ধরা; in the red: ঋণে
+• green horn: অনভিজ্ঞ; green light: অনুমতি; in black and white: লিখিতভাবে; white lie: ক্ষতিহীন মিথ্যা; blacklist: নিষিদ্ধ তালিকা
+%%I_BODY
+শরীরের অঙ্গ দিয়ে idiom:
+• lose heart: সাহস হারানো; lose one's heart to: প্রেমে পড়া; by heart: মুখস্থ; heart and soul: মনেপ্রাণে
+• keep one's head: মাথা ঠান্ডা রাখা; lose one's head: দিশা হারানো; head and ears: পুরোপুরি; keep one's chin up: মনোবল রাখা
+• turn a deaf ear to: কানে না তোলা; Achilles heel: দুর্বল জায়গা; cold shoulder: অবহেলা; tooth and nail: প্রাণপণে
+%%I_PER
+মানুষ বোঝাতে idiom:
+• big bug, big gun, bigwig: গণ্যমান্য; man of letters: সাহিত্যিক; man of parts: গুণী; man of straw: গুরুত্বহীন ব্যক্তি
+• broken reed: ভরসার অযোগ্য; black sheep: কুলাঙ্গার; blue stocking: পণ্ডিত নারী; old hand: অভিজ্ঞ; greenhorn: অনভিজ্ঞ
+• jack of all trades: সব কাজের কাজি; bookworm: বইপোকা; wet blanket: আনন্দ মাটি করা লোক
+%%I_WORK
+পরিশ্রম ও চেষ্টা বোঝাতে idiom:
+• burn the midnight oil: রাত জেগে কাজ; leave no stone unturned, move heaven and earth: সব চেষ্টা করা; have a shot: চেষ্টা করে দেখা
+• পণ্ডশ্রম: plough the sands, beat the air, flog a dead horse, cry in the wilderness
+• call it a day: কাজ শেষ করা; a piece of cake: খুব সহজ; a hard nut to crack, an uphill task: কঠিন কাজ
+%%I_TALK
+কথা ও প্রকাশ বোঝাতে idiom:
+• spill the beans, let the cat out of the bag: গোপন কথা ফাঁস; break the ice: আলাপ শুরু করা; beat about the bush: ঘুরিয়ে বলা
+• in a nutshell: সংক্ষেপে; call a spade a spade: স্পষ্ট কথা বলা; blow one's own trumpet: নিজের ঢাক পেটানো
+• read between the lines: লুকানো অর্থ বোঝা; it is Greek to me: দুর্বোধ্য; maiden speech: প্রথম ভাষণ
+%%I_TIME
+সময় ও মাত্রা বোঝাতে idiom:
+• for good: চিরতরে; for the time being: আপাতত; once in a blue moon: কালেভদ্রে; now and then: মাঝেমধ্যে
+• all at once, all of a sudden: হঠাৎ; in no time: খুব দ্রুত; at a stretch: একটানা; ere long: শিগগির; by and by: ধীরে ধীরে
+• out and out, to the backbone, head and ears: পুরোপুরি; through thick and thin: সুখে-দুঃখে; far and wide: সব দিকে
+%%I_STATE
+অবস্থা বোঝাতে idiom:
+• under the weather, out of sorts: অসুস্থ; on cloud nine, over the moon: খুব খুশি; at sea: দিশেহারা; at daggers drawn: চরম শত্রুতায়
+• at large: মুক্ত; in a state of flux: পরিবর্তনশীল; in hot water: বিপদে; at stake: ঝুঁকিতে
+• null and void: বাতিল; dead letter: অকার্যকর আইন; at a standstill: থেমে থাকা; in full swing: পুরোদমে
+%%I_ACT
+আচরণ ও কৌশল বোঝাতে idiom:
+• fish in troubled waters: বিশৃঙ্খলার সুযোগ নেওয়া; fight shy of: এড়িয়ে চলা; bring to book: শাস্তি বা জবাবদিহি
+• the ball is in your court: এবার তোমার সিদ্ধান্ত; take into account: বিবেচনা করা; tell upon: ক্ষতি করা
+• bury the hatchet: ঝগড়া মেটানো; make both ends meet: আয়-ব্যয় মেলানো; turn over a new leaf: নতুনভাবে শুরু করা
+%%P_LOOK
+look দিয়ে phrasal verb:
+• look after: দেখাশোনা; look for: খোঁজা; look into: তদন্ত; look up: অভিধানে খোঁজা; look over: চোখ বোলানো
+• look down upon: ঘৃণা করা; look up to: শ্রদ্ধা করা; look forward to + verb-ing: অপেক্ষায় থাকা; look out: সাবধান
+%%P_PUT
+put দিয়ে phrasal verb:
+• put up with: সহ্য করা; put off: স্থগিত করা; put on: পরা; put out: নেভানো; put down: দমন করা, লেখা
+• put up: টাঙানো, থাকা; put by: জমানো; put forward: প্রস্তাব দেওয়া
+%%P_TAKE
+take দিয়ে phrasal verb:
+• take after: দেখতে বা স্বভাবে মেলা; take off: খোলা, বিমান ওড়া; take over: দায়িত্ব নেওয়া; take up: শুরু করা
+• take in: ঠকানো, বোঝা; take on: কাজে নেওয়া; take to: অভ্যাস হওয়া; take down: লিখে নেওয়া
+%%P_COME
+come দিয়ে phrasal verb:
+• come round: সেরে ওঠা; come by: পাওয়া; come across, come upon: হঠাৎ দেখা পাওয়া; come up with: উপায় বা ধারণা বের করা
+• come off: ঘটা, সফল হওয়া; come out: প্রকাশ হওয়া; come of: বংশে জন্ম; come into: উত্তরাধিকারে পাওয়া
+%%P_CALL
+call দিয়ে phrasal verb:
+• call off: বাতিল করা; call for: দাবি করা, দরকার হওয়া; call in: ডেকে আনা; call out: চিৎকার করে ডাকা; call up: ফোন করা, মনে করা
+• call on: ব্যক্তির সঙ্গে দেখা করা; call at: জায়গায় যাওয়া: call at his house
+%%P_BRING
+bring দিয়ে phrasal verb:
+• bring out: প্রকাশ করা, ফুটিয়ে তোলা; bring up: লালন করা; bring about: ঘটানো; bring in: চালু করা, আয় করা
+• bring forth: জন্ম দেওয়া; bring round: রাজি করানো, জ্ঞান ফেরানো; bring to light: প্রকাশ্যে আনা
+%%P_TURN
+turn দিয়ে phrasal verb:
+• turn down: প্রত্যাখ্যান করা; turn up: হাজির হওয়া; turn off: বন্ধ করা; turn on: চালু করা; turn out: প্রমাণিত হওয়া, উৎপাদন করা
+• turn into: বদলে যাওয়া; turn to: সাহায্য চাওয়া; switch over: এক ব্যবস্থা ছেড়ে অন্যটিতে যাওয়া
+%%P_GET
+get ও go দিয়ে phrasal verb:
+• get over: কাটিয়ে ওঠা; get on: এগোনো; get up: ঘুম থেকে ওঠা; get along with: মিলেমিশে থাকা; get rid of: মুক্ত হওয়া; get away: পালানো
+• go back on: কথা না রাখা; go on: চালিয়ে যাওয়া; go through: ভালো করে দেখা; go off: বিস্ফোরিত হওয়া; go by: পার হওয়া, মেনে চলা
+%%P_BEAR
+bear, draw, cast ও do দিয়ে phrasal verb:
+• bear out: সত্য বলে সমর্থন করা; bear with: ধৈর্য ধরা; bear on: সম্পর্কিত হওয়া
+• draw up: খসড়া তৈরি করা; draw out: টাকা তোলা, লম্বা করা; draw near: কাছে আসা; do away with: বিলোপ করা
+• cast aside: অবহেলায় ত্যাগ করা; cast off: খুলে ফেলা, বাতিল করা; cast down: মন ভেঙে দেওয়া
+%%P_BACK
+back ও আরও phrasal verb:
+• back up: সমর্থন করা; back out: পিছু হটা; bounce back: ধাক্কা সামলে ওঠা; fall back on: বিপদে ভরসা করা
+• stand by: পাশে থাকা; stand for: বোঝানো; stand out: আলাদা করে চোখে পড়া; bump into, run into: হঠাৎ দেখা হওয়া
+%%P_FILL
+আলাদা করা যায় এমন phrasal verb:
+• object যদি pronoun হয়, মাঝে বসে: fill it in, put it off, turn it down, call it off
+• object noun হলে দুই জায়গায়ই চলে: fill in the form, fill the form in
+• আলাদা করা যায় না: look after him, put up with it, get over it
+%%P_MAKE
+make দিয়ে phrasal verb:
+• be made up of = consist of: গঠিত হওয়া; make up: বানিয়ে বলা, ঝগড়া মেটানো; make up for: পুষিয়ে দেওয়া
+• make out: বোঝা; make off: পালানো; be made of: উপাদান; be made from: বদলে যাওয়া উপাদান
+%%PROV
+প্রচলিত প্রবাদ:
+• A stitch in time saves nine: সময়ের এক ফোঁড়, অসময়ের দশ ফোঁড়; Slow and steady wins the race: ধীর ও স্থিরই জেতে
+• A rolling stone gathers no moss: বারবার বদলালে উন্নতি হয় না; Every cloud has a silver lining: দুঃখের মাঝেও আশা
+• A man is known by the company he keeps: সঙ্গী দেখে মানুষ চেনা যায়; Speech is silver, silence is golden: বোবার শত্রু নেই
+• All that glitters is not gold: চকচক করলেই সোনা হয় না; Many a little makes a mickle: বিন্দু বিন্দু জলে সিন্ধু
+%%FOREIGN
+ইংরেজিতে চলা বিদেশি phrase:
+• লাতিন: sine die (অনির্দিষ্টকাল), ad hoc (বিশেষ কাজের জন্য), bona fide (খাঁটি), de facto (বাস্তবে), de jure (আইনত), ipso facto (সেই কারণেই), status quo (বর্তমান অবস্থা)
+• ফরাসি: nom de plume (ছদ্মনাম), en masse (দল বেঁধে), en route (পথে), coup d'état (অভ্যুত্থান), vis-à-vis (সম্পর্কে), in lieu of (পরিবর্তে)
+%%LOAN
+বিদেশি শব্দ:
+• স্প্যানিশ: dengue, mosquito, potato, tornado, canyon; আরবি: algebra, alcohol, zero, coffee, sugar
+• গ্রিক: democracy, philosophy, drama, crisis; ফরাসি: bureau, restaurant, ballet; হিন্দি ও বাংলা উৎস: jungle, bungalow, shampoo; জাপানি: tsunami
+%%SIMI
+প্রচলিত simile:
+• as cunning as a fox, as gentle as a lamb, as happy as a lark, as strong as a horse
+• as busy as a bee, as brave as a lion, as blind as a bat, as black as coal, as white as snow, as cool as a cucumber
+%%PHR
+Phrase চেনার উপায়:
+• Adverbial phrase: verb-এর কীভাবে, কখন, কোথায়: moves fast enough, sat in the corner
+• Adjective phrase: noun-এর গুণ: a man of honour; Noun phrase: subject বা object-এর কাজ: I like reading books
+• Verb phrase: মূল ও সাহায্যকারী verb: is moving; Prepositional phrase: preposition দিয়ে শুরু: in front of
+• enough বসে adjective ও adverb-এর পরে, noun-এর আগে: fast enough, enough money
+%%BEC
+because ও because of:
+• because + clause: because he is talented; because of + noun: because of his talent
+• একই অর্থে noun-এর আগে: owing to, due to, on account of; clause-এর আগে: since, as
+%%LIEU
+of দিয়ে শেষ হওয়া phrase:
+• in lieu of, instead of: পরিবর্তে; in favour of: পক্ষে; in spite of: সত্ত্বেও; on account of: কারণে; in charge of: দায়িত্বে
+• in case of: ঘটলে; in view of: বিবেচনায়; in front of: সামনে; for want of: অভাবে; by dint of: জোরে

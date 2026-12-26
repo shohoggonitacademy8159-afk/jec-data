@@ -1,0 +1,729 @@
+#0
+চিরতরে; He left the country for good: সে চিরদিনের জন্য দেশ ছাড়ল।
+@I_TIME
+for betterment=উন্নতির জন্য; for the better মানে ভালোর দিকে।
+for the time being=আপাতত, কিছু সময়ের জন্য; অর্থ প্রায় উল্টো।
+for future prosperity=ভবিষ্যৎ উন্নতির জন্য; good শব্দ দেখে এ ভুল হয়।
+#1
+অনভিজ্ঞ, নবীন; অর্থ: রাজনীতিতে সে একেবারে নতুন।
+@I_COL I_PER
+experienced=অভিজ্ঞ; idiom: an old hand, a veteran।
+efficient=দক্ষ; idiom: a dab hand।
+nervous=ঘাবড়ে যাওয়া; idiom: have butterflies in the stomach।
+#2
+গণ্যমান্য ব্যক্তি; একই অর্থ big gun, big shot, bigwig।
+@I_PER I_ANI
+Terrorist=সন্ত্রাসী; idiom নয়, সাধারণ শব্দ।
+A large bug=শব্দের সরাসরি অর্থ; idiom-এর অর্থ আলাদা।
+Big insect=শব্দের সরাসরি অর্থ; bug মানে পোকা।
+#3
+সংক্ষেপে; Tell me the story in a nutshell। একই অর্থ in brief, in short, in a word।
+@I_TALK
+Elaborately=বিস্তারিতভাবে; idiom: at length, in full।
+In detail=খুঁটিনাটিসহ; বিপরীত অর্থ।
+Secretly=গোপনে; idiom: on the sly, under the rose।
+#4
+মুক্তভাবে; অর্থ: পাখিরা আকাশে স্বাধীনভাবে ওড়ে।
+@I_STATE I_TIME
+random=এলোমেলো; phrase হলে at random।
+at a stretch=একটানা: worked five hours at a stretch।
+ere long=শিগগির: He will come ere long।
+#5
+অনুমতি ছাড়া অনুপস্থিতি; ইংরেজদের মতে ফরাসিরা বিদায় না বলে চলে যেত।
+@I_STATE
+Leave on holidays=ছুটির দিনে ছুটি; holiday leave।
+Spending time in France=শব্দের সরাসরি অর্থ ধরে ভুল।
+Emergency leave=জরুরি ছুটি; এতে অনুমতি থাকে।
+#6
+রাত জেগে কাজ বা পড়া; আগে তেলের বাতি জ্বালিয়ে রাতে পড়তে হতো।
+@I_WORK
+Go to bed early=তাড়াতাড়ি ঘুমানো; idiom: hit the hay মানে ঘুমাতে যাওয়া।
+Relax in the evening=আরাম করা; idiom: put one's feet up।
+Waste time=সময় নষ্ট; idiom: kill time, idle away।
+#7
+কঠিন সময়ে মনোবল ও হাসিমুখ রাখা; Keep your chin up; things will improve।
+@I_BODY
+be greedy=লোভী হওয়া; idiom: have an itching palm।
+be careful=সাবধান থাকা; idiom: keep one's eyes open।
+be smart=চটপটে হওয়া; look smart মানে তাড়াতাড়ি করো।
+#8
+সাহস বা আশা হারানো; Don't lose heart। বিপরীত: take heart।
+@I_BODY
+to have a heart attack=হৃদ্‌রোগে আক্রান্ত হওয়া; সরাসরি অর্থ ধরে ভুল।
+to fall in love=প্রেমে পড়া; idiom: lose one's heart to somebody।
+to be without passion=আবেগহীন হওয়া; heartless মানে নিষ্ঠুর।
+#9
+গুরুত্ব বা চরিত্রের জোর নেই এমন লোক; খড়ের পুতুলের মতো।
+@I_PER
+thin person=রোগা লোক; idiom: a bag of bones।
+healthy person=সুস্থ লোক; idiom: as fit as a fiddle।
+active person=কর্মঠ লোক; idiom: a live wire।
+#10
+দুর্বল, নিস্তেজ; দুধে পানি মেশালে যেমন পাতলা হয়।
+@I_STATE
+brave=সাহসী; idiom: lion-hearted।
+daring=দুঃসাহসী; বিপরীত অর্থ।
+courageous=সাহসী; বিপরীত অর্থ।
+#11
+আইনত বাতিল; The contract was declared null and void।
+@I_STATE
+good and bad=ভালো-মন্দ; idiom: fair and foul।
+advantage and disadvantage=সুবিধা-অসুবিধা; idiom: pros and cons।
+light and dark=আলো-আঁধার; সরাসরি শব্দ।
+#12
+ক্ষতি করা বা খারাপ প্রভাব ফেলা; Overwork tells upon health।
+@I_ACT
+to tell something=কিছু বলা; tell শব্দের সরাসরি অর্থ।
+accuse=অভিযোগ করা; accuse of, bring a charge against।
+encourage=উৎসাহ দেওয়া; idiom: egg on, pat on the back।
+#13
+গোপন কথা ফাঁস করা; একই অর্থ let the cat out of the bag।
+@I_TALK
+start a fight=ঝগড়া বাধানো; idiom: pick a quarrel।
+waste food=খাবার নষ্ট করা; beans ছড়ানো ধরে সরাসরি অর্থ।
+make a mistake=ভুল করা; idiom: put one's foot in it।
+#14
+দুর্বল জায়গা; গ্রিক বীর Achilles-এর শুধু গোড়ালিতে আঘাত লাগত।
+@I_BODY
+a permanent solution=স্থায়ী সমাধান; once and for all মানে চিরতরে।
+a strong solution=কড়া সমাধান বা দ্রবণ।
+a strong point=শক্তির জায়গা; idiom: one's strong suit, forte।
+#15
+চেষ্টা করে দেখা; I'll have a shot at solving it।
+@I_WORK
+to drink=পান করা; a shot মানে এক ঢোঁক মদও, তবে idiom-এর অর্থ নয়।
+to shoot someone=কাউকে গুলি করা; shot-এর সরাসরি অর্থ।
+to escape=পালানো; idiom: take to one's heels।
+#16
+কাগজে আছে, প্রয়োগ নেই এমন আইন; The act has become a dead letter।
+@I_STATE
+Bad letter=খারাপ চিঠি; সরাসরি অর্থ ধরে ভুল।
+Old letter=পুরোনো চিঠি; সরাসরি অর্থ ধরে ভুল।
+None=সঠিক অর্থ অপশনে আছে।
+#17
+শেষ অংশ; at the fag end of the day: দিনের একেবারে শেষে।
+@I_TIME
+Foggy=কুয়াশাময়; উচ্চারণের মিলে ভুল।
+Cut a bad figure=খারাপ ফল করা; উল্টো cut a good figure।
+Unfair=অন্যায্য; idiom: foul play।
+#18
+প্রথম পরিচয়ের আড়ষ্টতা ভেঙে কথা শুরু করা।
+@I_TALK
+Stop talking=কথা বন্ধ করা; idiom: hold one's tongue।
+Chill something=ঠান্ডা করা; ice-এর সরাসরি অর্থ।
+Make someone nervous=ঘাবড়ে দেওয়া; উল্টো ফল।
+#19
+শরীর ভালো না থাকা; একই অর্থ out of sorts, off colour।
+@I_STATE
+Happy and excited=খুব খুশি; idiom: on cloud nine, over the moon।
+Very hot=গরম লাগা; weather দেখে ভুল।
+Confused=দিশেহারা; idiom: at sea, at one's wits' end।
+#20
+এবার সিদ্ধান্ত বা পদক্ষেপ তার হাতে; টেনিস খেলা থেকে এসেছে।
+@I_ACT
+He must wait for someone else to act.=উল্টো; অন্যের অপেক্ষা বোঝাতে the ball is in their court।
+He should abandon the project.=ছেড়ে দেওয়া; idiom: throw in the towel।
+The supervisor will complete the work for him.=বল এখন কবিরের কোর্টে, তত্ত্বাবধায়কের নয়।
+#21
+মিথ্যা বিপদসংকেত দেওয়া; Aesop-এর রাখাল বালক ও বাঘের গল্প থেকে।
+@I_ANI
+bare one's teeth=দাঁত দেখিয়ে রাগ দেখানো; show one's teeth মানে হুমকি দেওয়া।
+clear the road=পথ খালি করা; clear the way।
+show anger=রাগ দেখানো; idiom: see red, fly into a rage।
+#22
+বিবেচনা করা; একই অর্থ take into consideration। উল্টো: leave out of account।
+@I_ACT
+counting numbers=গোনা; account শব্দের হিসাব অর্থ ধরে ভুল।
+entry into a register=খাতায় তোলা; phrasal verb: put down, enter।
+recommendation=সুপারিশ; verb recommend।
+#23
+চরম শত্রুতা; The two brothers are at daggers drawn: সাপে-নেউলে সম্পর্ক।
+@I_STATE
+at a standstill=থেমে থাকা; at-এর মিলে ভুল।
+in a state of understanding=বোঝাপড়ায় থাকা; idiom: on the same page।
+in a state of friendship=বন্ধুত্বে; idiom: on good terms, hand in glove।
+#24
+অভিজাত বংশ; ফর্সা ত্বকে নীল শিরা দেখা যেত, স্প্যানিশ sangre azul থেকে।
+@I_COL
+blood of blue colour=সরাসরি অর্থ; নীল রক্ত থাকে অক্টোপাসের।
+sound health=সুস্বাস্থ্য; idiom: hale and hearty।
+a scoundrel=বদমাশ; idiom: a bad egg, a rotten apple।
+#25
+সম্ভাব্য সব চেষ্টা করা; He left no stone unturned to pass।
+@I_WORK
+heavy stone=ভারী পাথর; সরাসরি অর্থ।
+impossible=অসম্ভব; idiom: out of the question।
+rare stone=দুর্লভ পাথর; সরাসরি অর্থ।
+#26
+শেষ কাজ বা শেষ পরিবেশনা; বিশ্বাস ছিল রাজহাঁস মৃত্যুর আগে গান গায়।
+@I_ANI
+First work=প্রথম কাজ; maiden work, debut।
+Middle work=মাঝের কাজ; এ অর্থে আলাদা idiom নেই।
+Early work=শুরুর দিকের কাজ; juvenilia মানে অল্প বয়সের লেখা।
+#27
+শাস্তি বা জবাবদিহির মুখে আনা; The culprit was brought to book।
+@I_ACT
+To read a book to someone=কাউকে বই পড়ে শোনানো; সরাসরি অর্থ।
+To make somebody interested in reading=পড়ায় আগ্রহ জাগানো; book দেখে ভুল।
+To register someone's name in a book=নাম লেখা; verb: enrol, register।
+#28
+পণ্ডশ্রম করা; বালুতে লাঙল দিলে ফসল হয় না।
+@I_WORK
+to end wars=যুদ্ধ শেষ করা; idiom: bury the hatchet।
+to achieve success=সফল হওয়া; idiom: carry the day।
+to cover up=ঢেকে রাখা; idiom: sweep under the carpet।
+#29
+অচেনা পরিবেশে অস্বস্তি; I felt like a fish out of water at the party।
+@I_ANI
+almost dead=মৃতপ্রায়; idiom: at death's door।
+breathless=দম ফুরানো; out of breath।
+someone exceptional=ব্যতিক্রমী কেউ; idiom: one in a million।
+#30
+সব সময় বদলাচ্ছে; লাতিন fluxus মানে প্রবাহ।
+@I_STATE
+it is very risky=খুব ঝুঁকির; idiom: on thin ice।
+it is stable=স্থির; বিপরীত অর্থ।
+it is failing=ব্যর্থ হচ্ছে; idiom: on its last legs।
+#31
+দুর্বল জায়গা; মা Thetis তাঁকে গোড়ালি ধরে Styx নদীতে ডুবিয়েছিলেন, তাই ওই জায়গা অরক্ষিত।
+@I_BODY
+A strong point=শক্তির জায়গা; strong suit, forte।
+Super power=মহাশক্তি; পরাশক্তি দেশও বোঝায়।
+A lucky charm=সৌভাগ্যের জিনিস; talisman, amulet।
+#32
+শেষ কাজ বা শেষ পরিবেশনা; The Tempest is called Shakespeare's swan song।
+@I_ANI
+First work=প্রথম কাজ; maiden work, debut।
+Middle work=মাঝের কাজ; এ অর্থে idiom নেই।
+Early work=শুরুর দিকের কাজ; juvenilia।
+#33
+কারও নিজের চিন্তা বা উদ্ভাবন; Grameen Bank is the brainchild of Dr Yunus।
+@I_PER
+Special child=বিশেষ চাহিদার শিশু; child শব্দ দেখে ভুল।
+Intelligent person=বুদ্ধিমান লোক; idiom: a brainbox, brainy।
+autistic child=অটিজমে আক্রান্ত শিশু; সম্পর্ক নেই।
+#34
+আনুষ্ঠানিক পরিবেশে নীরবতা ভেঙে কথা শুরু করা।
+@I_TALK
+To fall down=পড়ে যাওয়া; সরাসরি শব্দ।
+To make noise=শব্দ করা; idiom: raise the roof।
+To destroy something=ধ্বংস করা; break-এর সরাসরি অর্থ।
+#35
+কালেভদ্রে; এক মাসে দ্বিতীয় পূর্ণিমা blue moon, প্রায় আড়াই বছরে একবার।
+@I_TIME I_COL
+always=সব সময়; idiom: round the clock মানে দিনরাত।
+nearly=প্রায়; idiom: all but, as good as।
+hourly=প্রতি ঘণ্টায়; অর্থ মেলে না।
+#36
+খুব সহজ কাজ; The exam was a piece of cake। একই অর্থ child's play।
+@I_WORK
+a slice of cake=এক টুকরো কেক; সরাসরি অর্থ।
+an inexperienced person=অনভিজ্ঞ লোক; idiom: greenhorn।
+a hidden or secret thing=গোপন জিনিস; idiom: under wraps।
+#37
+নিজের ঢাক নিজে পেটানো; অর্থ: এখন অন্যকে মুগ্ধ করতে নিজের প্রশংসা করা চলতি ব্যাপার।
+@I_TALK
+horn=আমেরিকান ইংরেজিতে toot one's own horn; ব্রিটিশ রূপ trumpet।
+drum=drum up মানে সমর্থন জোগাড় করা।
+band=jump on the bandwagon মানে স্রোতে গা ভাসানো।
+#38
+লিখিতভাবে; সাদা কাগজে কালো কালি। Give it to me in black and white।
+@I_COL
+Verbally=মুখে মুখে; idiom: by word of mouth।
+Temporary=অস্থায়ী; idiom: for the time being।
+False=মিথ্যা; অর্থ মেলে না।
+#39
+কালেভদ্রে; He visits us once in a blue moon।
+@I_TIME I_COL
+Very frequently=ঘন ঘন; idiom: every now and then, time and again।
+At the wrong time=অসময়ে; idiom: at the eleventh hour মানে শেষ মুহূর্তে।
+Every day=প্রতিদিন; idiom: day in, day out।
+#40
+পুরোপুরি; He is over head and ears in debt: ঋণে ডুবে আছে।
+@I_TIME I_BODY
+full details=সব খুঁটিনাটি; idiom: ins and outs।
+in full activity=পুরোদমে; idiom: in full swing।
+with all energy=সব শক্তি দিয়ে; idiom: tooth and nail।
+#41
+দামি কিন্তু বোঝা; Siam-এর রাজা অপছন্দের লোককে পোষা কঠিন সাদা হাতি দিতেন।
+@I_ANI I_COL
+An elephant of white colour=সরাসরি অর্থ; সাদা হাতি।
+A hoarder=মজুতদার; সাধারণ শব্দ।
+A blackmarketer=কালোবাজারি; সাধারণ শব্দ।
+#42
+লেখার আড়ালের অর্থ ধরা।
+@I_TALK
+To read carefully=মন দিয়ে পড়া; phrasal verb: pore over।
+To suspect=সন্দেহ করা; idiom: smell a rat।
+To concentrate=মনোযোগ দেওয়া; idiom: put one's mind to।
+#43
+যার ওপর ভরসা করা যায় না; ভাঙা নলখাগড়ায় ভর দিলে হাতেই বেঁধে।
+@I_PER
+broken person=ভেঙে পড়া মানুষ; broken-hearted মানে শোকাহত।
+broken book=ছেঁড়া বই; অর্থ মেলে না।
+an idle man=অলস লোক; idiom: a couch potato।
+#44
+কারও প্রথম আনুষ্ঠানিক ভাষণ, বিশেষ করে সংসদে; maiden = প্রথম।
+@I_TALK
+Late speech=দেরিতে দেওয়া ভাষণ; অর্থ মেলে না।
+Early speech=শুরুর দিকের ভাষণ; একেবারে প্রথম নয়।
+Final speech=শেষ ভাষণ; farewell speech, valedictory।
+#45
+পুরোপুরি; He is an out and out rogue: সে আগাগোড়া বদমাশ।
+@I_TIME
+not at all=একেবারেই না; idiom: by no means।
+wholeheartedly=মনেপ্রাণে; idiom: heart and soul।
+brave=সাহসী; idiom: bold as brass।
+#46
+অনুমতি ছাড়া অনুপস্থিতি; He took French leave yesterday।
+@I_STATE
+Leave on holidays=ছুটির দিনের ছুটি; অনুমোদিত।
+Spending time in France=সরাসরি অর্থ ধরে ভুল।
+Emergency Leave=জরুরি ছুটি; এতে অনুমতি থাকে।
+#47
+ধ্বংস বা অধঃপতন; The business has gone to the dogs।
+@I_ANI
+Have agreed=রাজি হওয়া; idiom: see eye to eye।
+Be estimated=হিসাব করা হওয়া; অর্থ মেলে না।
+Be blamed=দোষী হওয়া; idiom: take the rap।
+#48
+হঠাৎ; All at once the lights went out। একসঙ্গে অর্থেও চলে।
+@I_TIME
+Slowly=ধীরে; at a snail's pace।
+Rarely=কদাচিৎ; once in a blue moon।
+Gradually=ধীরে ধীরে; by degrees, little by little।
+#49
+আজকের মতো কাজ শেষ করা; We are tired; let's call it a day।
+@I_WORK
+call someone during day time=দিনে কাউকে ডাকা; সরাসরি অর্থ।
+Name the day=বিয়ের তারিখ ঠিক করা; আলাদা idiom।
+Go home=বাড়ি যাওয়া; কাজ থামানোর পর হতে পারে, idiom-এর অর্থ নয়।
+#50
+ভীষণ ক্লান্ত; dead এখানে adverb, অর্থ একেবারে: dead slow, dead sure।
+@I_STATE
+Less tired=কম ক্লান্ত; উল্টো অর্থ।
+Tired but not dead=dead-এর সরাসরি অর্থ ধরে ভুল।
+None of the above=সঠিক অর্থ অপশনে আছে।
+#51
+মুখে না বলা অর্থ খোঁজা; Read between the lines of his letter।
+@I_TALK
+read with rapt attention=গভীর মনোযোগে পড়া; pore over।
+read quickly to save time=দ্রুত পড়া; skim, scan।
+read only some lines=কিছু লাইন পড়া; dip into।
+#52
+আর নয়, এবার থামা দরকার।
+@I_STATE
+something to continue=চলতে থাকা; carry on, keep going।
+to stop behaving badly=শুধু আচরণ নয়, যেকোনো কিছু থামাতে বলা যায়; idiom: mend one's ways।
+instructions are clear=নির্দেশ পরিষ্কার; crystal clear।
+#53
+লিখিত; I want the promise in black and white।
+@I_COL
+painted=রং করা; রঙের নাম দেখে ভুল।
+oral=মৌখিক; বিপরীত অর্থ, by word of mouth।
+direct=সরাসরি; straight from the shoulder।
+#54
+শরীর বা মন ভালো না থাকা; I am out of sorts today।
+@I_STATE
+fall short of something=কম পড়া; আলাদা phrase।
+out of stock=মজুত শেষ; out of-এর মিলে ভুল।
+feeling happy=খুশি; in high spirits, উল্টো অর্থ।
+#55
+রাত জেগে কাজ বা পড়াশোনা।
+@I_WORK
+to waste fuel during power outage=জ্বালানি নষ্ট; সরাসরি অর্থ ধরে ভুল।
+to light a fireplace before going to bed=ঘুমানোর আগে আগুন জ্বালানো; সরাসরি অর্থ।
+to cook a late night meal for guests=রাতে রান্না; সরাসরি অর্থ।
+#56
+সুখে-দুঃখে সব অবস্থায়; He supported me through thick and thin।
+@I_TIME
+by chance=হঠাৎ, কাকতালীয়ভাবে; by accident।
+very quickly=খুব দ্রুত; in no time, in the twinkling of an eye।
+abruptly=আচমকা; all of a sudden।
+#57
+ধ্বংস হওয়া; উচ্ছিষ্ট খাবার কুকুরকে দেওয়া থেকে।
+@I_ANI
+Be estimated=হিসাব করা হওয়া; অর্থ মেলে না।
+Be agreed=একমত হওয়া; see eye to eye।
+Be blamed=দোষী হওয়া; take the rap।
+#58
+বিপদে মাথা ঠান্ডা রাখা; বিপরীত: lose one's head।
+@I_BODY
+to save oneself=নিজেকে বাঁচানো; save one's skin।
+to be self respectful=আত্মসম্মান রাখা; hold one's head high।
+none of these=সঠিক অর্থ অপশনে আছে।
+#59
+গোলমালের সুযোগে নিজের লাভ করা; ঘোলা পানিতে মাছ শিকার।
+@I_ACT I_ANI
+misfit=বেমানান লোক; a square peg in a round hole।
+in an uneasy situation=অস্বস্তিকর অবস্থা; a fish out of water।
+to raise doubts=সন্দেহ জাগানো; call in question।
+#60
+অন্যের জন্য ঝুঁকির কাজ নেওয়া; বিড়ালের গলায় ঘণ্টা বাঁধার গল্প থেকে।
+@I_ANI
+to avoid responsibility=দায় এড়ানো; pass the buck।
+to make a loud announcement=জোরে ঘোষণা; bell দেখে ভুল।
+to decorate one's house=ঘর সাজানো; অর্থ মেলে না।
+to punish a wrongdoer=শাস্তি দেওয়া; bring to book।
+#61
+সব দিকে; They searched far and wide for the boy।
+@I_TIME
+from time to time=মাঝেমধ্যে; now and then।
+not regularly=অনিয়মিত; by fits and starts।
+comprehensively=বিস্তারিত ও পুরোপুরি; from A to Z।
+#62
+দুর্বোধ্য; উৎস Shakespeare-এর Julius Caesar: it was Greek to me, বলেন Casca।
+@I_TALK
+came from Greek=গ্রিক থেকে আসা; সরাসরি অর্থ।
+illegible=হাতের লেখা পড়া যায় না এমন; এখানে অর্থ না বোঝা।
+none of the above=সঠিক অর্থ অপশনে আছে।
+#63
+এড়িয়ে চলা; He fights shy of meeting strangers।
+@I_ACT
+Fight consistently=টানা লড়া; fight to the finish।
+Fight unitedly=একসঙ্গে লড়া; make common cause।
+Very shy=খুব লাজুক; shy শব্দ দেখে ভুল।
+#64
+turn a deaf ear to = কানে না তোলা, উপেক্ষা করা; tense: present perfect।
+@I_BODY
+সে আমার কথা শুনতে পায়নি।=He did not hear me; এখানে ইচ্ছা করে না শোনা।
+আমার অনুরোধে সে বধির হওয়ার ভান করলো।=He pretended to be deaf; শব্দ ধরে অনুবাদ।
+আমার অনুরোধে সে আমার দিকে কান ফেরালো=শব্দ ধরে অনুবাদ; অর্থ উল্টো হয়।
+#65
+নীরবতা ভেঙে আলাপ শুরু করা; He told a joke to break the ice।
+@I_TALK
+End discussion=আলোচনা শেষ করা; wind up।
+Make pieces=টুকরো করা; break-এর সরাসরি অর্থ।
+Take a break=বিরতি নেওয়া; break-এর মিলে ভুল।
+#66
+bring out = ফুটিয়ে তোলা; অর্থ: চাপের মধ্যে কাজ করলে তার সেরাটা বেরিয়ে আসে।
+@P_BRING
+up=bring up মানে লালন করা বা কথা তোলা।
+in=bring in মানে চালু করা বা আয় করা।
+on=bring on মানে কোনো রোগ বা বিপদ ঘটানো।
+#67
+সমর্থন করা; His friends backed him up। noun backup: বিকল্প ব্যবস্থা।
+@P_BACK
+stop=থামা; phrasal verb: give up, leave off।
+explode=বিস্ফোরিত হওয়া; blow up, go off।
+continue=চালিয়ে যাওয়া; carry on, go on।
+#68
+বাতিল করা; বৃষ্টি চললে খেলা বাতিল করতে হবে।
+@P_CALL
+Enjoy=উপভোগ করা; idiom: have a good time।
+Watch=দেখা; look on।
+Continue=চালিয়ে যাওয়া; go on, carry on।
+#69
+বাতিল; অর্থ: খারাপ আবহাওয়ায় সভা বাতিল হয়।
+@P_CALL
+called for=দাবি করা বা দরকার হওয়া: The situation calls for action।
+called in=ডেকে আনা: A doctor was called in।
+called out=চিৎকার করে ডাকা: He called out my name।
+#70
+তদন্ত করা; police সব সময় বহুবচন, তাই are।
+@P_LOOK
+after=দেখাশোনা করা: look after the baby।
+on=দর্শকের মতো দেখা: He looked on।
+up=অভিধানে খোঁজা: look up a word।
+#71
+go back on = কথা না রাখা; অর্থ: প্রতিশ্রুতি ভাঙা উচিত নয়।
+@P_GET
+around=go around মানে ঘোরা বা সবার জন্য যথেষ্ট হওয়া।
+by=go by মানে পার হওয়া বা মেনে চলা: go by the rules।
+forward=go forward মানে এগোনো; পরে on a promise বসে না।
+#72
+সহ্য করা; I cannot put up with this noise। একই অর্থ bear, stand, endure।
+@P_PUT
+to prevent=বাধা দেওয়া; keep from, ward off।
+to terminate=শেষ করা; put an end to।
+to protect=রক্ষা করা; shield from।
+#73
+ধীরে ধীরে পৌঁছানো; filter মানে ছাঁকনি দিয়ে অল্প অল্প আসা।
+@P_COME
+was known by all=সবাই জেনে যাওয়া; become public।
+burst through=ভেঙে ঢোকা; হঠাৎ ও জোরে, উল্টো ভাব।
+surprised=অবাক করা; take aback।
+#74
+bump into = হঠাৎ দেখা হওয়া; অর্থ: গতকাল নিউমার্কেটে পুরোনো বন্ধুর সঙ্গে হঠাৎ দেখা।
+@P_BACK
+with=meet with মানে দুর্ঘটনায় পড়া বা বৈঠক করা।
+in=bump in হয় না; drop in মানে হঠাৎ বেড়াতে আসা।
+on=bump on মানে কোথাও ধাক্কা লাগার জায়গা: a bump on the head।
+#75
+look up = অভিধান বা তালিকায় খোঁজা।
+@P_LOOK
+to=look to মানে ভরসা করা: look to him for help।
+for=look for মানে হারানো জিনিস খোঁজা।
+into=look into মানে তদন্ত করা।
+#76
+সহ্য করা; একই অর্থ bear with, endure।
+@P_PUT
+stay together=একসঙ্গে থাকা; stick together।
+protect=রক্ষা করা; look after, shield।
+keep out=ঢুকতে না দেওয়া; keep out মানে বাইরে রাখা।
+#77
+দেখতে বা স্বভাবে বাবার মতো হওয়া; subject একবচন, তাই takes।
+@P_TAKE
+goes behind=পেছনে যাওয়া; after শব্দের সরাসরি অর্থ।
+follows=অনুসরণ করা; phrasal verb: go after।
+takes the same way=একই পথ ধরা; সরাসরি অর্থ।
+#78
+come round = সেরে ওঠা; অর্থ: রোগী শিগগির সুস্থ হবে।
+@P_COME
+in=come in মানে ভেতরে আসা।
+off=come off মানে খুলে যাওয়া বা সফল হওয়া।
+by=come by মানে পাওয়া; পরে object লাগে।
+#79
+সহ্য করা; অর্থ: তাকে আর সহ্য করতে পারছি না।
+@P_PUT
+to protect=রক্ষা করা; shield, look after।
+to terminate=শেষ করা; put an end to।
+to prevent=বাধা দেওয়া; keep from।
+#80
+কাটিয়ে ওঠা; He got over the shock। একই অর্থ tide over।
+@P_GET
+proceed=এগোনো; get on, go ahead।
+disclose=প্রকাশ করা; let out, give away।
+send=পাঠানো; send off, dispatch।
+#81
+খসড়া তৈরি করা; The lawyer drew up the deed।
+@P_BEAR
+finish=শেষ করা; wind up, wrap up।
+finalise=চূড়ান্ত করা; খসড়ার পরের ধাপ।
+interpret=ব্যাখ্যা করা; make out, spell out।
+#82
+cast aside = অবহেলায় ত্যাগ করা; অর্থ: ধনী হয়েই পুরোনো বন্ধুদের ছেড়ে দিল।
+@P_BEAR
+off=cast off মানে পুরোনো কাপড় বাতিল করা বা নৌকার দড়ি খোলা; উত্তরমালায় aside।
+down=cast down মানে মন ভেঙে দেওয়া।
+along=cast along হয় না; along বসে get along-এ।
+#83
+bear out = সত্য বলে সমর্থন করা; The evidence bears out his statement।
+@P_BEAR
+Bear on=সম্পর্কিত হওয়া: facts bearing on the case।
+Bear to=চালু phrasal verb নয়; cannot bear to মানে সহ্য করতে না পারা।
+Bear off=জয় করে নিয়ে যাওয়া: bore off the prize।
+#84
+বিলোপ করা; We should do away with dowry। একই অর্থ abolish, get rid of।
+@P_BEAR
+to repeat=আবার করা; do over।
+to start=শুরু করা; set out, take up।
+to drive off=তাড়িয়ে দেওয়া; away শব্দ দেখে ভুল।
+#85
+ধাক্কা সামলে আবার ওঠা; The team bounced back after the defeat।
+@P_BACK
+flaunt=জাহির করা; show off।
+please=খুশি করা; অর্থ মেলে না।
+topple=উল্টে ফেলা; bring down।
+#86
+look into = তদন্ত বা খতিয়ে দেখা।
+@P_LOOK
+to=look to মানে ভরসা করা বা যত্ন নেওয়া।
+on=look on মানে দর্শকের মতো দেখা; look on as মানে গণ্য করা।
+above=look above মানে ওপরে তাকানো; phrasal verb নয়।
+#87
+abound in = ভরপুর থাকা; subject short stories বহুবচন, verb abound; অর্থ: তাঁর গল্পে সমকালীন রাজনৈতিক উত্তেজনা প্রচুর।
+@P_COME
+partake of=অংশ নেওয়া বা খাওয়া: partake of a meal।
+steeped in=গভীরভাবে মিশে থাকা; আগে are লাগত: are steeped in।
+sparked off=ঘটানো, শুরু করা: The remark sparked off a riot।
+#88
+switch over = এক ব্যবস্থা ছেড়ে অন্যটিতে যাওয়া; অর্থ: হাজারো যাত্রী বাস ছেড়ে ট্রেনে যান।
+@P_TURN
+switch off=বন্ধ করা; মনোযোগ হারানোও বোঝায়।
+switch around=জায়গা অদলবদল করা।
+be switched on=চালু হওয়া; যন্ত্রের ক্ষেত্রে।
+#89
+turn down = প্রত্যাখ্যান করা; অর্থ: সে আমার প্রস্তাব ফিরিয়ে দিল।
+@P_TURN
+for=turn for হয় না; turn to মানে সাহায্য চাওয়া।
+up=turn up মানে হাজির হওয়া: He turned up late।
+off=turn off মানে বন্ধ করা: turn off the light।
+#90
+put off = স্থগিত করা; প্রবাদ: আজকের কাজ কালকের জন্য ফেলে রেখো না।
+@P_PUT
+put to=put to death, put to sleep হয়; একা স্থগিত অর্থে নয়।
+put left=চালু phrasal verb নয়।
+put on=পরা: put on a coat।
+#91
+come up with = ধারণা বা উপায় বের করা; অর্থ: বিক্রি বাড়াতে সে নতুন ধারণা দিল।
+@P_COME
+came up=ওঠা বা আলোচনায় আসা; পরে সরাসরি object বসে না।
+came up on=কাছে আসা; ধারণা বের করা নয়।
+came upon=হঠাৎ খুঁজে পাওয়া: came upon an old coin।
+#92
+take after = দেখতে বা স্বভাবে মেলা; subject একবচন, তাই takes।
+@P_TAKE
+take after=subject The girl একবচন, verb-এ s লাগবে।
+look after=দেখাশোনা করা; তা ছাড়া একবচনে looks।
+took up=শুরু করা বা জায়গা নেওয়া: took up singing।
+#93
+call at + জায়গা; ব্যাংক একটি জায়গা।
+@P_CALL
+in=call in মানে ডেকে আনা।
+on=call on + ব্যক্তি: called on the manager।
+up=call up মানে ফোন করা।
+#94
+stand by = পাশে থাকা; অর্থ: বাবা-মা সব সময় আমার সিদ্ধান্তের পাশে থাকেন।
+@P_BACK
+with=stand with মানে একই পক্ষে থাকা; decision-এর সঙ্গে প্রচলিত stand by।
+at=stand at মানে পরিমাণে থাকা: The score stands at 50।
+along=stand along হয় না; along বসে get along-এ।
+#95
+be made up of = গঠিত; অর্থ: দলটি এগারো জন খেলোয়াড় নিয়ে।
+@P_MAKE
+made of=জিনিসের উপাদান: made of wood; দলের সদস্য বোঝাতে made up of।
+made up=বানিয়ে বলা: a made-up story; of ছাড়া অসম্পূর্ণ।
+made=শুধু made দিয়ে অর্থ হয় না।
+#96
+object it একটি pronoun, তাই fill ও in-এর মাঝে; form-এ fill in, পাত্রে fill up।
+@P_FILL
+fill it up=পাত্র বা ট্যাংক ভরা: Fill up the tank।
+fill up it=pronoun শেষে বসে না।
+fill in it=pronoun শেষে বসে না।
+#97
+যত্ন নেওয়া, দেখাশোনা করা; She looks after her old parents।
+@P_LOOK
+look behind=পেছনে তাকানো; after-এর সরাসরি অর্থ।
+look down upon=ঘৃণা করা বা ছোট ভাবা।
+respect=শ্রদ্ধা করা; look up to।
+search for=খোঁজা; look for।
+#98
+কথা রুপা, নীরবতা সোনা; বেশি বলার চেয়ে চুপ থাকা ভালো।
+@PROV
+Divine=স্বর্গীয়; To err is human, to forgive divine প্রবাদের শব্দ।
+Glitter=ঝলমল করা, verb; All that glitters is not gold প্রবাদের শব্দ।
+Simple=সরল; silver-এর সঙ্গে তুলনা মেলে না।
+#99
+এক পয়সা বাঁচানো মানে এক পয়সা আয়; সঞ্চয়ই উপার্জন।
+@PROV
+wasted=নষ্ট; বিপরীত অর্থ।
+spent=খরচ; বিপরীত অর্থ।
+lost=হারানো; বিপরীত অর্থ।
+#100
+মেঘের কিনারায় রুপালি আলো, তেমনি দুঃখের মধ্যেও ভালো কিছু থাকে।
+@PROV
+wealth is hidden=সম্পদ লুকানো; silver দেখে ভুল।
+trouble never ends=বিপদ শেষ হয় না; উল্টো ভাব, It never rains but it pours কাছাকাছি।
+clouds bring rain=মেঘে বৃষ্টি; সরাসরি অর্থ।
+#101
+গড়ানো পাথরে শেওলা জমে না; বারবার কাজ বদলালে উন্নতি বা সঞ্চয় হয় না।
+@PROV
+energy=শক্তি; প্রবাদের শব্দ নয়।
+water=পানি; Still waters run deep আলাদা প্রবাদ।
+stability=স্থিরতা; ভাবের কাছাকাছি, তবে প্রবাদের শব্দ নয়।
+#102
+বিদ্যা অর্জনের সহজ পথ নেই; Euclid রাজা Ptolemy-কে জ্যামিতি নিয়ে এমন কথা বলেন।
+@PROV
+by=by road মানে সড়কপথে।
+from=from দিয়ে শুরু বোঝায়, গন্তব্য নয়।
+for=for learning মানে শেখার জন্য; road-এর পরে to।
+#103
+সময়ের এক ফোঁড়, অসময়ের দশ ফোঁড়; সময়মতো ছোট কাজ বড় ক্ষতি বাঁচায়।
+@PROV
+ten=বাংলা প্রবাদে দশ, ইংরেজিতে নয়; এখানেই ভুল হয়।
+eight=প্রবাদের সংখ্যা নয়।
+seven=প্রবাদের সংখ্যা নয়।
+#104
+Slow and steady এক ভাব, তাই একবচন verb wins; কচ্ছপ ও খরগোশের গল্প।
+@PROV
+win=দুই বিশেষণ দেখে বহুবচন ধরা ভুল।
+won=চিরন্তন কথা, তাই present tense।
+winning=একা মূল verb হয় না।
+#105
+সঙ্গী দেখে মানুষ চেনা যায়; keep company = মেশা।
+@PROV
+cattle=গবাদিপশু; keep cattle মানে পশু পালন।
+servants=চাকর; keep servants হয়, প্রবাদের শব্দ নয়।
+friends=অর্থ কাছাকাছি, তবে keep friends নয়, make friends; প্রবাদের শব্দ company।
+#106
+in + greater + numbers; অর্থ: সারা বিশ্বে আরও বেশি মানুষ না খেয়ে থাকছে।
+@PHR
+greater in numbers=শব্দের ক্রম ভুল।
+in more numbers=numbers-এর সঙ্গে large, great, small বসে, more নয়।
+more numerously=চালু ব্যবহার নয়; adjective numerous হয়।
+#107
+let alone = তো দূরের কথা; অর্থ: সে আমার নামই বলতে পারে না, ঠিকানা তো দূরের কথা। একই অর্থ much less, not to speak of।
+@LIEU
+let telling=চালু phrase নয়।
+whether=কিনা; whether … or।
+whereas=অথচ; দুই clause-এর বৈপরীত্য।
+#108
+অনির্দিষ্টকালের জন্য; লাতিন, অর্থ দিন ছাড়া। Parliament was adjourned sine die।
+@FOREIGN
+half-heartedly=অনিচ্ছায়; আধা মনে।
+doubtfully=সন্দেহের সঙ্গে; with a grain of salt।
+on a fixed date=নির্দিষ্ট তারিখে; বিপরীত অর্থ।
+#109
+প্রথম ভাষণ; আরও maiden voyage, maiden over, maiden century।
+@I_TALK
+Last speech=শেষ ভাষণ; farewell speech।
+Late speech=দেরির ভাষণ; অর্থ মেলে না।
+Secondary speech=গৌণ ভাষণ; অর্থ মেলে না।
+#110
+খুব দ্রুত; He finished the work in no time।
+@I_TIME
+ahead of time=নির্ধারিত সময়ের আগে; before time।
+at the best of times=সবচেয়ে ভালো সময়েও।
+in good time=হাতে সময় রেখে।
+#111
+মুক্ত, ধরা পড়েনি; The thief is still at large। আরেক অর্থ সাধারণভাবে: the people at large।
+@I_STATE
+Confined=আটক; বিপরীত অর্থ।
+Imprisoned=কারাবন্দি; behind bars।
+Chained=শিকলে বাঁধা; in chains।
+#112
+because of-এর পরে noun phrase (his talent)।
+@BEC
+because his talent=because-এর পরে clause লাগে।
+because of he is talented=because of-এর পরে clause বসে না; because he is talented হতো।
+because talented=subject ও verb বাদ গেছে।
+#113
+in lieu of = instead of; ফরাসি lieu মানে জায়গা।
+@LIEU
+মূলভাব=gist, theme।
+আদর্শ=ideal, model।
+যথাবিহিত=in due form, due।
+#114
+কীভাবে চলছে তা বলে, verb moving-কে বিশেষিত করে।
+@PHR
+adjective phrase=noun-কে বিশেষিত করে: a train fast enough to win।
+verb phrase=এখানে is moving।
+noun phrase=এখানে The train।
+#115
+সন্তান না রেখে; আইনে issue মানে সন্তান। He died without issue।
+@LIEU
+no mother=মাতৃহীন; motherless।
+without wealth=সম্পদহীন; penniless।
+Illiterate=নিরক্ষর; unlettered।
+#116
+moving verb-এর গুণ বোঝায়, তাই adverbial phrase।
+@PHR
+adjective phrase=noun-এর গুণ বোঝায়; এখানে train-এর নয়, চলার।
+verb phrase=এখানে is moving।
+preposition phrase=preposition দিয়ে শুরু: on time।
+#117
+পরিবর্তে; He gave me a cheque in lieu of cash।
+@LIEU
+in favour of=পক্ষে: voted in favour of the bill।
+in addition of=শুদ্ধ রূপ in addition to: এ ছাড়াও।
+in spite of=সত্ত্বেও: in spite of rain।
+because of=কারণে: because of rain।
+#118
+স্প্যানিশ হয়ে ইংরেজিতে এসেছে; মূল সম্ভবত সোয়াহিলি dinga। রোগ ছড়ায় এডিস মশা।
+@LOAN
+English word=ইংরেজি নিজস্ব শব্দ: house, bread, water।
+Greek word=গ্রিক শব্দ: phobia, chorus।
+Arabic word=আরবি শব্দ: algebra, alcohol।
+#119
+ছদ্মনাম; ফরাসি, অর্থ কলমের নাম; যেমন Mark Twain, George Eliot, বনফুল।
+@FOREIGN
+Pencil name=plume মানে পালক বা কলম; pencil নয়।
+Unreal name=alias বা false name; লেখকের নাম বোঝাতে pen name।
+None=সঠিক অর্থ অপশনে আছে।
+#120
+শিয়াল চতুরতার প্রতীক; অর্থ: শিয়ালের মতো ধূর্ত।
+@SIMI
+lamb=as gentle as a lamb: ভেড়ার ছানার মতো শান্ত।
+lark=as happy as a lark: খুব হাসিখুশি।
+horse=as strong as a horse: ঘোড়ার মতো শক্তিশালী।

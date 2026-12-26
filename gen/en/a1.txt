@@ -1,0 +1,908 @@
+#0
+be married to = কারও সঙ্গে বিবাহিত থাকা; অর্থ: তিনি এক ধনী লোকের স্ত্রী।
+@TO NOP
+marry=subject She, তাই marries হতো: She marries a rich man; preposition লাগে না।
+is married=পরে ব্যক্তির নাম এলে to লাগে; শুধু She is married ঠিক।
+married off=বিয়ে দেওয়া: He married off his daughter।
+#1
+absent from = অনুপস্থিত; অর্থ: তুমি সভায় কেন ছিলে না?
+@FROM
+~absent _
+in=present-এর পরে চলে (present in class), absent-এর পরে নয়।
+at=present at the meeting ঠিক; absent-এর পরে নয়।
+#2
+ব্যক্তির ওপর রাগ বোঝাতে with; her একজন ব্যক্তি।
+@ANG WITH
+~angry _
+about=বিষয়ের ক্ষেত্রে বসে: angry about the delay।
+for=কারণ বোঝায়: angry with her for lying।
+#3
+interested in = আগ্রহী; অর্থ: সাইকেল চালানোয় তার আগ্রহ নেই।
+@IN
+~interested _
+for=interest নয়, passion বা zeal-এর পরে বসে: passion for cycling।
+#4
+insight into = গভীর ধারণা; evidence of = প্রমাণ।
+@OF IN
+on/of=insight on চলে না; on বসে comment on, research on-এ।
+in/for=insight in চলে না; evidence for চলে, তবে প্রথম অংশ ভুল।
+about/for=insight about চলে না; about বসে information about-এ।
+#5
+accuse of = অভিযোগ করা; অর্থ: লোকটির বিরুদ্ধে পার্স চুরির অভিযোগ ওঠে।
+@ACC
+by=যে অভিযোগ করে তার আগে: accused by the police।
+with=charge-এর পরে: charged with stealing।
+for=blame বা arrest-এর পরে: arrested for stealing।
+#6
+be married to; অর্থ: ডাক্তারের সঙ্গে তার বিয়ে হয়েছে।
+@TO NOP
+~married _
+with=বাংলা সঙ্গে থেকে এই ভুল হয়; married with two children মানে বিবাহিত, দুই সন্তান আছে।
+by=যিনি বিয়ে পড়ান: married by a priest।
+#7
+alternative to = বিকল্প; অর্থ: প্রশিক্ষণের কোনো বিকল্প নেই।
+@TO
+~alternative _
+than=other than বা rather than হয়, alternative than নয়।
+#8
+দেশ, বিভাগ ও বড় শহরের আগে in।
+@POSX
+of=মালিকানা বা অংশ: the capital of Bangladesh।
+to=যাওয়ার দিক: He went to Bangladesh।
+with=সঙ্গে থাকা: He lives with his parents।
+#9
+abide by = মেনে চলা; অর্থ: আইন আমাদের মানতেই হবে। একই অর্থ: obey, comply with, adhere to।
+@BY
+in=abide in মানে কোথাও বাস করা, পুরোনো ব্যবহার।
+with=মেনে চলা অর্থে comply with; abide-এর পরে নয়।
+on=on বসে insist on, depend on-এ।
+#10
+accuse of = অভিযোগ করা; অর্থ: তার বিরুদ্ধে চুরির অভিযোগ আনা হয়।
+@ACC
+for=punished for stealing বা arrested for stealing হয়।
+by=অভিযোগকারীর আগে: accused by the owner।
+with=charged with stealing হয়।
+#11
+in accordance with = অনুযায়ী; অর্থ: তাঁর পরামর্শমতো বোনের বাড়ি যাওয়া উচিত।
+@WITH
+~in accordance _
+to=according to his advice হয়; accordance-এর পরে with।
+#12
+heart failure রোগ বা সরাসরি কারণ, তাই of।
+@DIE
+by=অপঘাত ও উপায়: by poison, by accident।
+in=জায়গা বা অবস্থা: died in hospital, in battle।
+on=দিন বা তারিখ: died on Friday।
+#13
+in five minutes = পাঁচ মিনিট পরে; তাড়া দেওয়ার কথা।
+@TIME
+on=দিন ও তারিখের আগে: on Sunday।
+by=ঘড়ির শেষ সীমা: by 5 o'clock।
+for=কতক্ষণ ধরে: We walked for five minutes।
+#14
+rolled-up newspaper মারার উপকরণ, তাই with।
+@WITH
+by=যে মারে তার আগে: The fly was killed by me।
+through=ভেতর দিয়ে: through the window।
+from=উৎস: a page from a newspaper।
+#15
+count upon বা count on = ভরসা করা; অর্থ: তোমার সাহায্যের ওপর ভরসা করি।
+@ON
+~count _
+for=count for মানে গুরুত্ব থাকা: It counts for nothing।
+#16
+pride oneself on = গর্ব করা; অর্থ: ভদ্রমহিলা নিজের সৌন্দর্য নিয়ে গর্বিত।
+@PRI ON
+for=for বসে famous for, praise for-এ: famous for her beauty।
+at=at বসে good at, surprised at-এ।
+with=with বসে satisfied with, pleased with-এ।
+#17
+ঘড়ি অনুযায়ী বোঝাতে by; উত্তর: It is ten by my watch।
+@TIME
+in=ঘড়ির ভেতরের জিনিস: a battery in the watch।
+at=ঘড়ির সময়ের আগে: at ten o'clock।
+with=সঙ্গে থাকা: a man with a watch।
+#18
+adhere to = দৃঢ়ভাবে মেনে চলা; অর্থ: সে কোনো নীতি মানে না। noun: adherence।
+@TO
+~adhere _
+by=মেনে চলা অর্থে abide by; adhere-এর পরে নয়।
+#19
+গতির হার বোঝাতে at; অর্থ: ট্রেনটি ঘণ্টায় চল্লিশ মাইল বেগে চলছে।
+@AT PER
+on=on বসে লাইনের ওপর: The train runs on rails।
+to=গন্তব্য: The train runs to Dhaka।
+for=দূরত্ব বা সময়জুড়ে: ran for forty miles।
+#20
+দুই ভাইবোন বা দুই শিশু, তাই between।
+@BET
+among=দুইয়ের বেশি হলে: among the three children।
+over=over বসে cry over, preside over-এ।
+in between=মাঝখানের জায়গা; পরে noun এলে শুধু between।
+#21
+ভিন্ন ধরনের জিনিসে উপমা, তাই to; রাগ আর আগুন আলাদা জিনিস।
+@COMP
+into=ভেতরে ঢোকা বা বদলে যাওয়া: turn into ash।
+against=বিপক্ষে: against the law।
+within=সীমার ভেতরে: within an hour।
+#22
+discuss-এর পরে সরাসরি object; অর্থ: তিনি বিষয়টি আলোচনা করলেন।
+@NOP
+He discussed about the matter.=about বসে verb talk-এর পরে বা noun discussion-এর পরে।
+He discussed over the matter.=over বসে talk over-এ: They talked over the matter।
+He discussed on the matter.=on বসে comment on বা a discussion on-এ।
+#23
+get to = পৌঁছানো; অর্থ: পরীক্ষার আধা ঘণ্টা আগে কেন্দ্রে পৌঁছাতে হবে।
+@GET
+at=get at মানে নাগাল পাওয়া বা ইঙ্গিত করা; পৌঁছানো অর্থে arrive at।
+in=get in মানে গাড়িতে ওঠা বা ঢোকা: get in the car।
+into=get into মানে ঢোকা বা জড়িয়ে পড়া: get into trouble।
+#24
+solution to = সমাধান; একই গঠন answer to, key to।
+@TO
+of=solution of বলতে রসায়নের দ্রবণ: a solution of salt।
+for=remedy for, cure for হয়: a cure for cancer।
+about=about বসে information about, idea about-এ।
+#25
+adhere to = লেগে থাকা বা মেনে চলা; একই অর্থ: stick to, abide by।
+@TO
+~adhere _
+by=abide by any principle হয়।
+#26
+সুযোগের সঙ্গে দায়িত্ব আসে; With great power comes great responsibility-এর মতো গঠন। Preposition দিয়ে শুরু, তাই verb আগে (inversion)।
+@WITH
+From=উৎস বোঝায়: From milk comes butter।
+Before=আগে বোঝায়, অর্থ মেলে না।
+Without=উল্টো অর্থ হয়: সুযোগ ছাড়া দায়িত্ব।
+#27
+glance at = এক পলক তাকানো; অর্থ: গনি সাহেব একবার আমাদের দিকে তাকালেন।
+@AT LOOK
+~glanced _
+down=নিচের দিকে তাকানো; পরে সরাসরি us বসে না।
+up=ওপরের দিকে তাকানো; পরে সরাসরি us বসে না।
+#28
+but = except; অর্থ: করিম ছাড়া কেউ পথ চিনত না।
+@EXC
+without=সঙ্গে না থাকা: We cannot go without Karim।
+only=কেবল; Only Karim knew the way হতো।
+that=clause জোড়ে; এখানে Karim-এর আগে বসে না।
+#29
+fall off = ওপর থেকে পড়ে যাওয়া; অর্থ: সে সাইকেল থেকে পড়ে যায়।
+@POSX
+upon=fall upon মানে ঝাঁপিয়ে পড়া: The army fell upon the enemy।
+over=fall over মানে হোঁচট খেয়ে উল্টে পড়া: fell over a stone।
+of=of দিয়ে সরে যাওয়া বোঝায় না।
+#30
+মাসের আগে in।
+@TIME
+on=তারিখ থাকলে: on 21 February।
+at=ঘড়ির সময়ে: at 7 a.m.
+by=শেষ সীমা: by February।
+#31
+good for = উপকারী; অর্থ: সবজি স্বাস্থ্যের জন্য ভালো।
+@FOR
+of=good of দিয়ে প্রশংসা: It is good of you to help।
+in=rich in, weak in হয়: rich in vitamins।
+on=on দিয়ে উপকারী বোঝায় না।
+#32
+contingent on বা upon = নির্ভরশীল; অর্থ: অভিযানের সফলতা অনুকূল আবহাওয়ার ওপর নির্ভর করে।
+@ON
+~contingent _
+under=অবস্থা বোঝায়: under favourable conditions; contingent-এর পরে নয়।
+#33
+aptitude for = প্রবণতা বা স্বাভাবিক দক্ষতা; অর্থ: জটিল অঙ্ক সমাধানের দক্ষতা সবাইকে মুগ্ধ করে।
+@FOR GER
+~aptitude _
+in=skill in, proficiency in হয়: skill in solving।
+#34
+rich in = সমৃদ্ধ; অর্থ: বাংলাদেশ প্রাকৃতিক গ্যাসে সমৃদ্ধ।
+@IN
+~rich _
+of=full of natural gas হয়; rich-এর পরে নয়।
+#35
+a long time সময়ের দৈর্ঘ্য; অর্থ: তিনি অনেকক্ষণ কিছু বললেন না।
+@SIN
+after=পরে বোঝায়: after a long time he spoke।
+during=ঘটনার নামের আগে: during the meeting।
+since=শুরুর সময়ের আগে: since morning।
+#36
+ঘড়ি অনুযায়ী বোঝাতে by your watch।
+@TIME
+What is the time in your watch?=in বোঝায় ঘড়ির ভেতরে।
+What is the time into your watch?=into বোঝায় ভেতরে ঢোকা।
+What is the time at your watch?=at বসে ঘড়ির সময়ের আগে: at ten o'clock।
+#37
+পরে a while (noun phrase), তাই preposition; অর্থ: কিছুক্ষণ পর তারা পৌঁছাল।
+@PART
+adverb=পরে কিছু থাকে না: They lived happily ever after।
+noun=after কখনো noun হয় না।
+conjunction=পরে clause থাকে: After he left, I came।
+#38
+comment on = মন্তব্য করা; অর্থ: গবেষণাটির নৈতিক দিক নিয়ে মন্তব্য করতে তিনি অনিচ্ছুক ছিলেন।
+@ON
+~comment _
+to=reluctant to-এর to আলাদা; ব্যক্তির আগে বসে: comment to reporters।
+#39
+like + noun = মতো; অর্থ: সে বানরের মতো গাছে উঠতে পারে।
+@LIKE
+as=পেশা বা ভূমিকা: He works as a guard; মতো অর্থে পরে clause লাগে।
+as if=পরে clause: as if he were a monkey।
+similar to=adjective, noun-এর গুণ বোঝায়: His hat is similar to mine।
+#40
+kind to = সদয়; অর্থ: হাজী মুহম্মদ মুহসীন গরিবদের প্রতি সদয় ছিলেন। একই গঠন cruel to, polite to, helpful to।
+@TO COM
+happy at=ঘটনায় খুশি: happy at the news; ব্যক্তির প্রতি আচরণ নয়।
+helpful for=ব্যক্তির আগে helpful to; for বসে কাজে: helpful for learning।
+annoyed by=বিরক্ত হওয়া; অর্থ উল্টো।
+#41
+expert in + বিষয়; অর্থ: আনোয়ার সাহেব পদার্থবিজ্ঞানে বিশেষজ্ঞ।
+@IN AT
+~expert _
+with=যন্ত্র ব্যবহারে চলে: expert with a camera; বিষয়ের আগে in।
+#42
+admit of = সুযোগ রাখা; অর্থ: তোমার আচরণে অজুহাতের কোনো সুযোগ নেই।
+@OF
+for=for বসে responsible for, excuse for-এ: an excuse for being late।
+at=admit at দিয়ে জায়গা বোঝায়, এ অর্থ নয়।
+from=from বসে absent from, prevent from-এ।
+#43
+after অর্থে, পরে noun (the incident); অর্থ: ঘটনার পর তিনি মারা যান।
+@PART
+adjective=noun-এর আগে বসে: the following day।
+adverb=verb-এর গুণ বোঝায়; এখানে পরে object আছে।
+noun=অনুসারী দল: He has a large following।
+#44
+Friday last শুরুর সময়, সঙ্গে has been; অর্থ: গত শুক্রবার থেকে তিনি অসুস্থ।
+@SIN
+from=simple tense-এ বা to-সহ: from Friday to Sunday।
+on=একটি দিনের ঘটনা: He fell ill on Friday।
+in=মাস বা বছর: in June।
+#45
+triumph over = জয়ী হওয়া; অর্থ: মিথ্যার ওপর সত্যের জয় হয়।
+@OVER
+~triumph _
+#46
+consist in = নিহিত থাকা; অর্থ: সন্তুষ্টিতেই সুখ।
+@CONS IN
+for=consist for হয় না; for বসে search for-এ: search for happiness।
+of=গঠিত হওয়া: A week consists of seven days; সুখ সন্তুষ্টি দিয়ে তৈরি বস্তু নয়।
+with=মিল থাকা: consist with the facts।
+#47
+মাস ও বছরের আগে in; তারিখ থাকলে on 14 April 2026।
+@TIME
+on=নির্দিষ্ট দিন বা তারিখে।
+at=ঘড়ির সময়ে।
+since=perfect tense-এর সঙ্গে: He has been here since April।
+#48
+on foot = পায়ে হেঁটে; foot একবচন থাকে।
+@TRAV
+by walking=ভ্রমণ বোঝাতে চালু ব্যবহার নয়; by walking দিয়ে উপায় বোঝায়: lost weight by walking।
+on their feet=দাঁড়িয়ে থাকা বা সুস্থ হয়ে ওঠা; অর্থ আলাদা।
+by foot=যানবাহনে by; পা যান নয়, তাই on।
+#49
+laugh at = উপহাস করা; অর্থ: গরিবদের নিয়ে হেসো না।
+@AT COM
+over=laugh over মানে কোনো কথা মনে করে হাসা: laughed over old stories।
+on=smile on মানে সহায় হওয়া: Fortune smiled on him।
+for=laugh for joy: আনন্দে হাসা।
+#50
+insist on + verb-ing; অর্থ: সে সেখানে যাওয়ার জন্য জোর করল।
+@ON GER
+~insist _
+to=insist-এর পরে to + verb বসে না; agree to go হয়।
+#51
+senior-এর পরে than নয়, to; অর্থ: তিনি আমার চেয়ে জ্যেষ্ঠ।
+@THAN
+of=senior-most of all ছাড়া চলে না; of বসে superlative-এ: the oldest of us।
+from=different from হয়: different from me।
+than=comparative-এ বসে: older than me।
+#52
+compensate + ব্যক্তি + for + ক্ষতি; অর্থ: তিনি তোমার ক্ষতি পুষিয়ে দেবেন।
+@FOR
+to=ব্যক্তির আগেও লাগে না, ক্ষতির আগেও নয়।
+with=কী দিয়ে পোষানো হবে: compensate you with money।
+against=insure against হয়: insured against loss।
+#53
+look at = তাকানো; অর্থ: সে ছবিটির দিকে তাকাল।
+@LOOK
+to=look to মানে ভরসা করা: look to God for help।
+in=look in মানে অল্প সময়ের জন্য দেখা করতে যাওয়া।
+after=দেখাশোনা করা: look after the baby।
+#54
+jump off = ওপর থেকে লাফিয়ে নামা; অর্থ: বিড়ালটি চেয়ার থেকে লাফিয়ে পালাল।
+@POSX
+in=ভেতরে লাফ: jump in the water।
+out=পরে of লাগে: jumped out of the window।
+at=jump at মানে সুযোগ লুফে নেওয়া: jumped at the offer।
+#55
+by + ঘড়ি = ঘড়ি অনুযায়ী; উত্তরে: It is five by my watch।
+@TIME
+in=in দিয়ে ভেতরে বোঝায়।
+at=at বসে সময়ের আগে: at five।
+to=কত বাকি বোঝায়: ten minutes to five।
+#56
+insist on + possessive + verb-ing; অর্থ: আমার যাওয়ার জন্য জোর কোরো না।
+@ON GER
+~insist _
+in=persist in হয়: He persisted in going।
+#57
+by = পাশে; O. Henry-র The Gift of the Magi গল্পের Della, স্বামী Jim।
+@POSX
+on=ওপরে লেগে থাকা: a fly on the window।
+up=stand up মানে উঠে দাঁড়ানো; পরে জায়গার নাম বসে না।
+for=stand for মানে বোঝানো: BA stands for Bachelor of Arts।
+#58
+bad at বা good at = অদক্ষ বা দক্ষ; অর্থ: আমি টেনিসে খারাপ নই।
+@AT
+by=by দিয়ে দক্ষতা বোঝায় না; play by the rules হয়।
+to=আচরণ বোঝায়: He was bad to his dog।
+off=badly off মানে গরিব; অর্থ আলাদা।
+#59
+কলম লেখার যন্ত্র, তাই write with; অর্থ: লেখার মতো কলম আমার নেই।
+@WITH
+on=যার ওপর লেখা হয়: paper to write on।
+in=ভাষা বা কালি: write in ink, write in English।
+upon=on-এর আনুষ্ঠানিক রূপ; কলমের ক্ষেত্রে নয়।
+#60
+good at = দক্ষ; অর্থ: সে গণিতে ভালো।
+@AT
+in=weak in, proficient in হয়: weak in mathematics।
+for=উপকারী: good for health।
+on=keen on হয়: keen on mathematics।
+#61
+resemble-এর পরে সরাসরি object; অর্থ: সে দেখতে বাবার মতো।
+@NOP
+He resembles like his father=He looks like his father ঠিক; resemble নিজেই মতো হওয়া বোঝায়।
+He resembles to his father=He is similar to his father ঠিক; noun হলে resemblance to।
+He resembles as his father=as + পেশা বা clause; resemble-এর পরে নয়।
+#62
+অপঘাতে by; অর্থ: তিনি দুর্ঘটনায় মারা যান। শুদ্ধ চালু রূপ in an accident বা by accident।
+@DIE
+of=রোগে: died of fever।
+from=পরোক্ষ কারণে: died from a wound।
+with=die with মানে সঙ্গে নিয়ে মরা: died with honour।
+#63
+appear at an examination = পরীক্ষায় বসা; অর্থ: গত বছর SSC পরীক্ষা দিয়েছি।
+@AT
+in=appear in মানে দেখা দেওয়া: appeared in a film।
+for=sit for the exam হয়।
+on=appear on television হয়।
+#64
+absent from = অনুপস্থিত; noun-ও একই: absence from।
+@FROM
+in=present in class হয়।
+at=present at the meeting হয়।
+out=out of the meeting হলে বেরিয়ে যাওয়া বোঝায়।
+#65
+সোনা দেখে চেনা যায়, তাই made of।
+@MADE
+by=যে বানায়: made by a goldsmith।
+with=মেশানো উপকরণ: a cake made with eggs।
+from=উপাদান বদলে গেলে: paper made from wood।
+#66
+on the phone = ফোনে কথা বলার সময়; অর্থ: আমি ফোনে থাকতে বাচ্চাদের চুপ রাখবে?
+@ON
+with=with দিয়ে যন্ত্র বা সঙ্গী: with my phone।
+in=ফোনের ভেতরে: numbers saved in the phone।
+before=আগে বা সামনে: before the call।
+#67
+compatible with = সামঞ্জস্যপূর্ণ; অর্থ: নতুন নীতি চালু বিধির সঙ্গে মেলে না।
+@WITH
+~compatible _
+to=similar to, equal to হয়।
+#68
+take off the table = টেবিলের ওপর থেকে সরানো।
+@POSX
+over=ওপরে, না লেগে: a lamp over the table।
+out=পরে of লাগে, ভেতর থেকে বের করা: out of the bag।
+of=একা of দিয়ে সরানো বোঝায় না।
+#69
+prevail upon = রাজি করানো; অর্থ: অনেক আলোচনার পর তাঁকে প্রস্তাব মানতে রাজি করাই।
+@ON OVER
+against=prevail against মানে বিপক্ষে জয়ী হওয়া: prevail against the enemy।
+to=prevail-এর পরে to বসে না; persuade him to accept হয়।
+over=prevail over মানে জয়ী হওয়া: Truth prevails over falsehood।
+#70
+good at + verb-ing; অর্থ: জটিল সমস্যা সমাধানে সে দক্ষ।
+@AT GER
+in=interested in solving, skilled in solving হয়।
+with=ব্যক্তি বা জিনিস সামলানো: good with children।
+of=capable of solving হয়।
+#71
+be predicated on বা upon = কোনো ধারণার ভিত্তিতে থাকা; অর্থ: বাইরের সংস্থার বড় আর্থিক সহায়তা মিলবে, এ ধারণার ওপরই সুপারিশগুলো করা।
+@ON
+~predicated _
+#72
+despite + verb-ing; দুই অংশের subject একই (the investigators), সময়ও এক।
+@DES GER
+Despite they were under considerable political pressure, the investigators refused to alter their findings.=despite-এর পরে clause বসে না; Although they were হতো।
+Despite of being under considerable political pressure, the investigators refused to alter their findings.=despite-এর পরে of বসে না; In spite of being হতো।
+Despite having been under considerable political pressure, the investigators had refused to alter their findings.=মূল বাক্যের refused বদলে had refused করা হয়েছে, tense মেলে না।
+#73
+নির্দিষ্ট ট্রেন, আগে the আছে, তাই on।
+@TRAV
+at the=সময়ের আগে at: at 7.30 a.m.; এখানে 7.30 AM ট্রেনের বিশেষণ।
+in the=ছোট গাড়িতে: in the car।
+of the=মালিকানা: the driver of the train।
+#74
+লেখক বোঝাতে by; অর্থ: Shakespeare-এর কোনো বই পড়েছ?
+@BY
+from=উৎস বা জায়গা: a book from the library।
+of=the works of Shakespeare হয়; books-এর সঙ্গে লেখক বোঝাতে by।
+if=conjunction, শর্ত বোঝায়।
+#75
+jump over = ডিঙিয়ে পার হওয়া; অর্থ: সে লাফ দিয়ে দেয়াল পার হলো।
+@OVER POSX
+on=দেয়ালের ওপর উঠে থামা: jumped on the wall।
+upon=ঝাঁপিয়ে পড়া: jumped upon the thief।
+above=ওপরে থাকা, না ছুঁয়ে: a clock above the door।
+#76
+discuss transitive verb, সরাসরি object নেয়।
+@NOP
+He discussed on the matter.=on বসে noun-এর পরে: a discussion on the matter।
+He discussed about the matter.=about বসে talk-এর পরে: He talked about the matter।
+None of the above.=প্রথম বাক্যটি শুদ্ধ।
+#77
+identical with = অভিন্ন; identical to-ও চলে; অর্থ: তোমার মত আমার মতের সঙ্গে এক।
+@WITH
+~identical _
+#78
+hanker after = লালায়িত হওয়া; অর্থ: তারা টাকার পেছনে ছোটে।
+@AFTER
+for=hanker for-ও কিছু অভিধানে আছে; পরীক্ষার প্রচলিত রূপ after; for বসে long for, crave for-এ।
+with=with বসে satisfied with-এ: satisfied with money।
+into=into বসে look into, enquire into-এ।
+#79
+point to = ইঙ্গিত করা; অর্থ: বক্তৃতায় আমাদের কিছু ত্রুটির দিকে ইঙ্গিত ছিল।
+@TO
+towards=দিক বোঝায়: point towards the north; ত্রুটি দেখানোয় to বা point out।
+on=on বসে comment on-এ: comment on our defects।
+by=কাজটি যে করে: pointed out by him।
+#80
+কাঠ পুরো বদলে কাগজ হয়, তাই from।
+@MADE
+on=on দিয়ে উপাদান বোঝায় না; print on paper হয়।
+of=কাঠ চেনা গেলে: a table made of wood।
+by=যে বানায়: made by a mill।
+#81
+on the basis of = ভিত্তিতে; অর্থ: শাখাগুলোর তথ্যের ভিত্তিতে প্রতিবেদন তৈরি হয়।
+@ON
+in=in the light of, in terms of হয়; basis-এর আগে নয়।
+by=by means of হয়।
+at=at the cost of, at the mercy of হয়।
+for=for the sake of, for the purpose of হয়।
+#82
+under pressure = চাপের মধ্যে; একই গঠন under control, under construction, under discussion।
+@UND
+with=with pleasure, with care হয়।
+inside=জায়গার ভেতরে: inside the room।
+within=সীমার ভেতরে: within a week।
+below=মান বা উচ্চতায় নিচে: below zero, below average।
+#83
+দুধ বদলে দই হয়, তাই from।
+@MADE
+by=যে বানায়: made by my mother।
+of=উপাদান চেনা গেলে: made of glass।
+in=জায়গা: made in Bogura।
+#84
+abound with বা in = প্রচুর থাকা; দুটিই শুদ্ধ, প্রচলিত উত্তর with; অর্থ: পদ্মায় প্রচুর ইলিশ।
+@WITH
+for=for বসে famous for-এ: famous for Hilsha।
+in=abound in-ও অভিধানে শুদ্ধ: The river abounds in fish; উত্তরমালায় with।
+of=full of fish হয়; abound-এর পরে নয়।
+#85
+addicted to = আসক্ত; অর্থ: সে জুয়ায় আসক্ত। noun: addiction to।
+@TO GER
+in=indulge in gambling হয়।
+into=into দিয়ে আসক্তি বোঝাতে be into, কথ্য রূপ; addicted-এর পরে নয়।
+of=fond of gambling হয়।
+#86
+prevent + ব্যক্তি + from + verb-ing; একই গঠন stop, prohibit, keep।
+@FROM GER
+to=forbid me to enter হয়; prevent-এর পরে নয়।
+for=punish me for entering হয়।
+of=warn me of danger হয়।
+#87
+capable of + verb-ing; অর্থ: সে কাজটি করতে সক্ষম।
+@OF GER
+to do=able to do হয়।
+for doing=for doing দিয়ে কারণ: praised for doing the task।
+doing=মাঝে of বাদ গেছে।
+#88
+sing somebody to sleep = গান গেয়ে ঘুম পাড়ানো; to ফলাফল বোঝায়, যেমন starve to death।
+@TO
+at=at sleep হয় না; at rest হয়।
+for=sing for somebody মানে কারও জন্য গাওয়া।
+with=কারও সঙ্গে গাওয়া: sang with her baby।
+#89
+by air = বিমানে; article বসে না।
+@TRAV
+through=ভেতর দিয়ে: flew through the air।
+in=in the air মানে শূন্যে।
+with=সঙ্গী বোঝায়: came with her brother।
+#90
+প্রবাদ; অর্থ: যা হয়ে গেছে তা নিয়ে আফসোস করে লাভ নেই।
+@OVER GER
+for=cry for মানে পাওয়ার জন্য কাঁদা: cry for milk।
+on=cry on মানে ভর দিয়ে কাঁদা: cry on his shoulder।
+at=at বসে laugh at, shout at-এ।
+#91
+tired of = বিরক্ত; অর্থ: হাঁটতে হাঁটতে মেধা বিরক্ত।
+@OF GER
+by=চালু রূপ নয়; ক্লান্তির কারণে with বা from।
+with=শরীরের ক্লান্তি: tired with walking; উত্তরমালায় বিরক্তি অর্থের of।
+for=for বসে sorry for-এ।
+#92
+by the fire = আগুনের পাশে; with me = আমার সঙ্গে।
+@POSX WITH
+in, on=in the fire মানে আগুনের ভেতরে।
+of, by=sat of হয় না।
+at, with=at the fire চালু নয়; at বসে at the table-এ।
+#93
+in the interest of = স্বার্থে; অর্থ: নিরাপত্তার স্বার্থে ধূমপান নিষেধ।
+@OF
+for=for the sake of safety হয়।
+with=with a view to হয়।
+to=in addition to হয়।
+#94
+adhere to = মেনে চলা; অর্থ: নিজের নীতিতে অটল থাকতে হবে।
+@TO
+~adhere _
+with=comply with হয়: comply with the rules।
+#95
+comply with = মেনে চলা; অর্থ: নিরাপত্তাবিধি না মানলে প্রাণ যেতে পারে। noun: compliance with।
+@WITH
+to=adhere to, conform to হয়।
+for=for দিয়ে কারণ বোঝায়: fined for breaking rules।
+against=বিপক্ষে: act against the rules।
+#96
+part with = জিনিস ছেড়ে দেওয়া; অর্থ: পৈতৃক সম্পত্তি ছাড়তে তিনি রাজি ছিলেন না।
+@WITH
+from=part from মানে ব্যক্তি থেকে বিদায়: part from a friend।
+to=reluctant to-এর to আগেই আছে।
+at=জায়গা বোঝায়: parted at the station।
+#97
+oblivious of = বেখেয়াল; oblivious to-ও চলে; অর্থ: আর্থিক সংকট যে বাড়ছে, CEO জানতেনই না।
+@OF
+to=আধুনিক অভিধানে oblivious to-ও শুদ্ধ; উত্তরমালায় প্রচলিত রূপ of।
+about=about বসে anxious about, worried about-এ।
+towards=towards বসে attitude towards-এ।
+#98
+good at = দক্ষ; অর্থ: সে দাবায় ভালো।
+@AT
+in=weak in, skilled in হয়।
+on=keen on chess হয়।
+with=সামলানোয় দক্ষ: good with animals।
+#99
+dream of + verb-ing; অর্থ: ফারিয়া নিজের ব্যবসার স্বপ্ন দেখে।
+@OF GER
+to=aspire to হয়: aspire to run a business।
+by=উপায়: earns by running a business।
+in=believe in, succeed in হয়।
+#100
+রোগে মৃত্যু, তাই of।
+@DIE
+off=die off মানে একে একে মরে শেষ হওয়া।
+with=die with Covid মানে মৃত্যুর সময় রোগটি শরীরে ছিল, কারণ নাও হতে পারে।
+by=অপঘাতে: by accident।
+#101
+of repute = খ্যাতিমান; of + noun = adjective।
+@OF
+with=a scholar with a good reputation হয়; repute-এর আগে of।
+for=famous for his books হয়।
+in=in good repute চলে, কিন্তু a scholar-এর পরে নয়।
+#102
+talk over = খুঁটিয়ে আলোচনা করা; অর্থ: তারা একটি গোপন বিষয় নিয়ে আলোচনা করছে।
+@OVER
+about=talk about-ও শুদ্ধ, সাধারণ কথা বলা; উত্তরমালায় phrase talk over।
+on=বক্তৃতার বিষয়: a talk on climate।
+for=কতক্ষণ বা কার পক্ষে: talk for an hour।
+#103
+গতির হার, তাই at; অর্থ: ট্রেনটি ঘণ্টায় চল্লিশ মাইল বেগে চলছে।
+@AT PER
+on=on rails: লাইনের ওপর।
+to=গন্তব্য: to Chattogram।
+for=মোট দূরত্ব: for forty miles, পরে an hour বসে না।
+#104
+two months সময়ের দৈর্ঘ্য, তাই for।
+@SIN
+since=শুরুর সময়: since June।
+about=প্রায়; for about two months হলে চলত।
+in=কত সময় পরে বা লাগে: finish in two months।
+#105
+divided on = মতভেদে বিভক্ত; অর্থ: বাজেট ভাগ নিয়ে কমিটিতে তীব্র মতভেদ।
+@ON
+by=divided by মানে ভাগ বা কারণ: Ten divided by two।
+with=agree with, busy with হয়।
+at=at issue মানে বিতর্কিত; এ গঠনে নয়।
+for=vote for হয়।
+#106
+যানের আগে article নেই, তাই by।
+@TRAV
+at=at the bus stop হয়।
+on=article থাকলে: on the bus, on a bus।
+with=সঙ্গী: goes with his friend।
+in=in a car, in his car হয়।
+#107
+popular with = কারও কাছে জনপ্রিয়; popular among-ও চলে।
+@WITH
+~popular _
+for=কী কারণে: popular for his novels।
+#108
+accede to = সম্মত হওয়া; অর্থ: তিনি আমার অনুরোধ রাখলেন। একই অর্থ: agree to, consent to।
+@TO
+~accede _
+with=comply with my request হয়।
+#109
+responsible for = কাজের জন্য দায়ী; অর্থ: কাজটির দায়িত্ব তাঁর।
+@FOR
+to=ব্যক্তির কাছে: responsible to the manager।
+with=trusted with, entrusted with হয়।
+at=at work মানে কাজে থাকা।
+#110
+admit of = অবকাশ রাখা; অর্থ: তোমার আচরণ ক্ষমার অযোগ্য।
+@OF
+~admit _
+#111
+preferable to; অর্থ: অসম্মানের চেয়ে মৃত্যু ভালো।
+@THAN
+from=different from হয়।
+of=of বসে superlative-এ: the best of all।
+by=by far মানে অনেক: by far the best।
+#112
+কাঠ বদলে কাগজ হয়, তাই made from।
+@MADE
+Paper is made of wood.=of হলে উপাদান চেনা যায়; কাগজে কাঠ চেনা যায় না।
+Paper is made by wood.=by হলে কাঠ নিজেই কাগজ বানায়, এমন অর্থ হয়।
+Paper is made with wood.=with বসে মেশানো উপকরণে: made with eggs।
+#113
+good at = দক্ষ; অর্থ: সে মাছ ধরায় পটু।
+@AT GER
+in=interested in fishing হয়।
+about=about fishing মানে মাছ ধরা নিয়ে: a book about fishing।
+on=keen on fishing হয়।
+#114
+come of = কোনো বংশে জন্ম; অর্থ: সে সম্মানিত পরিবারের ছেলে। শুদ্ধ শব্দ respectable (সম্মানিত); respectful মানে শ্রদ্ধাশীল।
+@OF
+by=come by মানে পাওয়া: How did you come by this book?
+in=come in মানে ভেতরে আসা।
+on=come on মানে এগিয়ে চলো।
+#115
+belong to = মালিকানা; অর্থ: বইটি তার। continuous tense হয় না।
+@TO
+~belong _
+with=belong with মানে মানানসই জায়গা বা সঙ্গ: These socks belong with those।
+of=a book of hers হয়।
+#116
+capable of; একই অর্থে able to do।
+@OF GER
+to=able to do হয়।
+for=for doing দিয়ে কারণ: paid for doing the work।
+with=busy with the work হয়।
+#117
+on TV = টেলিভিশনে; the বসে না।
+@ON
+at TV=at বসে তাকানোর লক্ষ্যে: look at the TV।
+in TV=চালু ব্যবহার নয়; in a film, in the newspaper হয়।
+in the TV=যন্ত্রটির ভেতরে বোঝায়।
+#118
+take pride in = গর্ব অনুভব করা; অর্থ: সে নিজের সাফল্যে গর্বিত।
+@PRI IN
+with=pleased with his success হয়।
+of=proud of his success হয়।
+on=prides himself on his success হয়।
+#119
+insist on + possessive + gerund।
+@ON GER
+He insisted I to go.=He insisted that I go হতো (subjunctive)।
+He insisted to my going.=objected to my going হয়।
+He insisted for my going.=asked for, waited for হয়; insist-এর পরে on।
+#120
+abstain from = বিরত থাকা; অর্থ: সে ভোট দেওয়া থেকে বিরত থাকল। noun: abstention, abstinence।
+@FROM GER
+~abstain _
+#121
+প্রবাদ: অল্প বিদ্যা ভয়ংকরী; a little = অল্প কিছু; উৎস Alexander Pope, An Essay on Criticism (মূলে learning)।
+@FEW AN
+the, a=the little মানে যেটুকু আছে সবটুকু; প্রবাদের অর্থ নয়।
+a, the=dangerous thing অনির্দিষ্ট একটি জিনিস, তাই a।
+the, the=দুই জায়গাতেই নির্দিষ্ট কিছু বোঝায় না।
+#122
+শহরের নামের আগে সাধারণত the বসে না, এটি ব্যতিক্রম; The Hague নেদারল্যান্ডসে, ICJ-এর শহর।
+@GEO
+a=proper noun-এর আগে a বসলে অর্থ হয় মতো একজন: a Nazrul।
+an=Hague শুরু ব্যঞ্জনধ্বনিতে; অনির্দিষ্টও নয়।
+no article=অন্য শহরে ঠিক: in Dhaka, in London।
+#123
+প্রতি অর্থে a; অর্থ: তিনি সপ্তাহে ছয় দিন কাজ করেন।
+@PER
+in=in a week মানে এক সপ্তাহে; সঙ্গে a লাগত।
+for=কতদিন ধরে: for a week।
+the=the week মানে নির্দিষ্ট সপ্তাহ।
+#124
+university-র শুরু ইউ (ব্যঞ্জনধ্বনি), তাই a।
+@AN
+an=an বসে স্বরধ্বনিতে: an umbrella, an uncle।
+the=নির্দিষ্ট ছাত্র হলে: the university student I met।
+no article=একবচন countable noun একা বসে না।
+#125
+a few + countable বহুবচন = কয়েক মুহূর্ত; অর্থ: অনুপ্রবেশকারী কিছুক্ষণ চুপ করে দাঁড়াল।
+@FEW
+for moments=কত মুহূর্ত বোঝাতে a few লাগে।
+for few time=time uncountable, তাই few বসে না; for some time হয়।
+for the few moments=পরে clause লাগে: for the few moments he had।
+#126
+ভাষা English, article ছাড়া; জাতি the English; অর্থ: সে ইংরেজদের মতো ইংরেজি বলে।
+@LAN LIKE
+She speaks the English like English.=ভাষার আগে the বসেছে, জাতির আগে বাদ গেছে।
+She speaks English like English.=শেষের English জাতি, আগে the লাগবে।
+She speaks the English like the English.=ভাষার আগে the বসে না।
+#127
+happiness uncountable abstract noun, সাধারণ অর্থে; অর্থ: পার্থিব অর্জন চিরস্থায়ী সুখের নিশ্চয়তা দেয় না।
+@UNC
+the=নির্দিষ্ট হলে: the happiness of my family।
+an=uncountable-এর আগে an বসে না।
+a=uncountable-এর আগে a বসে না।
+#128
+প্রথমে শুধু adjective lazy, তাই article নেই; পরে adjective + noun (lazy man), তাই a।
+@AN
+a, a=noun ছাড়া শুধু adjective-এর আগে a বসে না।
+a, the=প্রথমে noun নেই; পরে নির্দিষ্ট কেউ নয়।
+a, no article=দুটিই উল্টো।
+#129
+largest superlative, তাই the।
+@THE GEO
+at=preposition; at the largest বললে অর্থ মেলে না।
+on=preposition; শূন্যস্থানে article দরকার।
+no article=superlative-এর আগে the বা possessive লাগে: my best friend।
+#130
+পরে of his own fate দিয়ে নির্দিষ্ট; অর্থ: মানুষ নিজেই নিজের ভাগ্যের নির্মাতা। Man মানবজাতি অর্থে article ছাড়া।
+@THE
+no article needed=architect countable, একা বসে না।
+a=অনির্দিষ্ট একজন বোঝায়; তা ছাড়া শুরু স্বরধ্বনিতে।
+an=যেকোনো একজন স্থপতি বোঝায়, এখানে একমাত্র।
+#131
+যেকোনো একটি জামা, শুরু ব্যঞ্জনধ্বনিতে, তাই a।
+@AN
+an=স্বরধ্বনিতে বসে: an orange dress।
+the=আগে বলা বা নির্দিষ্ট হলে: the dress in the shop।
+no article=একবচন countable noun একা বসে না।
+#132
+চিকিৎসার জন্য গেছে, তাই hospital-এর আগে article নেই; একটি heart attack, তাই a।
+@HOS
+the, no article=the হলে অন্য কাজে যাওয়া বোঝায়; heart attack countable।
+the, an=heart শুরু ব্যঞ্জনধ্বনিতে, an বসে না।
+no article, the=নির্দিষ্ট কোনো attack-এর কথা আগে বলা হয়নি।
+#133
+নামের মধ্যে States, তাই the।
+@GEO
+an=proper noun, অনির্দিষ্ট নয়।
+a=proper noun, অনির্দিষ্ট নয়।
+no article=একক নামের দেশে: in America, in Japan।
+#134
+honest-এর h উচ্চারণ হয় না, শুরু অ ধ্বনি, তাই an।
+@AN
+a=h উচ্চারিত হলে: a holy man, a house।
+the=নির্দিষ্ট হলে: the honest man I know।
+no article=শুধু He is honest বললে লাগত না।
+#135
+M-এর উচ্চারণ এম, শুরু স্বরধ্বনিতে, তাই an।
+@AN
+a=ব্যঞ্জনধ্বনিতে: a BA, a BSc, a PhD।
+the=ডিগ্রিধারী একজন বোঝাতে the বসে না।
+not applicable=একবচন countable হিসেবে article লাগে।
+#136
+the + জাতীয়তার adjective = পুরো জাতি; verb বহুবচন: The French are polite।
+@LAN COM
+the French language=ভাষা বোঝাতে the ছাড়া French, বা the French language।
+French manners=আচার-আচরণ; the French দিয়ে বোঝায় না।
+French society=সমাজব্যবস্থা; the French মানে মানুষ।
+#137
+the beast = পশুস্বভাব; অর্থ: নিজের ভেতরের পশুত্ব দমন করো।
+@COM
+a=একটি আসল পশু বোঝায়: a beast in the forest।
+an=beast শুরু ব্যঞ্জনধ্বনিতে।
+no article=beast countable, একা বসে না।
+#138
+the mother = মাতৃস্নেহ; অর্থ: তার মধ্যে মায়ের মমতা জেগে উঠল।
+@COM
+A=একজন মা বোঝায়: A mother loves her child।
+An=mother শুরু ব্যঞ্জনধ্বনিতে।
+no article=নিজের মাকে ডাকতে: Mother is cooking।
+#139
+one-eyed-এর শুরু ওয়ান (ব্যঞ্জনধ্বনি), তাই a।
+@AN
+an=an বসে an old man, an only child-এ।
+the=আগে বলা বা নির্দিষ্ট হলে: the one-eyed man again।
+no article=একবচন countable noun একা বসে না।
+#140
+পরের clause who painted this portrait শিল্পীকে নির্দিষ্ট করেছে।
+@THE
+an=যেকোনো একজন: He is an artist।
+no article=একবচন countable noun একা বসে না।
+a=artist শুরু স্বরধ্বনিতে।
+#141
+MP উচ্চারণ এম-পি, শুরু স্বরধ্বনিতে; অর্থ: তিনি একজন সংসদ সদস্য নির্বাচিত হন।
+@AN
+a=ব্যঞ্জনধ্বনিতে: a mayor, a member of parliament।
+the=একটিই পদ হলে article লাগে না: elected President।
+no article needed=একমাত্র পদে: elected chairman; MP অনেকজন।
+#142
+ভাষা article ছাড়া, জাতির আগে the।
+@LAN LIKE
+He speaks the English like English.=the বসেছে ভাষার আগে, দরকার ছিল জাতির আগে।
+He speaks English like English.=জাতি বোঝাতে the English লাগবে।
+He speaks the English like the English.=ভাষার আগে the বসে না।
+#143
+M.A. উচ্চারণ এম-এ, শুরু স্বরধ্বনিতে।
+@AN
+the=ডিগ্রিধারী যেকোনো একজন, নির্দিষ্ট নয়।
+a=ব্যঞ্জনধ্বনিতে: a B.A., a Master of Arts।
+for=preposition; শূন্যস্থানে article দরকার।
+#144
+get the upper hand = প্রাধান্য পাওয়া; অর্থ: শেষে তার ভেতরের পশুত্বই জয়ী হলো।
+@COM
+an=নির্দিষ্ট phrase, an দিয়ে চলে না।
+a=নির্দিষ্ট phrase, a দিয়ে চলে না।
+no article=phrase-টি the ছাড়া অসম্পূর্ণ।
+#145
+three-day adjective, তাই day একবচন ও hyphen; visit countable, তাই a।
+@NUM
+a three-days=adjective হলে noun-এ s বসে না।
+three-days=article নেই, days-ও বহুবচন।
+the three-days=days বহুবচন; সফরটি আগে বলা হয়নি।
+#146
+৭,৬৪১টি দ্বীপের দেশ, দ্বীপপুঞ্জের নামে the; শুদ্ধ বানান Philippines।
+@GEO
+China=একক নাম, the নেই; the People's Republic of China বললে the।
+Indonesia=দ্বীপের দেশ হলেও একক নাম, the নেই।
+Malaysia=একক নাম, the নেই।
+#147
+university-র শুরু ইউ (ব্যঞ্জনধ্বনি), তাই a।
+@AN
+some=বহুবচন বা uncountable-এ: some students।
+an=স্বরধ্বনিতে: an engineering student।
+no article=একবচন countable noun একা বসে না।
+the=নির্দিষ্ট একজন হলে।
+#148
+MA উচ্চারণ এম-এ; অর্থ: তিনি এমএ পাস।
+@AN
+He is the MA.=নির্দিষ্ট একজন বোঝায়, এখানে তা নয়।
+He is a MA.=M অক্ষর ব্যঞ্জন হলেও উচ্চারণ স্বরধ্বনিতে।
+He is MA.=article বাদ গেছে।
+#149
+exciting শুরু স্বরধ্বনিতে, তাই an।
+@AN
+It is a interesting story.=interesting স্বরধ্বনিতে, an লাগবে।
+It is an very interesting story.=article-এর ঠিক পরে very, ব্যঞ্জনধ্বনি, তাই a।
+It is an hard task=hard-এর h উচ্চারিত, তাই a।
+#150
+পাঁজর অনেকগুলো, তার যেকোনো একটি; rib শুরু ব্যঞ্জনধ্বনিতে।
+@AN
+the=একটিই থাকলে বা নির্দিষ্ট হলে: broke the third rib।
+some=বহুবচনে: some ribs।
+to=preposition বা infinitive; article নয়।
+#151
+sole = একমাত্র, তাই the; অর্থ: তিনিই একমাত্র জীবিত।
+@THE
+a=অনেকের একজন হলে: a survivor of the crash।
+an=sole শুরু ব্যঞ্জনধ্বনিতে।
+no article=survivor countable, একা বসে না।
+#152
+heiress (উত্তরাধিকারিণী)-এর h উচ্চারণ হয় না, তাই an; পুরুষ heir।
+@AN
+a=h উচ্চারিত হলে: a hero, a heroine।
+the=নির্দিষ্ট হলে: the heiress to the throne।
+no article=একবচন countable noun একা বসে না।
+#153
+useful শুরু ইউ ধ্বনিতে, তাই a; advice uncountable, তাই piece of।
+@AN UNC
+an=স্বরধ্বনিতে: an important piece of advice।
+many=বহুবচনে: many useful pieces।
+A plenty of=শুদ্ধ রূপ plenty of; একবচন piece-এর আগে বসে না।
+#154
+bread uncountable; অর্থ: নাশতার জন্য কিছু রুটি কিনব।
+@UNC
+A=uncountable-এর আগে বসে না; a loaf of bread হয়।
+The=আগে বলা রুটি হলে; এখানে অনির্দিষ্ট।
+Two=গোনা যায় না; two loaves of bread হয়।
