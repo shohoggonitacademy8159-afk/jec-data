@@ -1,0 +1,68 @@
+%%S_DBL
+জোড়া অক্ষরের বানান:
+• cc + mm: accommodation; mm + ss: commission; mm + tt: committee; ss + ss: possession, assassination; cc + ss: success
+• এক জোড়া: occurrence (cc, rr), appropriate (pp), misspell (ss, ll), embarrass (rr, ss), assignment (ss), commitment (mm), connoisseur (nn, ss), questionnaire (nn)
+• জোড়া নয়: until, imitate, across, disappoint (s একটি, p দুটি)
+%%S_IE
+ie ও ei:
+• সাধারণ নিয়ম: i আগে, e পরে, তবে c-এর পরে উল্টো: believe, achieve, chief; receive, ceiling, deceive
+• ব্যতিক্রম: seize, weird, protein, foreign, leisure, neighbour, height
+• lieutenant-এ ieu: lie + u + tenant মনে রাখুন
+%%S_VOW
+স্বরবর্ণে বেশি হওয়া ভুল:
+• separate (মাঝে a), definite ও definition (finite থেকে i), repetition (pet), privilege (i, i, e, d নেই), grammar (শেষে ar)
+• government (govern + ment), parliament (মাঝে ia), disease (dis + ease), pronunciation (noun নয়, nun), maintenance (ten)
+• mischievous (শেষে vous, vious নয়), gratefulness (grate, great নয়)
+%%S_ENCE
+ance, ence, ible ও able:
+• ence: occurrence, reminiscence, convalescence, existence, independence; ance: acquaintance, maintenance, attendance, appearance
+• ible: incredible, irresistible, responsible, possible; able: reliable, acceptable, profitable, comfortable
+%%S_SIL
+উচ্চারণ হয় না এমন অক্ষর:
+• rhythm (প্রথম h), column (n), conscience ও conscientious (sci), reminiscence (sc), tsunami (t), diarrhoea (h, o), psychology (p)
+• debt (b), knife (k), wrist (w), island (s), receipt (p), autumn (n), pneumonia (p)
+%%S_FR
+ফরাসি থেকে আসা বানান:
+• bureau, bureaucracy (eau), connoisseur, renaissance, questionnaire, lieutenant, etiquette, gazette, cigarette (শেষে tte), restaurant, chauffeur
+• জার্মান: kindergarten (Kinder: শিশু, Garten: বাগান); জাপানি: tsunami (tsu: বন্দর, nami: ঢেউ); ইতালীয়: dilettante
+%%S_GRK
+গ্রিক ও লাতিন মূল ধরে বানান:
+• stereo (দৃঢ়) + typical; idio (নিজস্ব) + syn + crasy; auxilium থেকে auxiliary; super + sedere (বসা) থেকে supersede, একমাত্র sede দিয়ে শেষ
+• cede: precede, concede, recede; ceed শুধু তিনটি: succeed, proceed, exceed
+%%S_BR
+ব্রিটিশ ও আমেরিকান বানান:
+• programme ও program, jewellery ও jewelry, encyclopaedia ও encyclopedia, diarrhoea ও diarrhea, colour ও color, centre ও center
+• ব্রিটিশে noun আলাদা: practice (noun) ও practise (verb); licence ও license; prophecy (noun) ও prophesy (verb) দুই ইংরেজিতেই
+%%G_PAIR
+পুরুষ ও স্ত্রী শব্দের জোড়া:
+• আলাদা শব্দ: bachelor ও spinster, monk ও nun, wizard ও witch, earl ও countess, sir ও madam, bridegroom ও bride, widower ও widow
+• ess যোগে: actor ও actress, poet ও poetess, emperor ও empress, prince ও princess, host ও hostess, heir ও heiress, tiger ও tigress
+• trix যোগে: administrator ও administratrix, prosecutor ও prosecutrix, testator ও testatrix, executor ও executrix
+%%G_ANI
+প্রাণীর পুরুষ ও স্ত্রী:
+• stallion ও mare (ঘোড়া), colt ও filly (বাচ্চা ঘোড়া), dog ও bitch, fox ও vixen, bull বা ox ও cow, boar ও sow (শূকর)
+• stag ও hind, buck ও doe (হরিণ), ram ও ewe (ভেড়া), gander ও goose, drake ও duck, drone ও queen বা bee, lion ও lioness, cock ও hen
+%%G_KIND
+চার লিঙ্গ:
+• Masculine: man, bull; Feminine: woman, cow; Neuter: জড় বস্তু: book, gender, table
+• Common: পুরুষ ও স্ত্রী দুটিই: baby, child, student, teacher, neighbour, orphan, monarch, sovereign, spouse, sibling, parent, friend, cousin, infant, person, puppy
+• কবিতায়: sun, death, time পুরুষ; moon, earth, ship, country স্ত্রী
+%%P_LG
+লাতিন ও গ্রিক শব্দের বহুবচন:
+• um থেকে a: datum ও data, agendum ও agenda, ovum ও ova, bacterium ও bacteria, medium ও media, aquarium ও aquaria, memorandum ও memoranda
+• on থেকে a: criterion ও criteria, phenomenon ও phenomena; us থেকে i: syllabus ও syllabi, radius ও radii, stimulus ও stimuli
+• is থেকে es: crisis ও crises, oasis ও oases, basis ও bases, analysis ও analyses, axis ও axes, hypothesis ও hypotheses
+• a থেকে ae: formula ও formulae; ix বা ex থেকে ices: appendix ও appendices, vertex ও vertices; eau থেকে eaux: bureau ও bureaux
+%%P_IRR
+অনিয়মিত বহুবচন:
+• foot ও feet, tooth ও teeth, goose ও geese; mouse ও mice, louse ও lice; man ও men; child ও children; ox ও oxen; die ও dice
+• brother ও brethren (একই সম্প্রদায়ের ভাই), brothers (আপন ভাই); mongoose-এর বহুবচন mongooses
+%%P_F
+f ও fe দিয়ে শেষ শব্দের বহুবচন:
+• ves হয়: wife ও wives, half ও halves, shelf ও shelves, wolf ও wolves, knife ও knives, leaf ও leaves, thief ও thieves
+• শুধু s হয়: roofs, proofs, chiefs, gulfs, beliefs, safes, cliffs; y-এর আগে ব্যঞ্জন হলে ies: cry ও cries; স্বর হলে s: boys
+%%P_NUM
+বচনে বিশেষ শব্দ:
+• দেখতে বহুবচন, আসলে একবচন: news, mathematics, physics, economics, politics, linguistics, measles, mumps, billiards
+• একবচন ও বহুবচন একই: sheep, deer, fish, series, species, aircraft, salmon, dozen (সংখ্যার পরে)
+• সব সময় বহুবচন: scissors, trousers, spectacles, cattle, police, people; বহুবচন হয় না: furniture, information, software, advice, luggage

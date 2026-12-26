@@ -1,0 +1,52 @@
+accommodation|থাকার জায়গা|c দুটি, m দুটি|S_DBL
+jamboree|স্কাউট সমাবেশ, বড় উৎসব|jam + bor + ee|S_VOW
+incredible|অবিশ্বাস্য|in + cred (বিশ্বাস) + ible|S_ENCE
+stereotypical|গতানুগতিক|stereo + typical|S_GRK
+renaissance|নবজাগরণ|re + naissance (জন্ম), ai ও ss|S_FR
+disease|রোগ|dis + ease: আরামের অভাব|S_VOW
+convalescence|রোগমুক্তির পর সেরে ওঠার সময়|con + val + escence; adjective convalescent|S_ENCE S_SIL
+bureaucracy|আমলাতন্ত্র|bureau + cracy|S_FR
+auxiliary|সহায়ক|x-এর পরে i, l একটি, শেষে iary|S_GRK
+reminiscence|স্মৃতিচারণ|remini + scence; adjective reminiscent|S_ENCE S_SIL
+connoisseur|শিল্পবোদ্ধা, রসজ্ঞ|n দুটি, oi, s দুটি, eur|S_FR S_DBL
+shakespeare|ইংরেজ নাট্যকার, ১৫৬৪–১৬১৬|shake + speare, শেষে e|S_VOW
+gazette|সরকারি প্রজ্ঞাপনপত্র|z একটি, শেষে ette|S_FR
+conscientious|বিবেকবান, কর্তব্যনিষ্ঠ|con + sci + ent + ious; conscience (বিবেক) থেকে|S_SIL
+treacherous|বিশ্বাসঘাতক|trea + cher + ous; noun treachery|S_VOW
+bureau|দপ্তর|b + u + r + eau; বহুবচন bureaux বা bureaus|S_FR
+parsimonious|কৃপণ|parsi + moni + ous; noun parsimony|S_VOW
+tsunami|সমুদ্রের ভূমিকম্পজনিত বিশাল ঢেউ|শুরুতে t, শেষে i|S_FR
+parliament|সংসদ|parlia + ment|S_VOW
+irresistible|অপ্রতিরোধ্য|ir + resist + ible|S_ENCE
+proprietor|মালিক|pro + priet + or; property-র সঙ্গে সম্পর্কিত|S_IE
+lieutenant|সামরিক পদ|lieu (জায়গা) + tenant (ধারক)|S_IE S_FR
+gratefulness|কৃতজ্ঞতা|grate + ful + ness; full নয়, ful|S_VOW
+commission|কমিশন, দস্তুরি|m দুটি, s দুটি|S_DBL
+programme|কর্মসূচি|pro + gramme; আমেরিকান program|S_BR
+appear|দেখা দেওয়া|ap + pear|S_DBL
+repetition|পুনরাবৃত্তি|repeat থেকে, তবে বানানে re + pet + ition|S_VOW
+exemplify|উদাহরণ দেওয়া|example থেকে, তবে a বদলে e|S_VOW
+questionnaire|প্রশ্নমালা|question + naire, n দুটি|S_DBL S_FR
+acquaintance|পরিচিতি|ac + quaint + ance|S_ENCE
+separate|আলাদা|মাঝে a: sep + a + rate|S_VOW
+achievement|অর্জন|achieve + ment; ch-এর পরে ie|S_IE
+assignment|নির্ধারিত কাজ|assign + ment, s দুটি|S_DBL
+precinct|থানা এলাকা|pre + cinct (ঘেরা)|S_VOW
+idiosyncrasy|ব্যক্তিগত বৈশিষ্ট্য|শেষে crasy, cracy নয়|S_GRK
+authoritative|প্রামাণ্য, কর্তৃত্বপূর্ণ|authorit + ative|S_VOW
+etiquette|শিষ্টাচার|t প্রথমে একটি, শেষে ette|S_FR
+misspell|ভুল বানান লেখা|mis + spell, তাই s দুটি|S_DBL
+mischievous|দুষ্টু|mischief থেকে; শেষে vous|S_VOW
+diarrhoea|উদরাময়|dia + rrh + oea; আমেরিকান diarrhea|S_BR S_SIL
+privilege|বিশেষ সুবিধা|privi + lege, d নেই|S_VOW
+ascribe|আরোপ করা|a + scribe (লেখা); ascribe to|S_GRK
+prophesy|ভবিষ্যদ্বাণী করা (verb)|verb-এ s, noun prophecy-তে c|S_BR
+supersede|স্থলাভিষিক্ত হওয়া|super + sede|S_GRK
+incumbent|পদে বহাল ব্যক্তি; কর্তব্য|in + cumb + ent|S_VOW
+rhythm|ছন্দ|একটিও a, e, i, o, u নেই|S_SIL
+kindergarten|শিশু বিদ্যালয়|kinder + garten; garden নয়|S_FR
+government|সরকার|govern + ment|S_VOW
+definition|সংজ্ঞা|de + fin + ition; finite থেকে|S_VOW
+encyclopedia|বিশ্বকোষ|en + cyclo + pedia; ব্রিটিশ encyclopaedia|S_BR
+receive|গ্রহণ করা|c-এর পরে ei|S_IE
+appropriate|উপযুক্ত|p দুটি, পরে pri|S_DBL

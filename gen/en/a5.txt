@@ -1,0 +1,372 @@
+#13
+ভুল বানান; শুদ্ধ dilettante (শখের বশে শিল্পচর্চাকারী), ইতালীয় শব্দ, শেষে ante।
+@S_DBL S_FR
+separate=শুদ্ধ; মাঝে a।
+occurrence=শুদ্ধ; c দুটি, r দুটি।
+accommodate=শুদ্ধ; c দুটি, m দুটি।
+#15
+ভুল বানান; শুদ্ধ jewellery (ব্রিটিশ) বা jewelry (আমেরিকান), অর্থ গয়না।
+@S_BR S_DBL
+Commitment=শুদ্ধ; m দুটি, t একটি করে।
+Disciplinary=শুদ্ধ; discipline থেকে।
+Absorption=শুদ্ধ; absorb থেকে, b বদলে p।
+#47
+ভুল বানান; শুদ্ধ business (ব্যবসা): busi + ness।
+@S_SIL S_VOW
+Column=শুদ্ধ; শেষের n উচ্চারণ হয় না।
+Rhythm=শুদ্ধ; দুটি h।
+Criticism=শুদ্ধ; critic + ism।
+#68
+নারী কৌঁসুলি; tor বদলে trix।
+@G_PAIR
+Prosecutress=ess এখানে বসে না; বসে actress, poetess-এ।
+Prosecutora=ইংরেজিতে এমন শব্দ নেই।
+Prosecuter=prosecutor-এর ভুল বানান।
+#69
+নারী প্রশাসক, বিশেষ করে মৃত ব্যক্তির সম্পত্তির; tor বদলে trix।
+@G_PAIR
+female administrator=ব্যাখ্যামূলক বলা; আলাদা স্ত্রীবাচক শব্দ আছে।
+administratess=এমন শব্দ নেই।
+administrix=মাঝের trat বাদ গেছে; ভুল।
+#70
+রাজা বা রানি দুজনকেই বোঝায়।
+@G_KIND
+Feminine=শুধু নারী হলে queen।
+Neuter=জড় বস্তু নয়।
+Masculine=শুধু পুরুষ হলে king।
+#71
+প্রতিবেশী নারী বা পুরুষ যে কেউ।
+@G_KIND
+Masculine=শুধু পুরুষ বোঝায় না।
+Feminine=শুধু নারী বোঝায় না।
+Neuter=জড় বস্তু নয়।
+#72
+শিশু ছেলে বা মেয়ে দুটিই হতে পারে।
+@G_KIND
+Girl=স্ত্রী; পুরুষ boy।
+Boy=পুরুষ; স্ত্রী girl।
+Man=পুরুষ; স্ত্রী woman।
+#73
+গাভি; পুরুষ bull বা ox।
+@G_ANI
+sir=পুরুষ; স্ত্রী madam।
+buck=পুরুষ হরিণ; স্ত্রী doe।
+drone=পুরুষ মৌমাছি; স্ত্রী queen বা bee।
+#74
+ছাত্র বা ছাত্রী দুটিই বোঝায়।
+@G_KIND
+Girl=স্ত্রী; পুরুষ boy।
+King=পুরুষ; স্ত্রী queen।
+Mother=স্ত্রী; পুরুষ father।
+#75
+কুকুরী; পুরুষ dog।
+@G_ANI
+dog=পুরুষ কুকুর।
+lion=পুরুষ; স্ত্রী lioness।
+bull=পুরুষ; স্ত্রী cow।
+#76
+actor-এর o বাদ দিয়ে ress যোগে।
+@G_PAIR
+Lady actor=চালু স্ত্রীবাচক রূপ নয়।
+Actrine=এমন শব্দ নেই; heroine-এর মতো বানানো।
+Actres=শেষে ss হবে।
+#77
+ভাই বা বোন দুটিই বোঝায়।
+@G_KIND
+Masculine=শুধু পুরুষ হলে brother।
+Feminine=শুধু নারী হলে sister।
+Neuter=জড় বস্তু নয়।
+#78
+tiger-এর e বাদ দিয়ে ress যোগে।
+@G_PAIR G_ANI
+Tygris=ভুল বানান; Tigris ইরাকের নদী।
+Tigerly=এমন শব্দ নেই।
+Tygrees=ভুল বানান।
+#79
+অবিবাহিত নারী; পুরুষ bachelor।
+@G_PAIR
+Boar=পুরুষ শূকর; স্ত্রী sow।
+Peer=অভিজাত পুরুষ; স্ত্রী peeress।
+Parent=common gender; বাবা বা মা।
+#80
+শেয়ালনি; আলাদা শব্দ।
+@G_ANI
+foxy=adjective; ধূর্ত।
+female fox=ব্যাখ্যামূলক বলা; নিজস্ব শব্দ আছে।
+bitch=কুকুরী; তবে bitch-fox-ও কখনো বলা হয়।
+#81
+পূর্ণবয়স্ক পুরুষ ঘোড়া; mare মানে ঘোটকী।
+@G_ANI
+Mermaid=মৎস্যকন্যা; পুরুষ merman।
+Bear=ভালুক; পুরুষ he-bear, স্ত্রী she-bear।
+Dog=কুকুর; স্ত্রী bitch।
+#82
+মাদি হাঁস; পুরুষ drake।
+@G_ANI G_PAIR
+tutor=পুরুষ; স্ত্রী tutoress।
+bachelor=পুরুষ; স্ত্রী spinster।
+prince=পুরুষ; স্ত্রী princess।
+#83
+মহিলা কবি; এখন নারী কবিকেও poet বলা হয়।
+@G_PAIR
+Poetress=মাঝে বাড়তি r; ভুল।
+Female poet=ব্যাখ্যামূলক বলা; ব্যাকরণের রূপ poetess।
+Poet=এটি প্রশ্নের শব্দ নিজেই।
+#84
+এতিম ছেলে বা মেয়ে দুটিই হতে পারে।
+@G_KIND
+Neuter=জড় বস্তু নয়।
+Feminine=শুধু মেয়ে বোঝায় না।
+Masculine=শুধু ছেলে বোঝায় না।
+#85
+ঘোটকী; পুরুষ stallion বা horse।
+@G_ANI
+puppy=common gender; কুকুরছানা।
+drone=পুরুষ মৌমাছি।
+lion=পুরুষ; স্ত্রী lioness।
+#86
+বিপত্নীক পুরুষ; স্ত্রী widow (বিধবা); এখানে পুরুষ শব্দটিই বড়।
+@G_PAIR
+Cow=স্ত্রী; পুরুষ bull।
+Bitch=স্ত্রী; পুরুষ dog।
+Nun=স্ত্রী; পুরুষ monk।
+#87
+সার্বভৌম শাসক; রাজা বা রানি দুটিই।
+@G_KIND
+king=পুরুষ; স্ত্রী queen।
+emperor=পুরুষ; স্ত্রী empress।
+queen=স্ত্রী; পুরুষ king।
+#88
+poet + ess।
+@G_PAIR
+Poetress=মাঝে বাড়তি r; ভুল।
+Lady Poet=ব্যাখ্যামূলক বলা; ব্যাকরণের রূপ poetess।
+Woman Poet=ব্যাখ্যামূলক বলা; ব্যাকরণের রূপ poetess।
+#89
+স্বামী বা স্ত্রী দুজনকেই বোঝায়।
+@G_KIND
+gender=লিঙ্গ; ব্যাকরণের শব্দ, neuter।
+actor=পুরুষ; স্ত্রী actress।
+spinster=স্ত্রী; পুরুষ bachelor।
+#90
+অল্পবয়সী ঘোটকী; পুরুষ colt।
+@G_ANI
+Buck=পুরুষ হরিণ; স্ত্রী doe।
+Count=পুরুষ; স্ত্রী countess।
+Stag=পুরুষ হরিণ; স্ত্রী hind।
+#91
+পুরুষ হরিণ; স্ত্রী hind।
+@G_ANI G_KIND
+Moon=কবিতায় স্ত্রী ধরা হয়।
+Earth=কবিতায় স্ত্রী; Mother Earth।
+Countess=স্ত্রী; পুরুষ count বা earl।
+#92
+স্বামী বা স্ত্রী দুজনকেই বোঝায়।
+@G_KIND G_ANI
+Gander=পুরুষ রাজহাঁস; স্ত্রী goose।
+Drone=পুরুষ মৌমাছি।
+Spinster=স্ত্রী; পুরুষ bachelor।
+#93
+পুরুষ রাজহাঁস।
+@G_ANI
+geese=goose-এর বহুবচন।
+duck=মাদি হাঁস; পুরুষ drake।
+doe=হরিণী; পুরুষ buck।
+#94
+রানি মৌমাছি; চাকে সাধারণত একটিই, ডিম পাড়ে।
+@G_ANI
+Mare=ঘোটকী; পুরুষ stallion।
+Drone=পুরুষ মৌমাছি।
+Buck=পুরুষ হরিণ।
+#95
+শিক্ষক বা শিক্ষিকা দুটিই বোঝায়।
+@G_KIND
+Book=neuter; জড় বস্তু।
+Boy=পুরুষ; স্ত্রী girl।
+Madam=স্ত্রী; পুরুষ sir।
+#96
+সম্রাজ্ঞী; emperor-এর eror বদলে ress।
+@G_PAIR
+Emperior=ভুল বানান।
+Empros=এমন শব্দ নেই।
+Emprossi=এমন শব্দ নেই।
+#97
+roof + s; f থাকলেও ves হয় না।
+@P_F
+Wife's=possessive: স্ত্রীর; বহুবচন wives।
+Shelfs=শুদ্ধ shelves।
+Wolfs=শুদ্ধ wolves।
+#98
+formula-র বহুবচন; formulas-ও চলে।
+@P_LG
+Axis=একবচন; বহুবচন axes।
+Crisis=একবচন; বহুবচন crises।
+Syllabus=একবচন; বহুবচন syllabi।
+#99
+ইঁদুর; ous বদলে ic। কম্পিউটারের mouse-এ mouses-ও চলে।
+@P_IRR
+Mouses=প্রাণীর ক্ষেত্রে ভুল।
+Mouse=একবচন।
+Mices=mice নিজেই বহুবচন, আবার s বসে না।
+#100
+lf থেকে lves।
+@P_F
+halve=verb; অর্ধেক করা।
+halfs=ভুল; f থেকে ves হবে।
+halffs=ভুল বানান।
+#101
+is থেকে es; উচ্চারণ ক্রাইসিজ।
+@P_LG
+Crisises=ভুল; es যোগ হয় না, বদলায়।
+Crisis=একবচন।
+Crisii=ভুল; i হয় us দিয়ে শেষ শব্দে।
+#102
+ডিম্বাণু; um থেকে a।
+@P_LG
+Ovams=এমন শব্দ নেই।
+Ovames=এমন শব্দ নেই।
+Ovums=ভুল; লাতিন নিয়মে um বদলে a।
+#103
+bureau-র ফরাসি বহুবচন; bureaus-ও চলে।
+@P_LG
+Oasis=একবচন; বহুবচন oases।
+Terminus=একবচন; বহুবচন termini।
+Vertex=একবচন; বহুবচন vertices।
+#104
+উকুন; mouse ও mice-এর মতো।
+@P_IRR
+losses=loss (ক্ষতি)-এর বহুবচন।
+louses=ভুল রূপ।
+lich=এ অর্থে শব্দটি নেই।
+#105
+um থেকে a; aquariums-ও চলে।
+@P_LG
+aqua=পানি বা নীলাভ সবুজ রং।
+aquariumes=ভুল; es বসে না।
+aquarias=aquaria নিজেই বহুবচন, আবার s বসে না।
+#106
+cry-এর বহুবচন; y বদলে ies।
+@P_F P_NUM
+News=দেখতে বহুবচন, একবচন verb নেয়।
+Mathematics=বিদ্যার নাম; একবচন।
+Economics=বিদ্যার নাম; একবচন।
+#107
+prince + s; রাজপুত্রেরা।
+@P_NUM P_F
+Actress=একবচন; বহুবচন actresses।
+News=একবচন।
+Princess=রাজকন্যা, একবচন; বহুবচন princesses।
+#108
+goose-এর বহুবচন।
+@P_IRR P_NUM
+News=একবচন।
+Linguistics=ভাষাবিজ্ঞান; একবচন।
+Furniture=uncountable; একবচন।
+#109
+মরূদ্যান; একবচন, বহুবচন oases।
+@P_LG
+media=medium-এর বহুবচন।
+crises=crisis-এর বহুবচন।
+data=datum-এর বহুবচন।
+#110
+oo থেকে ee।
+@P_IRR
+foots=ভুল; foots the bill মানে খরচ দেয় (verb)।
+footes=ভুল রূপ।
+feets=feet নিজেই বহুবচন।
+#111
+oo থেকে ee।
+@P_IRR
+tooths=ভুল রূপ।
+toothes=ভুল রূপ; teethe মানে দাঁত ওঠা।
+tooth=একবচন।
+#112
+bacterium-এর বহুবচন।
+@P_LG P_NUM
+furniture=uncountable; একবচন।
+analysis=একবচন; বহুবচন analyses।
+appendix=একবচন; বহুবচন appendices।
+#113
+মাপকাঠি; on থেকে a।
+@P_LG
+criterions=অভিধানে কম দেখা যায়; পরীক্ষায় criteria।
+criterias=criteria নিজেই বহুবচন।
+criteriae=ভুল; ae হয় a দিয়ে শেষ শব্দে।
+#114
+মরূদ্যান; is থেকে es।
+@P_LG
+Oasies=ভুল বানান।
+Oasises=ভুল; es যোগ হয় না, বদলায়।
+Oasis=একবচন।
+#115
+ous বদলে ic।
+@P_IRR
+Mices=mice নিজেই বহুবচন।
+Mousees=ভুল রূপ।
+Mouses=প্রাণীর ক্ষেত্রে ভুল।
+#116
+us থেকে i; syllabuses-ও চলে।
+@P_LG
+syllabia=ভুল; ia হয় um দিয়ে শেষ শব্দে।
+syllabum=এমন শব্দ নেই।
+none=সঠিক উত্তর অপশনে আছে।
+#117
+পাশা; একবচন die, তবে এখন একবচনেও dice চলে।
+@P_IRR P_LG
+Memorandum=বহুবচন memoranda।
+Stimulus=বহুবচন stimuli।
+Oasis=বহুবচন oases।
+#118
+পদার্থবিজ্ঞান; ics থাকলেও একবচন: Physics is a hard subject।
+@P_NUM
+Boxes=box-এর বহুবচন; x-এর পরে es।
+Data=datum-এর বহুবচন।
+Children=child-এর বহুবচন।
+#119
+uncountable; সংখ্যা বোঝাতে software programs বা pieces of software।
+@P_NUM P_LG
+Spectrum=বহুবচন spectra।
+Basis=বহুবচন bases।
+Stimulus=বহুবচন stimuli।
+#120
+অনুমান বা প্রকল্প; বহুবচন hypotheses।
+@P_LG
+agenda=agendum-এর বহুবচন; এখন একবচন হিসেবেও চলে।
+media=medium-এর বহুবচন।
+syllabi=syllabus-এর বহুবচন।
+#121
+ব্যাসার্ধ; বহুবচন radii।
+@P_LG
+formulae=formula-র বহুবচন।
+agenda=agendum-এর বহুবচন।
+Oases=oasis-এর বহুবচন।
+#122
+আলোচ্যসূচি; একবচন agendum।
+@P_LG
+Datum=একবচন; বহুবচন data।
+Each=একবচন; Each boy is present।
+Every=একবচন noun-এর আগে বসে।
+#123
+um থেকে a, তাই উল্টো করলে um।
+@P_LG
+agendam=ভুল বানান।
+agenden=এমন শব্দ নেই।
+agendus=ভুল; us-এর বহুবচন হতো i।
+#124
+উপাত্ত; um থেকে a।
+@P_LG
+dat=এমন শব্দ নেই।
+datas=ভুল; data নিজেই বহুবচন।
+none=সঠিক উত্তর অপশনে আছে।
+#125
+মাপকাঠি; এক হলে criterion, একাধিক হলে criteria।
+@P_LG
+Criteria=বহুবচন।
+Criterea=criteria-র ভুল বানান।
+Criterium=um নয়, on; গ্রিক শব্দ। এ নামে সাইকেল দৌড় আছে।
+#126
+হাম রোগ; s সব সময় থাকে, তবু verb একবচন: Measles is contagious।
+@P_NUM P_IRR
+horses=একবচন horse।
+men=একবচন man।
+brethren=একবচন brother।

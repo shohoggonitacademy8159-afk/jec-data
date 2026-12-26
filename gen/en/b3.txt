@@ -1,0 +1,109 @@
+%%PHIL
+phil ও mis দিয়ে শব্দ:
+• phile = প্রেমী: bibliophile (বই), Anglophile (ইংরেজ-প্রেমী); philanthropist: মানবহিতৈষী; philatelist: ডাকটিকিট সংগ্রাহক
+• mis = ঘৃণা: misanthrope (মানববিদ্বেষী), misogynist (নারীবিদ্বেষী), misogamist (বিয়েবিরোধী)
+• আরও সংগ্রাহক: numismatist: মুদ্রা সংগ্রাহক; bibliomania: বই জমানোর নেশা
+%%CIDE
+cide দিয়ে শব্দ (হত্যা):
+• genocide: জাতি; homicide: মানুষ; suicide: নিজে; regicide: রাজা; patricide: বাবা; matricide: মা; fratricide: ভাই; infanticide: শিশু
+• insecticide, pesticide: পোকা; germicide: জীবাণু; herbicide: আগাছা
+%%CRAC
+cracy ও archy দিয়ে শব্দ (শাসন):
+• democracy: জনগণ; autocracy: একজন; aristocracy: অভিজাত; plutocracy: ধনী; bureaucracy: আমলা; meritocracy: মেধাবী; theocracy: ধর্মীয় নেতা
+• monarchy: রাজা; oligarchy: অল্প কয়েকজন; anarchy: শাসনহীনতা; kleptocracy: চোর; gerontocracy: বৃদ্ধ
+%%MIGR
+দেশ বদল বোঝাতে:
+• emigrant: নিজের দেশ ছেড়ে যান (exit); immigrant: নতুন দেশে আসেন (in); একই লোক দুই দেশের চোখে দুই নাম
+• migrant: কাজের জন্য জায়গা বদলান; expatriate: বিদেশে থাকেন, স্থায়ী নাও হতে পারেন; refugee: প্রাণভয়ে পালান; asylum seeker: আশ্রয়প্রার্থী
+%%LOGY
+logy দিয়ে শব্দ (বিদ্যা):
+• theology: ধর্ম; anthropology: মানুষ ও সংস্কৃতি; archaeology: প্রত্নতত্ত্ব; mythology: পুরাণ; philology: ভাষা; psychology: মন; sociology: সমাজ
+• cosmology: মহাবিশ্ব; meteorology: আবহাওয়া; geology: ভূতত্ত্ব; ecology: পরিবেশ; entomology: পোকা; ornithology: পাখি; apiology: মৌমাছি
+• oncology: ক্যানসার; cardiology: হৃৎপিণ্ড; neurology: স্নায়ু; dermatology: ত্বক; osteology: হাড়; pathology: রোগ
+%%JOBS
+ব্যক্তি বোঝাতে এক শব্দ:
+• curator: জাদুঘরের দায়িত্বে; librarian: গ্রন্থাগারিক; cashier: টাকা লেনদেন করেন; auditor: হিসাব পরীক্ষক; architect: স্থপতি
+• pedestrian: পথচারী; centenarian: শতবর্ষী; octogenarian: ৮০-র ঘরে; pallbearer: কফিন বহনকারী; pilgrim: তীর্থযাত্রী
+• accomplice: অপরাধের সহযোগী; insolvent: দেউলিয়া; malcontent: সদা অসন্তুষ্ট; charlatan: ভণ্ড; polyglot: বহুভাষী
+%%CANT
+in ও able দিয়ে এক শব্দ:
+• inimitable: অনুকরণের অতীত; inevitable: অনিবার্য; infallible: নির্ভুল; incorrigible: শোধরানোর অতীত; indelible: মোছা যায় না
+• illegible: পড়া যায় না; inaudible: শোনা যায় না; invisible: দেখা যায় না; inexplicable: ব্যাখ্যার অতীত; invincible: অজেয়
+• inflammable: সহজে জ্বলে; inedible: খাওয়া যায় না; irrevocable: ফেরানো যায় না
+%%OMNI
+all ও one বোঝাতে শব্দ:
+• omnipotent: সর্বশক্তিমান; omniscient: সর্বজ্ঞ; omnipresent: সর্বত্র বিরাজমান; omnivorous: সর্বভুক
+• panacea: সর্বরোগের ওষুধ; panorama: চারদিকের দৃশ্য; utopia: কল্পিত আদর্শ দেশ, বিপরীত dystopia; unanimous: সবার একমত
+%%ANA
+Analogy-র সাধারণ সম্পর্ক:
+• বিপরীত: beautiful ও ugly; সমার্থক: happy ও glad; কারণ ও ফল: virus ও disease
+• উৎপাদক ও উৎপাদন: gland ও enzyme; কর্মী ও কাজের বস্তু: auditor ও accounts; অংশ ও পুরো: finger ও hand
+• যন্ত্র ও কাজ: pen ও write; একক ও দল: sheep ও flock
+%%VOR
+vorous দিয়ে শব্দ (খাদক):
+• herbivorous: তৃণভোজী; carnivorous: মাংসাশী; omnivorous: সর্বভুক; insectivorous: পতঙ্গভুক; voracious: পেটুক
+%%SOUND
+প্রাণীর ডাক:
+• ass: bray; bee: hum; snake: hiss; frog: croak; dog: bark; lion: roar; horse: neigh; cow: low, moo
+• sheep: bleat; elephant: trumpet; cat: mew; wolf: howl; crow: caw; pigeon: coo; owl: hoot; duck: quack
+%%GROUP
+দলবাচক শব্দ (collective noun):
+• choir: গায়ক; cast: অভিনেতা; crew: জাহাজের কর্মী; panel: বিচারক; troupe: শিল্পী; jury: জুরি
+• flock: ভেড়া, পাখি; herd: গরু; swarm: মৌমাছি; pride: সিংহ; school: মাছ; fleet: জাহাজ; bunch: চাবি, ফুল; pack: নেকড়ে, তাস
+%%HOMO
+শব্দের মিল:
+• homophone: উচ্চারণ এক, বানান ও অর্থ আলাদা: to, too, two; sight, site, cite
+• homograph: বানান এক, অর্থ আলাদা: lead (সিসা) ও lead (নেতৃত্ব); homonym: বানান ও উচ্চারণ এক, অর্থ আলাদা: bank, bat, cricket
+• acronym: NATO; antonym: বিপরীত; synonym: সমার্থক
+%%CONF
+গুলিয়ে যাওয়া শব্দ:
+• affect (verb: প্রভাবিত করা), effect (noun: ফল); hanger (কাপড় ঝোলানোর), hangar (বিমানঘর); venal (ঘুষখোর), venial (ক্ষমাযোগ্য)
+• all ready (সবাই প্রস্তুত), already (ইতিমধ্যে); principal (প্রধান), principle (নীতি); stationary (স্থির), stationery (লেখার সামগ্রী)
+• complement (পূরক), compliment (প্রশংসা); dose (মাত্রা), doze (ঝিমানো); lose (হারানো), loose (ঢিলা); eminent (বিখ্যাত), imminent (আসন্ন)
+%%STEAL
+চুরি বোঝাতে:
+• pilfer: ছোট জিনিস চুরি; loot: হাঙ্গামায় লুট; embezzle: দায়িত্বে থাকা টাকা আত্মসাৎ; swindle: ঠকিয়ে নেওয়া
+• burgle: ঘরে ঢুকে চুরি; rob: জোর করে কাড়া; shoplift: দোকান থেকে চুরি; smuggle, bootleg: চোরাচালান; plagiarise: লেখা চুরি
+%%LING
+ভাষাবিজ্ঞানের শব্দ:
+• syntax: বাক্যগঠন; morphology: শব্দগঠন; phonetics: ধ্বনি; semantics: অর্থ; lexicography: অভিধান রচনা; etymology: শব্দের উৎস
+• dialect: আঞ্চলিক রূপ; idiolect: এক ব্যক্তির ভাষা; pidgin: দুই ভাষার মিশ্র সরল রূপ; creole: যে pidgin মাতৃভাষা হয়ে গেছে
+%%PUB
+লেখা ও বইয়ের শব্দ:
+• autobiography: আত্মজীবনী; biography: জীবনী; diary: দিনলিপি; chronicle: কালক্রমে ঘটনা; memoir: স্মৃতিকথা
+• postscript (PS): স্বাক্ষরের পরের অংশ; preface: ভূমিকা; corrigendum: ভুল সংশোধন; appendix: পরিশিষ্ট; anthology: সংকলন; manuscript: পাণ্ডুলিপি
+%%POL
+রাজনীতি ও অর্থনীতির শব্দ:
+• plebiscite: গণভোট, বিশেষ করে ভূখণ্ড নিয়ে; referendum: আইন বা সংবিধান নিয়ে গণভোট; détente: উত্তেজনা কমা; truce: যুদ্ধবিরতি; coup: অভ্যুত্থান
+• inflation: দাম বাড়া; deflation: দাম কমা; stagflation: মন্দা ও দাম বাড়া একসঙ্গে; recession: পরপর দুই প্রান্তিকে উৎপাদন কমা
+• abrogate, repeal: আইন বাতিল; ratify: অনুসমর্থন; enact: আইন করা; veto: নাকচ; tender: দরপত্র
+%%SKY
+আকাশ ও সময়ের বিশেষণ:
+• lunar: চাঁদ; solar: সূর্য; stellar: নক্ষত্র; terrestrial: পৃথিবী; celestial: আকাশ; Martian: মঙ্গল গ্রহ
+• dawn: ভোর; dusk: সন্ধ্যার শেষ; twilight: গোধূলি; noon: দুপুর; eclipse: গ্রহণ
+• decade ১০, century ১০০, millennium ১,০০০ বছর; fortnight: দুই সপ্তাহ
+%%TRAIT
+মানুষের স্বভাবের শব্দ:
+• stoic: সুখে-দুঃখে অবিচল; ascetic: কৃচ্ছ্রসাধক; altruist: পরার্থপর; philanthropist: দানশীল; introvert: অন্তর্মুখী; introspective: আত্মবিশ্লেষী
+• atheist: নাস্তিক; agnostic: ঈশ্বর আছে কি না জানা যায় না বলে মানে; apostate: ধর্মত্যাগী; heretic: প্রচলিত ধর্মমতের বিরোধী; fanatic: গোঁড়া
+%%PRE
+Prefix (শব্দের আগে):
+• না-বাচক: un-: unfair; in-: incomplete; im- (m, p-এর আগে): impolite; il- (l-এর আগে): illogical; ir- (r-এর আগে): irregular; dis-: dishonest; non-: nonverbal
+• অন্য অর্থ: mis- (ভুল): misplace; pseudo- (মিথ্যা): pseudonym; co- (একসঙ্গে): co-operate; re- (আবার): rewrite; ante- (আগে): antenatal; anti- (বিরোধী): antibiotic
+%%SUF
+Suffix (শব্দের পরে):
+• Noun: -ness: kindness; -ment: payment; -tion: appreciation; -ity: ability; -ery: bravery; -hood: childhood
+• Adjective: -ful: peaceful; -less: careless; -ous: famous; -able: readable; Verb: -ise, -en, -fy; Adverb: -ly
+• ছোট বোঝাতে: -let: booklet, leaflet; -ette: cigarette; -ling: duckling; -kin: lambkin
+%%COLL
+একসঙ্গে বসে এমন শব্দ (collocation):
+• lodge a complaint, take one's pulse, make a mistake, do homework, commit a crime, hold a meeting, catch a cold, pay attention
+• fierce resistance, heavy rain, strong tea, fast food, deep sleep, high hopes, bitter enemy
+%%SUCH
+such ও so:
+• such + a বা an + adjective + noun: such a long time; such + adjective + বহুবচন বা uncountable: such good books
+• so + adjective বা adverb: so long; so + adjective + a + noun: so long a time; so many বা so much + noun
+%%MORE
+কাছাকাছি verb:
+• aggravate: আরও খারাপ বা বিরক্ত করা; invigorate: চাঙা করা; castigate: তীব্র বকা; incarcerate: কারাবন্দি করা; mitigate: কমানো
+• demolish: ভেঙে ফেলা; substantiate: প্রমাণ দেওয়া; corroborate: সাক্ষ্য দিয়ে সমর্থন; refute: ভুল প্রমাণ করা; inhibit: বাধা দেওয়া

@@ -1,0 +1,407 @@
+improving|উন্নতি হচ্ছে; তবে রমরমা ভাব বোঝায় না
+bursting|ফেটে পড়া
+filling|ভরাট করা
+urge|অনুরোধ বা তাগিদ দেওয়া; উসকানির খারাপ ভাব নেই
+permit|অনুমতি দেওয়া
+deceive|প্রতারণা করা
+luminous|আলো ছড়ায় এমন
+vivid|স্পষ্ট ও উজ্জ্বল
+vibrant|প্রাণবন্ত, ঝলমলে
+condemn|নিন্দা করা, দণ্ড দেওয়া
+accuse|অভিযোগ করা
+convict|দোষী সাব্যস্ত করা
+bachelor|অবিবাহিত পুরুষ; স্নাতক
+presenter|উপস্থাপক
+butcher|কসাই
+eternal|চিরস্থায়ী
+monumental|বিশাল, স্মরণীয়
+authentic|খাঁটি, আসল
+agitation|উত্তেজনা, অস্থিরতা
+prejudice|পূর্বধারণা, কুসংস্কার
+indifference|উদাসীনতা
+beneficial|উপকারী
+innocuous|নিরীহ, ক্ষতিহীন
+spontaneous|স্বতঃস্ফূর্ত
+acceptance|গ্রহণ
+indulgence|প্রশ্রয়, ভোগ
+authority|কর্তৃত্ব
+melancholic|বিষণ্ন
+cynical|সবকিছুতে সন্দেহ করে এমন
+lethargic|নিস্তেজ, অলস
+singing|গান গাওয়া
+floating|ভাসমান
+seasonal|মৌসুমি
+affable|মিশুক, অমায়িক
+mild|মৃদু
+genial|আন্তরিক, মনোরম
+width|প্রস্থ
+length|দৈর্ঘ্য
+depth|গভীরতা
+modern|আধুনিক
+useful|দরকারি
+gentle|কোমল, ভদ্র
+reveal|প্রকাশ করা
+simplify|সহজ করা
+clarify|স্পষ্ট করা
+virtuous|গুণবান, সৎ
+flowering|ফুল ফোটা
+assorted|নানা রকম মেশানো
+rebellious|বিদ্রোহী
+independent|স্বাধীন
+careless|অসতর্ক
+praise|প্রশংসা
+diabolical|শয়তানি, অতি দুষ্ট
+silence|নীরবতা
+substantial|যথেষ্ট, বড় পরিমাণ
+resilient|ধাক্কা সামলে ওঠে এমন
+illuminate|আলোকিত বা স্পষ্ট করা
+luxurious|বিলাসী
+indulgent|প্রশ্রয় দেয় বা ভোগে মগ্ন এমন
+extravagant|অপব্যয়ী
+smart|চটপটে, বুদ্ধিমান
+illiterate|নিরক্ষর
+angry|রাগান্বিত
+wasteful|অপচয়ী
+productive|উৎপাদনশীল
+powerful|শক্তিশালী
+prosperity|সমৃদ্ধি
+present time|বর্তমান সময়
+possession|দখল, সম্পত্তি
+feeling bad|খারাপ লাগা
+reading books|বই পড়া
+conducting something|কিছু পরিচালনা করা
+doubtful|সন্দেহজনক
+impossible|অসম্ভব
+different|আলাদা
+incorrect|ভুল
+biased|পক্ষপাতদুষ্ট
+dull|নীরস, ভোঁতা
+friendly|বন্ধুসুলভ
+jolly|হাসিখুশি
+humble|বিনয়ী
+placidity|শান্তভাব
+composure|ধীরস্থিরতা
+equanimity|মনের স্থিরতা
+ugly|কুৎসিত
+trendy|হাল ফ্যাশনের
+obnoxious|খুব বিরক্তিকর
+devious|কুটিল
+artful|চতুর, ধূর্ত
+cordial|আন্তরিক; অকপট নয়
+hurtful|কষ্টদায়ক
+joyful|আনন্দময়
+merciful|দয়ালু
+settler|বসতি স্থাপনকারী
+inventor|উদ্ভাবক
+observer|পর্যবেক্ষক
+continuous|একটানা
+immediate|তাৎক্ষণিক
+constant|অবিরাম, স্থির
+permanent|স্থায়ী
+lasting|দীর্ঘস্থায়ী
+idealistic|আদর্শবাদী
+lazy|অলস
+denounce|প্রকাশ্যে নিন্দা করা
+reclaim|ফেরত পাওয়া, পুনরুদ্ধার করা
+circulate|প্রচার করা, ঘোরা
+tiny|খুব ছোট
+ordinary|সাধারণ
+trivial|তুচ্ছ
+ethereal|অপার্থিব, খুব সূক্ষ্ম
+perpetual|চিরস্থায়ী, অবিরাম
+fragile|ভঙ্গুর
+obedient|বাধ্য, অনুগত
+unabashed|লজ্জাহীন, অকুণ্ঠ
+remorseful|অনুতপ্ত
+assuage|প্রশমিত করা
+ameliorate|উন্নতি করা
+exacerbate|আরও খারাপ করা
+congenial|মনোরম, মনের মতো
+admirable|প্রশংসনীয়
+fastidious|খুঁতখুঁতে
+alien|বিদেশি, অপরিচিত
+poor|গরিব
+energize|শক্তি জোগানো
+excite|উত্তেজিত করা
+strengthen|শক্তিশালী করা
+ancient|প্রাচীন
+valuable|মূল্যবান
+warm|উষ্ণ
+divine|স্বর্গীয়
+malign|বদনাম করা; ক্ষতিকর
+amusing|মজার
+artificial|কৃত্রিম
+accumulate|জমানো
+exciting|উত্তেজনাকর
+quick|দ্রুত
+obstruction|বাধা
+nonsense|অর্থহীন কথা
+flaw|ত্রুটি
+decrease|কমা
+increase|বাড়া
+send|পাঠানো
+achievement|অর্জন
+approximate|আনুমানিক
+reliable|নির্ভরযোগ্য
+major|প্রধান, বড়
+available|পাওয়া যায় এমন
+occupied|দখলে থাকা
+abandoned|পরিত্যক্ত
+spacious|প্রশস্ত
+rude|অভদ্র
+reserved|চাপা স্বভাবের
+optimistic|আশাবাদী
+sad|দুঃখিত
+regulate|নিয়ন্ত্রণ করা
+monitor|নজরদারি করা
+expand|বিস্তার করা
+contract|সংকুচিত হওয়া; চুক্তি
+careful|সাবধান; সার্বক্ষণিক পাহারার ভাব কম
+wakeful|জেগে থাকা, ঘুম আসে না এমন
+mindful|মনে রাখে বা সচেতন এমন
+inquest|মৃত্যুর কারণ নিয়ে সরকারি তদন্ত
+repent|অনুতাপ করা
+foolish|বোকা
+proud|গর্বিত
+spurious|ভুয়া; বানান কাছাকাছি
+forged|জাল করা
+counterfeit|নকল, জাল
+panic|আতঙ্ক
+fear|ভয়
+common|সাধারণ
+apparent|স্পষ্ট বা আপাত
+cease|থামা, বন্ধ হওয়া
+exasperate|ভীষণ বিরক্ত করা
+enthral|মুগ্ধ করা
+advancement|অগ্রগতি
+addition|যোগ
+ridiculous|হাস্যকর
+fabricated|বানানো, মিথ্যা
+petty|তুচ্ছ, নীচ
+memorise|মুখস্থ করা
+forget|ভুলে যাওয়া
+overlook|নজর এড়ানো, উপেক্ষা করা
+confuse|বিভ্রান্ত করা
+solicit|অনুরোধ করে চাওয়া
+utility|উপযোগিতা
+frankness|অকপটতা; বানান দেখে ভুল
+superficial|ভাসা-ভাসা
+polite|ভদ্র
+noble|মহৎ
+clamorous|কোলাহলপূর্ণ
+original|মৌলিক
+creative|সৃজনশীল
+enormous|বিশাল
+emphatic|জোরালো
+weak|দুর্বল
+cowardly|ভীরু
+clever|চতুর
+topsy-turvy|ওলটপালট
+disorganized|অগোছালো
+messy|নোংরা, এলোমেলো
+planned|পরিকল্পিত
+improvise|তাৎক্ষণিক বানানো; অর্থ কাছাকাছি, তবে verb
+interesting|আকর্ষণীয়
+acquit|বেকসুর খালাস দেওয়া
+overt|প্রকাশ্য
+aloof|দূরে থাকে বা নির্লিপ্ত এমন
+disabundant|এমন শব্দ ইংরেজিতে নেই
+gigantic|বিশাল
+hard|কঠিন
+long|দীর্ঘ
+short|ছোট
+essential|অপরিহার্য
+unnecessary|অপ্রয়োজনীয়
+official|দাপ্তরিক
+honorable|সম্মানিত
+literary|সাহিত্যসংক্রান্ত
+isolate|বিচ্ছিন্ন করা
+divide|ভাগ করা
+sever|ছিন্ন করা
+sleepy|ঘুমঘুম
+dismal|বিষণ্ন, নিরানন্দ
+drab|ম্যাড়মেড়ে
+profitable|লাভজনক
+vindicate|নির্দোষ বা সঠিক প্রমাণ করা
+splendor|জাঁকজমক
+discord|বিরোধ
+sympathy|সহানুভূতি
+conflict|সংঘাত
+rough|অমসৃণ
+harsh|কর্কশ, কঠোর
+crude|অপরিশোধিত, স্থূল
+charitable|দানশীল
+enrage|রাগিয়ে দেওয়া
+economical|মিতব্যয়ী
+miserly|কৃপণ
+cautious|সাবধানী
+precise|নিখুঁত
+principled|নীতিবান
+thorough|পুঙ্খানুপুঙ্খ
+weaken|দুর্বল করা
+debilitate|দুর্বল করা
+tire|ক্লান্ত করা
+aggravate|আরও খারাপ করা
+criticize|সমালোচনা করা
+copious|প্রচুর
+civil|ভদ্র; নাগরিকসংক্রান্ত
+courteous|সৌজন্যপূর্ণ
+cold|ঠান্ডা
+sanguine|আশাবাদী
+envious|ঈর্ষাপরায়ণ
+offensive|আপত্তিকর
+hateful|ঘৃণ্য
+short-lived|স্বল্পস্থায়ী
+short - lived|স্বল্পস্থায়ী
+temporary|সাময়িক
+transparent|স্বচ্ছ; বানান কাছাকাছি
+deserted|জনশূন্য
+bare|খালি, উন্মুক্ত
+desolate|নির্জন, পরিত্যক্ত
+contention|বিবাদ, যুক্তি
+bickering|তুচ্ছ বিষয়ে ঝগড়া
+dispute|বিরোধ
+interest|আগ্রহ
+enthusiasm|উদ্দীপনা
+pensive|চিন্তামগ্ন
+presumptive|অনুমাননির্ভর
+predetermined|আগে থেকে ঠিক করা
+liberal|উদার; বানান কাছাকাছি
+frugal|মিতব্যয়ী
+diversity|বৈচিত্র্য
+playful|খেলাপ্রিয়
+sluggish|মন্থর
+quarrelsome|ঝগড়াটে
+verbose|বেশি কথায় ভরা
+garrulous|বাচাল
+eloquent|বাগ্মী
+compulsory|বাধ্যতামূলক
+obligatory|বাধ্যতামূলক
+complimentary|প্রশংসাসূচক; বিনা মূল্যের
+improve|উন্নতি করা
+neglect|অবহেলা করা
+assist|সাহায্য করা
+industrious|পরিশ্রমী
+insidious|গোপনে ক্ষতিকর
+insolent|উদ্ধত
+suppress|দমন করা
+neutralize|নিষ্ক্রিয় করা
+prevent|বাধা দেওয়া
+generous|উদার
+magnanimous|মহানুভব
+lavish|অঢেল, দরাজ
+exonerate|দোষমুক্ত করা
+hollow|ফাঁপা
+anesthetize|অবশ করা
+youthful|তরুণসুলভ
+zenith|শীর্ষবিন্দু
+produce|উৎপাদন করা
+modest|বিনয়ী
+mean|নীচ, কৃপণ
+fair|সুন্দর; ন্যায্য
+fearful|ভীত, ভয়ানক
+respectful|শ্রদ্ধাশীল
+grateful|কৃতজ্ঞ
+communicate|যোগাযোগ করা
+participate|অংশ নেওয়া
+coordinate|সমন্বয় করা
+question|প্রশ্ন করা
+discourage|নিরুৎসাহ করা
+restrict|সীমিত করা
+penalize|শাস্তি দেওয়া
+warn|সতর্ক করা
+prohibit|নিষেধ করা
+diminish|কমা
+subside|থিতিয়ে আসা
+hate|ঘৃণা করা
+violent|সহিংস
+bitter|তিক্ত
+cruel|নিষ্ঠুর
+rancour|তিক্ত বিদ্বেষ; অর্থ কাছাকাছি, তবে উত্তরমালায় malice
+woo|মন জয়ের চেষ্টা করা
+adversity|দুর্দশা
+particular|খুঁতখুঁতে, বিশেষ
+calculated|হিসাব করা
+slow|ধীর
+twisted|মোচড়ানো
+hostile|শত্রুভাবাপন্ন
+indifferent|উদাসীন
+benevolent|দয়ালু
+altruistic|পরার্থপর
+stingy|কৃপণ
+old|পুরোনো
+antique|প্রাচীন, দুর্লভ পুরোনো জিনিস
+aged|বয়স্ক
+historic|ঐতিহাসিক গুরুত্বের
+mysterious|রহস্যময়
+enigmatic|হেঁয়ালিপূর্ণ
+abstruse|দুর্বোধ্য
+odium|ঘৃণা
+pretention|ভান, দাবি; প্রচলিত বানান pretension
+affection|স্নেহ; অর্থ কাছাকাছি, উত্তরমালায় love
+meditative|ধ্যানমগ্ন
+silent|নীরব
+courageous|সাহসী
+loquacious|বাচাল
+confused|বিভ্রান্ত
+swiftness|দ্রুততা
+clarity|স্পষ্টতা
+diligent|পরিশ্রমী
+meticulous|খুঁটিনাটিতে যত্নশীল
+opinionated|নিজের মতে অনড়
+promoting|উৎসাহ বা প্রচার দেওয়া
+progressive|প্রগতিশীল
+goodbye|বিদায়
+farewell|বিদায়
+valediction|বিদায়বাণী
+insight|গভীর উপলব্ধি
+awareness|সচেতনতা
+wisdom|প্রজ্ঞা
+bright|উজ্জ্বল
+noisy|কোলাহলপূর্ণ
+kind|সদয়
+peaceful|শান্তিপূর্ণ
+blessed|আশীর্বাদপুষ্ট
+heavy|ভারী, মন্থর
+trifle|তুচ্ছ জিনিস
+strong|শক্তিশালী
+turbulent|অশান্ত
+impassive|মুখে ভাব দেখায় না এমন; অর্থ কাছাকাছি, উত্তরমালায় stoic
+sentimental|আবেগপ্রবণ
+temperamental|খামখেয়ালি মেজাজের
+insert|ঢোকানো, যোগ করা
+scarce|দুষ্প্রাপ্য
+simple|সরল
+salaried|বেতনভুক্ত
+combine|একত্র করা
+repulsive|কুৎসিত, ঘৃণ্য; noun-এর বিপরীত হিসেবে ugliness বেশি মানানসই
+harmony|সম্প্রীতি
+fine|সূক্ষ্ম, মিহি
+mature|পরিণত
+dishonest|অসৎ
+invigorate|চাঙা করা
+crowded|জনাকীর্ণ
+unanimity|ঐকমত্য
+apathy|উদাসীনতা
+harmless|নিরীহ
+bondage|দাসত্ব, বন্ধন
+energetic|কর্মচঞ্চল
+taciturn|স্বল্পভাষী
+voluntary|ঐচ্ছিক
+worsen|আরও খারাপ করা
+indolent|অলস
+alleviate|উপশম করা
+saturate|ভিজিয়ে পূর্ণ করা
+impede|বাধা দেওয়া
+arrogant|অহংকারী
+compete|প্রতিযোগিতা করা
+allow|অনুমতি দেওয়া
+malice|বিদ্বেষ, অনিষ্টের ইচ্ছা
+clear|স্পষ্ট
+love|ভালোবাসা
+talkative|বাচাল
+reluctance|অনিচ্ছা
+hello|সম্ভাষণ
+dullness|বুদ্ধির জড়তা
+malignant|মারাত্মক ক্ষতিকর, ক্যানসারজাতীয়
+animated|প্রাণবন্ত

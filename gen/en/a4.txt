@@ -1,0 +1,608 @@
+#0
+পিছু হটা; The army retreated। নির্জন আশ্রয় অর্থেও চলে।
+@MORE
+to give good time=আনন্দ দেওয়া; entertain।
+to celebrate=উদ্‌যাপন করা; treat (আপ্যায়ন) দেখে ভুল হয়।
+to move forward=এগোনো; advance, বিপরীত শব্দ।
+#1
+সুখে-দুঃখে অবিচল; গ্রিক দার্শনিক Zeno-র মতবাদ Stoicism থেকে।
+@TRAIT
+sentimental=আবেগপ্রবণ; বিপরীত ভাব।
+temperamental=খামখেয়ালি মেজাজের।
+#2
+কোনো বড় প্রশ্নে জনগণের সরাসরি ভোট; ১৯৪৭ সালে সিলেটে গণভোট হয়।
+@POL
+Medicine=চিকিৎসা; যেমন placebo, শব্দ দুটি কাছাকাছি শোনায়।
+Technology=প্রযুক্তি; সম্পর্ক নেই।
+Literature=সাহিত্য; সম্পর্ক নেই।
+#3
+মেধা দিয়ে পদ ও সুযোগ, জন্ম বা সম্পদ দিয়ে নয়।
+@CRAC
+establish inherited privilege=বংশগত সুবিধা; aristocracy-র বৈশিষ্ট্য।
+admire hard work=পরিশ্রমের প্রশংসা; মূল লক্ষ্য নয়।
+recognize collective worth=দলের মূল্য; এখানে ব্যক্তির মেধা দেখা হয়।
+#4
+auto (নিজ) + bio (জীবন) + graphy (লেখা)।
+@PUB
+a chronicle=কালক্রমে ঘটনার বিবরণ।
+a diary=প্রতিদিনের ঘটনা।
+a biography=অন্যের জীবনী।
+#5
+দরপত্র ডেকে পণ্য, কাজ বা সেবা কেনার সরকারি পদ্ধতি; বাংলাদেশে ই-জিপি।
+@POL
+a work order=কার্যাদেশ; দরপত্রে জেতার পর দেওয়া হয়।
+a project proposal=প্রকল্প প্রস্তাব।
+an invitation letter=আমন্ত্রণপত্র।
+#6
+শব্দ সাজিয়ে বাক্য গড়ার নিয়ম; গ্রিক syn (একসঙ্গে) + taxis (সাজানো)।
+@LING
+to get light=আলো পাওয়া; সম্পর্ক নেই।
+supplementary text=বাড়তি পাঠ; supplement।
+manner of speech=বলার ভঙ্গি; diction, intonation।
+#7
+জায়গা; অর্থ: আমাদের কলেজ ভবনটি ভালো জায়গায়।
+@HOMO CONF
+sight=দৃষ্টি বা দৃশ্য।
+side=পাশ।
+cite=উদ্ধৃত করা।
+#8
+অন্ত্যেষ্টিক্রিয়া; বাকিগুলোতে dead থাকলেও মৃত্যু বোঝায় না।
+@JOBS
+deadline=শেষ সময়সীমা।
+deaden=অসাড় বা কমিয়ে দেওয়া।
+former=আগের, সাবেক।
+#9
+=obfuscate
+#10
+=pusillanimous
+#11
+=eloquent
+#12
+=alacrity
+#13
+=perfunctory
+#14
+=coercive
+#15
+=altitude
+#16
+১৩৪৭–৫১ সালে ইউরোপে প্লেগ; মারা যায় প্রায় এক-তৃতীয়াংশ মানুষ, জীবাণু Yersinia pestis।
+@LOGY
+a fever=সাধারণ জ্বর; রোগটি প্লেগ।
+death of black people=black এখানে গায়ের কালো দাগ, মানুষ নয়।
+a black fever=কালাজ্বর; জীবাণু Leishmania, বাহক বেলেমাছি।
+#17
+অস্বীকার করা; অর্থ: সে যে চতুর, তা কেউ অস্বীকার করতে পারে না।
+@MORE
+admire=প্রশংসা করা; পরে that clause বসে না।
+defy=অমান্য করা; defy the law।
+denounce=প্রকাশ্যে নিন্দা করা।
+#18
+=adieu
+#19
+গির্জার গায়কদল; উচ্চারণ কোয়ায়ার।
+@GROUP
+clump=গাছ বা ঘাসের ঝোপ।
+claque=ভাড়া করা হাততালি দেওয়ার দল।
+cast=নাটক বা সিনেমার অভিনেতাদল।
+#20
+শীর্ষবিন্দু; সমার্থক peak, zenith, pinnacle; বিপরীত nadir।
+@MORE
+abattoir=কসাইখানা।
+admonish=মৃদু তিরস্কার করা।
+abdicate=সিংহাসন ছাড়া; ১৯৩৬ সালে Edward VIII।
+#21
+আবহাওয়াবিজ্ঞান; meteor (উল্কা) দেখে ভুল হয়, উল্কা নয়।
+@LOGY
+concrete slabs=কংক্রিটের ঢালাই; civil engineering।
+motor neurone disease=স্নায়ুরোগ; neurology।
+motor vehicles=মোটরযান; automobile engineering।
+#22
+=percipience
+#23
+বিমান রাখার ঘর; বানানে শেষে ar।
+@CONF
+hanger=কাপড় ঝোলানোর জিনিস।
+garage=গাড়ি রাখা বা মেরামতের জায়গা।
+dock=জাহাজ ভেড়ানোর জায়গা।
+#24
+=crepuscular
+#25
+লেখা বা ধারণা চুরি; plagiarist: যে এ কাজ করে।
+@STEAL
+The act of planning everything beforehand=আগে পরিকল্পনা; premeditation।
+The act of playing a musical instrument=বাজনা বাজানো; pl- দেখে ভুল।
+The art of dealing with forgery=জালিয়াতি ধরার বিদ্যা; forensic science।
+#26
+লাতিন mille (হাজার) + annus (বছর); বহুবচন millennia।
+@SKY
+100 year=century বা শতাব্দী।
+1 million year=১০ লাখ বছর; megaannum।
+1 billion year=১০০ কোটি বছর; ভূতত্ত্বে gigaannum।
+#27
+philo (প্রেম) + logos (শব্দ); ড. মুহম্মদ শহীদুল্লাহ ভাষাতত্ত্ববিদ।
+@LOGY LING
+study of philosophical thoughts=philosophy; philo দেখে ভুল।
+study of architecture=স্থাপত্যবিদ্যা; architecture।
+study of bones and muscles=হাড় osteology, পেশি myology।
+#28
+নীরস বক্তা হলে শ্রোতার আগ্রহ কমে; insipid = নীরস, dwindle = কমে যাওয়া।
+@MORE
+vivacious/diminish=vivacious মানে প্রাণবন্ত; এমন বক্তা হওয়াই ভালো।
+languid/amplify=languid মানে নিস্তেজ, কিন্তু amplify মানে বাড়ানো।
+rampant/flounder=rampant মানে লাগামছাড়া; flounder মানে হাবুডুবু খাওয়া।
+#29
+আনুগত্য; বাকি তিনটি দল, কর্তব্য বা ধর্ম ছেড়ে যাওয়া মানুষ।
+@TRAIT
+Fugitive=পলাতক আসামি।
+Deserter=সেনাদল ছেড়ে পালানো সৈনিক।
+Apostate=ধর্ম বা দলত্যাগী।
+#30
+দ্রুত চলে যায় এমন; অর্থ: আনন্দের এক ঘণ্টা মনে হয় এক মিনিট।
+@W:ephemeral
+Confusing=বিভ্রান্তিকর।
+Slow=ধীর; বিপরীত অর্থ।
+Repetitive=বারবার একই রকম।
+#31
+জ্ঞান বা দক্ষতার ভান করা ভণ্ড; বিশেষ করে হাতুড়ে ডাক্তার (quack)।
+@JOBS TRAIT
+very shy=লাজুক; timid, bashful।
+a traditionalist=ঐতিহ্যপন্থী।
+honest=সৎ; বিপরীত অর্থ।
+#32
+বেখেয়াল; অর্থ: বারবার সতর্ক করা হলেও সে ফল নিয়ে উদাসীন ছিল। Despite বিপরীত ভাব চায়।
+@OF
+alert=সতর্ক; তাহলে despite মানায় না।
+cautious=সাবধানী; তাহলে despite মানায় না।
+bellicose=যুদ্ধংদেহী।
+#33
+বাধা দেওয়া; dismay (হতাশা) থাকায় খারাপ কাজ বসবে।
+@MORE
+promoted=এগিয়ে নেওয়া; তাহলে কর্মীরা খুশি হতেন।
+protected=রক্ষা করা; তাহলে হতাশা মানায় না।
+polarized=দুই ভাগে ভাগ করা; বাকস্বাধীনতার সঙ্গে বসে না।
+#34
+theos (ঈশ্বর) + logy (বিদ্যা)।
+@LOGY
+Apiology=মৌমাছিবিদ্যা।
+Anthropology=নৃবিজ্ঞান।
+Religionology=প্রচলিত শব্দ নয়।
+#35
+লাগোয়া; My house is adjacent to the school। সমার্থক adjoining, neighbouring।
+@TO
+বিরক্ত হওয়া=annoyed, irritated।
+বিপরীত দিক=opposite to।
+খাপ খাওয়া=adapt to, adjust to।
+#36
+শীর্ষবিন্দু; অর্থ: সাহিত্যজীবনের চূড়ায় পৌঁছান। বিপরীত nadir।
+@MORE
+abattoir=কসাইখানা।
+admonition=মৃদু তিরস্কার।
+abdication=সিংহাসন বা দায়িত্ব ত্যাগ।
+#37
+সন্ধ্যার শেষ আলো মিলিয়ে যাওয়ার সময়; from dawn to dusk: ভোর থেকে সন্ধ্যা।
+@SKY
+dawn=ভোর।
+noon=দুপুর ১২টা।
+eclipse=গ্রহণ।
+#38
+অল্প কথায় পুরো ভাব; সমার্থক brief, succinct, terse; বিপরীত verbose, lengthy।
+@PUB
+সামঞ্জস্যপূর্ণ=consistent; বানান কাছাকাছি।
+সাধনা=endeavour, pursuit।
+স্বাদহীন=insipid, tasteless।
+#39
+mal (খারাপ) + content (সন্তুষ্ট)।
+@JOBS TRAIT
+felon=গুরুতর অপরাধী।
+heretic=প্রচলিত ধর্মমতের বিরোধী।
+surrogate=বিকল্প ব্যক্তি; surrogate mother।
+#40
+লাতিন herba (ঘাস) + vorare (গেলা); গরু, ছাগল, হরিণ।
+@VOR
+all types of food=omnivorous; মানুষ, কাক।
+only meat=carnivorous; বাঘ, সিংহ।
+only flowers=florivorous; ফুলখেকো পোকা।
+#41
+গাধার ডাক।
+@SOUND
+hum=মৌমাছির গুঞ্জন।
+hiss=সাপের ফোঁসফোঁস।
+croak=ব্যাঙের ডাক।
+#42
+চোরাচালান করা; যুক্তরাষ্ট্রে মদ নিষিদ্ধের সময় (১৯২০–৩৩) বুটের ভেতর বোতল লুকানো থেকে।
+@STEAL
+distribute=বিতরণ করা; অবৈধ ভাব নেই।
+export=বৈধভাবে বিদেশে পাঠানো।
+import=বৈধভাবে বিদেশ থেকে আনা।
+#43
+লাতিন culina (রান্নাঘর); culinary art: রন্ধনশিল্প।
+@JOBS
+printing=ছাপা; typography।
+dress=পোশাক; sartorial।
+musical instrument=বাদ্যযন্ত্র; instrumental।
+#44
+stagnation + inflation; উৎপাদন থমকে থাকে, দাম ও বেকারত্ব বাড়ে; ১৯৭০-এর দশকে দেখা যায়।
+@POL
+controlled prices=নিয়ন্ত্রিত দাম; price control।
+a disintegrating government=ভেঙে পড়া সরকার।
+cultural dullness=সাংস্কৃতিক জড়তা।
+#45
+পরিকল্পনা ভেস্তে দেওয়া; মূল অর্থ জাহাজ নিজেই ফুটো করে ডোবানো।
+@MORE
+to tease=খেপানো।
+pile up=জমা করা; accumulate।
+gossip=গল্পগুজব; scuttlebutt মানে গুজব, তাই ভুল হয়।
+#46
+ফরাসি শব্দ, অর্থ ঢিলা হওয়া; ১৯৭০-এর দশকে যুক্তরাষ্ট্র ও সোভিয়েত ইউনিয়নের সম্পর্ক, SALT-1 ১৯৭২।
+@POL
+withdrawal of embassy=দূতাবাস সরানো; সম্পর্ক ছিন্ন করা।
+arrangement of delegation=প্রতিনিধিদল পাঠানো।
+disagreement in foreign policies=পররাষ্ট্রনীতিতে মতভেদ; উল্টো ভাব।
+#47
+ভেঙে ফেলা; dilapidated = জরাজীর্ণ; বাসিন্দাদের নিরাপত্তায় ভবনটি ভাঙা হয়।
+@MORE
+preserved=সংরক্ষণ করা; জরাজীর্ণ ভবন বিপজ্জনক।
+attacked=আক্রমণ করা; নিরাপত্তার সঙ্গে মেলে না।
+erased=মোছা; লেখা বা দাগের ক্ষেত্রে।
+#48
+পরার্থপরতা; শব্দটি Auguste Comte-এর; বিপরীত egoism।
+@TRAIT
+belief that human beings exist in a purposeless world=অস্তিত্ববাদ বা nihilism-এর ভাব।
+excessive admiration of one's physical appearance=narcissism, আত্মপ্রেম।
+love for nature=প্রকৃতিপ্রেম; biophilia।
+#49
+মহাবিশ্বের উৎপত্তি ও বিকাশ; মূল তত্ত্ব Big Bang, প্রবক্তা Georges Lemaître।
+@LOGY
+Origin of life=জীবনের উৎপত্তি; abiogenesis।
+Cell information=কোষবিদ্যা; cytology।
+Origin of plants=উদ্ভিদের উৎপত্তি; paleobotany।
+#50
+anthropos (মানুষ) + logy; জনক Franz Boas (আধুনিক মার্কিন নৃবিজ্ঞান)।
+@LOGY
+History=লিখিত অতীতের বিবরণ।
+Archaeology=মাটির নিচের নিদর্শন দিয়ে অতীত জানা।
+Mythology=পৌরাণিক কাহিনি।
+#51
+lodge a complaint = অভিযোগ দায়ের করা।
+@COLL
+Dodge=পাশ কাটানো।
+Hodge=hodgepodge মানে জগাখিচুড়ি।
+Grudge=মনে পুষে রাখা রাগ; bear a grudge।
+#52
+গ্রিক onkos (পিণ্ড); ক্যানসারের চিকিৎসাবিদ্যা, চিকিৎসক oncologist।
+@LOGY
+Law=আইন; jurisprudence।
+Ecology=জীব ও পরিবেশের সম্পর্ক।
+Environment=পরিবেশ; environmental science।
+#53
+ঝিঁঝিঁ পোকা; বানান ও উচ্চারণ এক, অর্থ দুটি।
+@HOMO
+Food=খাবার; এ নামে নেই।
+Bird=পাখি; তবে duck ক্রিকেটে শূন্য রান।
+Flower=ফুল; এ নামে নেই।
+#54
+অঞ্চল বা গোষ্ঠীর ভাষারূপ; যেমন চট্টগ্রাম ও সিলেটের উপভাষা।
+@LING
+Creole=যে মিশ্র ভাষা মাতৃভাষা হয়ে গেছে; Haitian Creole।
+Idiolect=এক ব্যক্তির নিজস্ব ভাষারীতি।
+Pidgin=ব্যবসার কাজে গড়া সরল মিশ্র ভাষা।
+#55
+লাতিন luna (চাঁদ); lunar eclipse: চন্দ্রগ্রহণ; lunatic একই উৎসের।
+@SKY
+earth=পৃথিবী; terrestrial।
+planet=গ্রহ; planetary।
+star=নক্ষত্র; stellar।
+#56
+লাতিন sol (সূর্য); solar system, solar panel, solar eclipse।
+@SKY
+Mars=মঙ্গল; Martian।
+Saturn=শনি; Saturnian।
+Moon=চাঁদ; lunar।
+#57
+কঠোর সংযমী সাধক; austere = অনাড়ম্বর।
+@TRAIT
+An apostate=ধর্মত্যাগী; কঠোর জীবন জরুরি নয়।
+An atheist=নাস্তিক।
+A sensualist=ভোগবিলাসী; বিপরীত।
+#58
+সার্বভৌমত্ব; রাষ্ট্রের চার উপাদান: জনসংখ্যা, ভূখণ্ড, সরকার, সার্বভৌমত্ব।
+@POL
+democracy=গণতন্ত্র ছাড়াও রাষ্ট্র হয়; যেমন রাজতন্ত্র।
+rule of law=আইনের শাসন; সুশাসনের শর্ত, রাষ্ট্রের উপাদান নয়।
+a parliament=সংসদ; সব রাষ্ট্রে নেই।
+#59
+বিরক্ত; অর্থ: নির্মাণকাজের শব্দে প্রতিবেশীরা অতিষ্ঠ।
+@MORE
+invigorated=চাঙা হওয়া।
+castigated=তীব্র তিরস্কৃত।
+incarcerated=কারাবন্দি।
+#60
+বিদ্রূপাত্মক; poke fun at = ঠাট্টা করা। noun sarcasm।
+@TRAIT
+constructive=গঠনমূলক; infamous-এর সঙ্গে মেলে না।
+uncynical=সন্দেহবাতিক নয় এমন; ইতিবাচক।
+optimistic=আশাবাদী; ইতিবাচক।
+#61
+প্রমাণ দিয়ে সমর্থন করা; অর্থ: অভিযোগ প্রমাণের জন্য সাক্ষ্য যথেষ্ট ছিল না।
+@MORE
+celebrate=উদ্‌যাপন করা; অভিযোগের সঙ্গে বসে না।
+distort=বিকৃত করা।
+contradict=বিরোধিতা করা; insufficient থাকায় ভাব মেলে না।
+#62
+তীব্র বিরোধিতা; তাই পরিকল্পনা তুলে নেওয়া হয়।
+@COLL
+applause=হাততালি; তাহলে তুলে নেওয়া হতো না।
+indifference=উদাসীনতা; fierce-এর সঙ্গে বসে না।
+approval=অনুমোদন; তাহলে তুলে নেওয়া হতো না।
+#63
+হাতের লেখা পড়া যায় না; il + legible। বিপরীত legible।
+@CANT
+incapable of being heard=inaudible।
+incapable of being seen=invisible।
+incapable of being expressed=inexpressible, ineffable।
+#64
+আলোকিত; illuminate আলো দিয়ে উজ্জ্বল করা।
+@CONF
+lightened=হালকা করা; lighten the load।
+eliminated=বাদ দেওয়া।
+enlightened=জ্ঞানে আলোকিত; enlightened people।
+#65
+বেশি কথায় ভরা; noun verbosity; বিপরীত concise।
+@PUB
+a large speech=speech-এর সঙ্গে long বসে।
+an ornamental speech=অলংকারময় ভাষণ।
+a maiden speech=প্রথম ভাষণ।
+#66
+দ্ব্যর্থক কথা বলে সত্য এড়ানো; Macbeth-এ ডাইনিদের কথা এর উদাহরণ।
+@LING
+A true statement=সত্য কথা; truth, verity।
+Equal opportunity to get a job=চাকরিতে সমান সুযোগ; equi- দেখে ভুল।
+Free expression of opinions=মত প্রকাশের স্বাধীনতা; freedom of expression।
+#67
+বাধা; despite বিপরীত ভাব চায়, তাই নেতিবাচক শব্দ।
+@DES
+benefits=সুবিধা; despite মানায় না।
+assets=সম্পদ বা গুণ; despite মানায় না।
+achievements=অর্জন; despite মানায় না।
+improvements=উন্নতি; despite মানায় না।
+#68
+দুর্বলতা; lack (ঘাটতি) নেতিবাচক, তাই এটিই মেলে।
+@COLL
+benefit=সুবিধা; ঘাটতি সুবিধা হয় না।
+advantage=সুবিধা; বিপরীত ভাব।
+achievement=অর্জন; বিপরীত ভাব।
+action=কাজ; অর্থ মেলে না।
+#69
+=benign
+#70
+=sluggish
+#71
+অবৈধভাবে বানানো, বিক্রি বা পাচার করা; noun bootlegger।
+@STEAL
+import=বৈধ আমদানি।
+export=বৈধ রপ্তানি।
+distribute=বিতরণ করা।
+#72
+বক্তার উঁচু মঞ্চ; উচ্চারণ ডেইস।
+@CONF
+dias=ভুল বানান; সবচেয়ে বেশি হওয়া ভুল।
+daias=ভুল বানান।
+deis=ভুল বানান।
+#73
+পবিত্র জায়গায় যাওয়া যাত্রী; যেমন হজযাত্রী; Chaucer-এর The Canterbury Tales-এর চরিত্ররাও তাই।
+@JOBS
+new country=নতুন দেশে যান emigrant বা explorer।
+mosque=মসজিদ পবিত্র, তবে শব্দটি সব ধর্মের তীর্থ বোঝায়।
+bazar=বাজার; সম্পর্ক নেই।
+#74
+লাতিন tertius (তৃতীয়); tertiary education: উচ্চশিক্ষা; tertiary sector: সেবা খাত।
+@SKY
+Primary=প্রথম বা প্রাথমিক।
+Territorial=ভূখণ্ডসংক্রান্ত।
+Terrible=ভয়ানক।
+#75
+অমূল্য; in- থাকলেও না-বাচক নয়। সমার্থক priceless; বিপরীত valueless।
+@PRE
+Not useful=useless বা valueless; in- দেখে ভুল।
+Less useful=কম দরকারি; অর্থ মেলে না।
+May or may not be useful=অনিশ্চিত; অর্থ মেলে না।
+#76
+বাধ্য, পোষ মানা; লাতিন docere (শেখানো); সমার্থক submissive, obedient।
+@TRAIT
+wild=বুনো; বিপরীত।
+angry=রাগান্বিত।
+disheartened=হতাশ।
+#77
+একই মা-বাবার ভাই অথবা বোন; I have two siblings।
+@JOBS
+a brother=শুধু ভাই নয়।
+a sister=শুধু বোন নয়।
+a brother and a sister=একজনকেই sibling বলে; দুজন হলে siblings।
+#78
+নিজের মন ও ভাবনা নিয়ে চিন্তা করে; intro (ভেতরে) + spect (দেখা)।
+@TRAIT
+reserved=চাপা স্বভাবের; কথা কম বলে।
+selfish=স্বার্থপর।
+rude=অভদ্র।
+#79
+সবচেয়ে কম; little-less-least; অর্থ: এ বিষয়ে আমার আগ্রহ খুবই কম।
+@FEW
+no=একেবারে নেই; সেটি no interest।
+less=comparative: তুলনায় কম।
+few=countable বহুবচনে; interest এখানে uncountable।
+#80
+রাস্তা, নদী বা লাইন চলে গেছে বোঝাতে run; অর্থ: রাস্তাটি সুড়ঙ্গের ভেতর দিয়ে গেছে।
+@COLL
+is=is through হয় না; passes বা runs হয়।
+gets=get through মানে কষ্টে পার হওয়া।
+walks=মানুষ হাঁটে, রাস্তা নয়।
+#81
+কফিন বহনকারী; pall মানে কফিন ঢাকার কাপড়।
+@JOBS
+mourners=শোক জানাতে আসা মানুষ।
+grave diggers=কবর খননকারী।
+processioners=মিছিলের লোক; প্রচলিত শব্দ নয়।
+#82
+চমৎকার; কথ্য ইংরেজিতে প্রশংসা; terror দেখে ভুল হয়।
+@TRAIT
+Funny=মজার।
+Very ugly=কুৎসিত; বিপরীত ভাব।
+Horrible=ভয়ানক; terrible-এর অর্থ।
+#83
+চিকিৎসা করা; the sick = অসুস্থ মানুষেরা; subject বহুবচন, তাই treat।
+@COM
+operate=অস্ত্রোপচার বোঝাতে operate on লাগে।
+admit=ভর্তি করা; হাসপাতালের মূল কাজ চিকিৎসা।
+nurse=সেবা করা; নার্সের কাজ।
+#84
+উচ্চারণ এক, বানান ও অর্থ আলাদা; homo (একই) + phone (ধ্বনি)।
+@HOMO
+homographs=বানান এক, অর্থ আলাদা: lead, tear।
+homogeneous=একজাতীয়; শব্দের শ্রেণি নয়।
+homonyms=বানান ও উচ্চারণ দুটিই এক: bank, bat।
+#85
+লাতিন post (পরে) + scriptum (লেখা); সংক্ষেপে PS।
+@PUB
+corrigendum=ছাপা ভুলের সংশোধনী।
+posterity=ভবিষ্যৎ বংশধর।
+postdiction=ঘটনা ঘটার পরে তার ব্যাখ্যা।
+#86
+আইন বা চুক্তি বাতিল করা; সমার্থক annul, revoke, rescind।
+@POL
+to approve=অনুমোদন করা; বিপরীত ভাব।
+to enact=আইন পাস করা; বিপরীত।
+to extend=মেয়াদ বাড়ানো।
+to ratify=চুক্তি অনুসমর্থন করা।
+#87
+=truce
+#88
+শিক্ষাদানবিদ্যা; শিশুদের জন্য pedagogy, বড়দের জন্য andragogy।
+@LOGY
+Linguistics=ভাষাবিজ্ঞান।
+History=ইতিহাস।
+Teachership=শিক্ষকের পদ; বিদ্যার নাম নয়।
+#89
+বাক্যে শব্দ সাজানোর নিয়ম।
+@LING
+a supplementary tax=বাড়তি কর; tax দেখে ভুল।
+a synchronizing act=একসঙ্গে মেলানো; synchronisation।
+manner of speech=বলার ভঙ্গি; diction।
+#90
+ব্যতিক্রমী; conventional = প্রচলিত, তাই এটি তার অর্থ নয়।
+@TRAIT
+customary=প্রথাগত; সমার্থক।
+unexceptional=সাধারণ; সমার্থক।
+common=সাধারণ; সমার্থক।
+#91
+পর্যাপ্ত; সমার্থক sufficient, ample; বিপরীত inadequate; noun adequacy।
+@FEW
+Dearth=অভাব।
+Insufficient=অপর্যাপ্ত; বিপরীত।
+Little=প্রায় নেই।
+#92
+সুস্পষ্ট ও আলাদা; বিপরীত indistinct, vague; noun distinction।
+@CONF
+Perplexing=বিভ্রান্তিকর; বিপরীত ভাব।
+Distressed=কষ্টে থাকা; dist- দেখে ভুল।
+Easy=সহজ।
+#93
+phil (প্রেম) + anthropos (মানুষ); যেমন হাজী মুহম্মদ মুহসীন ও রণদাপ্রসাদ সাহা।
+@PHIL
+philosopher=দার্শনিক।
+person of wide views=উদার মতের মানুষ; broad-minded।
+physical therapist=ফিজিওথেরাপিস্ট।
+#94
+অসাধারণ দক্ষতা; অর্থ: মাঠে দক্ষতার জন্য তরুণ খেলোয়াড় জনপ্রিয় হন।
+@TRAIT
+sluggishness=মন্থরতা; exceptional প্রশংসার সঙ্গে মেলে না।
+monotony=একঘেয়েমি।
+bickering=তুচ্ছ ঝগড়া।
+#95
+একসঙ্গে অর্থ; co-operate, co-author, coexist।
+@PRE SUF
+ness=suffix; kindness।
+ful=suffix; careful।
+ment=suffix; agreement।
+#96
+গ্রিক pseudes (মিথ্যা); pseudonym: ছদ্মনাম; pseudoscience: ছদ্মবিজ্ঞান।
+@PRE
+Fame=খ্যাতি।
+Fortune=ভাগ্য।
+Danger=বিপদ।
+#97
+such + a + adjective + একবচন noun; অর্থ: এত দিন তোমার সঙ্গে দেখা হয়নি।
+@SUCH
+so long time=so-এর পরে adjective + a + noun: so long a time।
+such long time=মাঝে a বাদ গেছে।
+so many times=কতবার বোঝায়; for-এর সঙ্গে বসে না।
+#98
+take somebody's pulse = নাড়ি দেখা।
+@COLL
+The doctor found my pulse.=নাড়ি খুঁজে পাওয়া; পরীক্ষা করা নয়।
+The doctor looked my pulse.=look-এর পরে at লাগে; তবু এ অর্থে চলে না।
+The doctor saw my pulse.=বাংলা দেখা থেকে সরাসরি অনুবাদ; ভুল।
+#99
+ক্ষমাযোগ্য; বিপরীত mortal sin (মহাপাপ)।
+@CONF
+venal=ঘুষখোর, টাকায় কেনা যায় এমন।
+vendor=বিক্রেতা।
+vindictive=প্রতিহিংসাপরায়ণ।
+#100
+verb দরকার; affect = প্রভাবিত করা; অর্থ: এ ফল ভবিষ্যতে প্রভাব ফেলবে।
+@CONF
+efect=ভুল বানান।
+defect=ত্রুটি (noun); দলত্যাগ করা (verb)।
+effect=noun: ফল; verb হলে ঘটানো: effect a change।
+#101
+সবাই পুরোপুরি প্রস্তুত; অর্থ: আমরা নৌভ্রমণে যেতে তৈরি।
+@CONF
+already=ইতিমধ্যে; perfect tense-এর সঙ্গে বসে।
+nearly to ready=শব্দের ক্রম ভুল; nearly ready হয়।
+lately to be ready=গঠন ভুল; lately মানে সম্প্রতি।
+#102
+ছোটখাটো জিনিস চুরি; এক বোতল তেল সামান্য জিনিস।
+@STEAL
+embezzling=দায়িত্বে থাকা টাকা আত্মসাৎ।
+swindling=ঠকিয়ে টাকা নেওয়া।
+looting=দাঙ্গা বা যুদ্ধে লুট।
+#103
+r-এর আগে in- বদলে ir- হয়; শুদ্ধ irregular।
+@PRE
+Unfair=শুদ্ধ; un + fair।
+Irregular=শুদ্ধ; ir + regular।
+Irrelevant=শুদ্ধ; ir + relevant।
+Impolite=শুদ্ধ; p-এর আগে im-।
+#104
+in + gratitude = অকৃতজ্ঞতা; বাকিগুলোতে in শব্দেরই অংশ, আলাদা করলে মূল শব্দ থাকে না।
+@PRE
+intrepid=নির্ভীক; trepid এখন প্রায় অচল শব্দ।
+incense=ধূপ; রাগিয়ে দেওয়া।
+inveterate=বহুদিনের অভ্যাসে পাকা।
+#105
+brave থেকে noun bravery; -ment বসে verb-এর পরে।
+@SUF
+Movement=শুদ্ধ; move + ment।
+Agreement=শুদ্ধ; agree + ment।
+Peaceful=শুদ্ধ; peace + ful।
+Kindness=শুদ্ধ; kind + ness।
+#106
+pay থেকে noun payment।
+@SUF
+Appreciation=শুদ্ধ; appreciate + ion।
+Sadness=শুদ্ধ; sad + ness।
+Development=শুদ্ধ; develop + ment।
+Happiness=শুদ্ধ; y বদলে i, তারপর ness।
+#107
+booklet = ছোট বই বা পুস্তিকা; আরও leaflet, droplet, piglet।
+@SUF
+Chief=প্রধান বোঝায় arch-: archbishop।
+Square=চারকোনা; এ অর্থে suffix নয়।
+Half=অর্ধেক বোঝায় semi-, hemi-: semicircle।
+#108
+l-এর আগে il- বসে; শুদ্ধ illogical।
+@PRE
+Misplace=শুদ্ধ; mis + place।
+Useful=শুদ্ধ; use + ful।
+Incomplete=শুদ্ধ; in + complete।
+Nonverbal=শুদ্ধ; non + verbal।
