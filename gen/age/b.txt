@@ -1,0 +1,239 @@
+%%TL
+যুগ বিভাজন এক নজরে:
+• Old English 450–1066; Middle English 1066–1500; Renaissance 1500–1660
+• Neoclassical 1660–1798; Romantic 1798–1832; Victorian 1832–1901; Modern 1901–1939; Postmodern 1939/45–বর্তমান
+%%TL2
+উপযুগ:
+• Renaissance: Elizabethan 1558–1603, Jacobean 1603–1625, Caroline 1625–1649, Commonwealth 1649–1660
+• Neoclassical: Restoration 1660–1700, Augustan (Pope) 1700–1745, Sensibility (Johnson) 1745–1798
+• Victorian-এর ভেতর: Pre-Raphaelite 1848–1860, Aestheticism ও Decadence 1880–1901
+• Modern: Edwardian 1901–1910, Georgian 1910–1936
+%%OE
+Old English যুগ (450–1066):
+• অন্য নাম Anglo-Saxon Period; শুরু জার্মানিক গোত্র Angles, Saxons ও Jutes-এর আগমনে, শেষ Norman Conquest-এ
+• পদ্য: Beowulf, The Wanderer, The Seafarer, The Dream of the Rood; গদ্য: Anglo-Saxon Chronicle
+• লেখক: Caedmon, Cynewulf, Bede, King Alfred, Ælfric, Wulfstan
+• বৈশিষ্ট্য: অনুপ্রাস (alliteration), kenning, বীরত্ব ও নিয়তি (Wyrd), পরে খ্রিস্টধর্মের প্রভাব
+%%BEO
+Beowulf:
+• রচয়িতা অজানা; ৩,১৮২ লাইন; ইংরেজি সাহিত্যের প্রাচীনতম মহাকাব্য
+• নায়ক Beowulf, Geat গোত্রের; হত্যা করেন Grendel, Grendel-এর মা ও ড্রাগন; ডেনমার্কের রাজা Hrothgar, প্রাসাদ Heorot
+%%OEM
+Old English-এর চার পাণ্ডুলিপি:
+• Exeter Book: The Wanderer, The Seafarer, ধাঁধা; Vercelli Book: The Dream of the Rood
+• Junius Manuscript: Genesis, Exodus; Nowell Codex (Cotton Vitellius A.xv): Beowulf, Judith
+%%OEA
+Old English যুগের লেখক:
+• Caedmon: প্রথম পরিচিত ইংরেজ কবি, ৭ম শতক, Caedmon's Hymn, Whitby মঠ
+• Cynewulf: Christ II, Juliana, Elene, The Fates of the Apostles; নিজের নাম লিখতেন Runic অক্ষরে
+• Bede: লাতিনে Ecclesiastical History of the English People, ৭৩১; ইংরেজ ইতিহাসের জনক
+• King Alfred: ৮৭১–৮৯৯; লাতিন বই অনুবাদ, Anglo-Saxon Chronicle শুরু; ইংরেজি গদ্যের জনক
+%%ME
+Middle English যুগ (1066–1500):
+• শুরু Norman Conquest, ১৪ অক্টোবর ১০৬৬, Battle of Hastings; রাজদরবারের ভাষা হয় ফরাসি
+• ভাগ: Anglo-Norman 1066–1340, Age of Chaucer 1340–1400, Barren Age 1400–1485/1500
+• ধারা: রোমান্স, রূপক (allegory), স্বপ্নকাব্য, ব্যালাড, Mystery, Miracle ও Morality নাটক
+• ঘটনা: Black Death ১৩৪৮, Hundred Years' War ১৩৩৭–১৪৫৩, Peasants' Revolt ১৩৮১, ছাপাখানা ১৪৭৬
+%%CH
+Geoffrey Chaucer (আনু. ১৩৪০–১৪০০):
+• ইংরেজি কবিতার জনক; Westminster Abbey-র Poets' Corner-এ সমাহিত প্রথম কবি
+• ফরাসি পর্ব: The Book of the Duchess; ইতালীয় পর্ব: The House of Fame, The Parliament of Fowls, Troilus and Criseyde
+• ইংরেজ পর্ব: The Canterbury Tales, গল্প ২৪টি, East Midland উপভাষায়
+• আনেন heroic couplet ও rhyme royal
+%%CHA
+Chaucer-এর সময়ের লেখক:
+• William Langland: Piers Plowman; John Gower: Confessio Amantis; John Wycliffe: বাইবেলের ইংরেজি অনুবাদ
+• অজানা Gawain/Pearl কবি: Sir Gawain and the Green Knight, Pearl, Patience, Cleanness
+%%C15
+পঞ্চদশ শতক:
+• Barren Age: বড় কবির অভাব; কারণ Wars of the Roses, ১৪৫৫–১৪৮৫
+• William Caxton: ছাপাখানা ১৪৭৬; Sir Thomas Malory: Le Morte d'Arthur, ১৪৮৫; Everyman: Morality নাটক
+• Scottish Chaucerians: Robert Henryson, William Dunbar, King James I
+%%DR
+মধ্যযুগের নাটক:
+• Mystery: বাইবেলের কাহিনি; Miracle: সাধুদের জীবন ও অলৌকিক ঘটনা; Morality: গুণ-দোষকে চরিত্র বানানো
+• Interlude: ছোট হাস্যরসের নাটক, Morality ও Elizabethan নাটকের মাঝের ধাপ; লেখক John Heywood
+%%REN
+Renaissance যুগ (1500–1660):
+• অর্থ পুনর্জন্ম (rebirth); শুরু ইতালিতে, ১৪শ শতক; গ্রিক ও লাতিন জ্ঞানের নবজাগরণ
+• মূল ভাব: মানবতাবাদ (humanism), ব্যক্তিস্বাতন্ত্র্য, অজানাকে জানার আগ্রহ, ধর্মসংস্কার
+• ভাগ: প্রস্তুতি পর্ব 1500–1558, Elizabethan 1558–1603, Jacobean 1603–1625, Caroline 1625–1649, Commonwealth 1649–1660
+%%RE1
+Renaissance-এর প্রথম পর্ব:
+• Sir Thomas More: Utopia, ১৫১৬, লাতিনে; William Tyndale: New Testament-এর অনুবাদ, ১৫২৬
+• Sir Thomas Wyatt: ইংরেজিতে সনেট আনেন; Henry Howard, Earl of Surrey: blank verse ও ইংরেজ ধাঁচের সনেট
+• Tottel's Miscellany, ১৫৫৭: প্রথম ছাপা কবিতা সংকলন
+%%EL
+Elizabethan যুগ (1558–1603):
+• রানি Elizabeth I-এর শাসনকাল; ইংরেজি সাহিত্যের স্বর্ণযুগ; নাটক ও গীতিকবিতার বিকাশ
+• ঘটনা: প্রথম স্থায়ী থিয়েটার The Theatre ১৫৭৬, Spanish Armada-র পরাজয় ১৫৮৮, Globe Theatre ১৫৯৯
+• লেখক: Spenser, Sidney, Marlowe, Shakespeare, Kyd, Lyly, Hooker
+%%UW
+University Wits:
+• Oxford: John Lyly, George Peele, Thomas Lodge; Cambridge: Christopher Marlowe, Robert Greene, Thomas Nashe
+• Thomas Kyd দলে ধরা হয়, তবে বিশ্ববিদ্যালয়ে পড়েননি; নামটি দেন George Saintsbury
+%%MA
+Christopher Marlowe (১৫৬৪–১৫৯৩):
+• ইংরেজি ট্র্যাজেডির জনক; Tamburlaine, Doctor Faustus, The Jew of Malta, Edward II
+• blank verse-কে শক্তিশালী করেন, Ben Jonson বলেন mighty line
+%%SP
+Edmund Spenser (আনু. ১৫৫২–১৫৯৯):
+• উপাধি কবিদের কবি (Poet's Poet), Charles Lamb-এর দেওয়া
+• The Shepheardes Calender ১৫৭৯, The Faerie Queene ১৫৯০ ও ১৫৯৬, Amoretti, Epithalamion; Spenserian stanza ৯ লাইনের
+%%SI
+Sir Philip Sidney (১৫৫৪–১৫৮৬):
+• Astrophel and Stella: প্রথম বড় ইংরেজি সনেটগুচ্ছ; Arcadia: গদ্য রোমান্স; An Apology for Poetry: প্রথম বড় ইংরেজি সাহিত্য সমালোচনা
+%%SH
+William Shakespeare (১৫৬৪–১৬১৬):
+• নাটক ৩৭টি, সনেট ১৫৪টি; Stratford-upon-Avon; First Folio ১৬২৩, সম্পাদক Heminges ও Condell
+• Elizabethan পর্ব: Romeo and Juliet, A Midsummer Night's Dream, Julius Caesar, Hamlet
+• Jacobean পর্ব: Othello, King Lear, Macbeth, Antony and Cleopatra, The Winter's Tale, The Tempest
+%%JA
+Jacobean যুগ (1603–1625):
+• রাজা James I-এর শাসনকাল; নামটি James-এর লাতিন Jacobus থেকে; তিনি Stuart বংশের
+• মেজাজ: অন্ধকার, সংশয় ও প্রতিশোধের ট্র্যাজেডি; বড় গদ্যকর্ম King James Bible, ১৬১১
+• লেখক: Shakespeare (শেষ পর্ব), Ben Jonson, John Donne, Francis Bacon, John Webster, Robert Burton
+%%BJ
+Ben Jonson (১৫৭২–১৬৩৭):
+• Comedy of Humours-এর প্রবর্তক; Every Man in His Humour ১৫৯৮, Volpone, The Alchemist, Bartholomew Fair
+• Shakespeare সম্পর্কে তাঁর কথা: not of an age, but for all time
+%%BAC
+Francis Bacon (১৫৬১–১৬২৬):
+• ইংরেজি প্রবন্ধের জনক; Essays: ১৫৯৭ সালে ১০টি, ১৬১২ সালে ৩৮টি, ১৬২৫ সালে ৫৮টি
+• The Advancement of Learning ১৬০৫, Novum Organum ১৬২০, New Atlantis ১৬২৭
+%%MET
+Metaphysical কবি:
+• John Donne, George Herbert, Andrew Marvell, Henry Vaughan, Richard Crashaw, Abraham Cowley
+• বৈশিষ্ট্য: conceit (অদ্ভুত তুলনা), যুক্তি ও আবেগের মিশ্রণ; নামটি জনপ্রিয় করেন Samuel Johnson, Life of Cowley-তে
+%%CA
+Caroline যুগ (1625–1649):
+• রাজা Charles I-এর শাসনকাল; নামটি Charles-এর লাতিন Carolus থেকে; গৃহযুদ্ধ শুরু ১৬৪২, রাজার শিরশ্ছেদ ৩০ জানুয়ারি ১৬৪৯
+• Cavalier কবি: Robert Herrick, Thomas Carew, Sir John Suckling, Richard Lovelace; রাজার সমর্থক, বিষয় প্রেম ও carpe diem
+• রচনা: Herbert-এর The Temple ১৬৩৩, Milton-এর Comus ১৬৩৪ ও Lycidas ১৬৩৭, Browne-এর Religio Medici
+%%CO
+Commonwealth যুগ (1649–1660):
+• অন্য নাম Puritan Interregnum; রাজাহীন সময়, নেতা Oliver Cromwell, পরে ছেলে Richard Cromwell
+• থিয়েটার বন্ধ ছিল ১৬৪২ থেকে ১৬৬০; তাই নাটক কম, গদ্য ও রাজনৈতিক লেখা বেশি
+• রচনা: Hobbes-এর Leviathan ১৬৫১, Walton-এর The Compleat Angler ১৬৫৩, Marvell-এর An Horatian Ode
+%%MI
+John Milton (১৬০৮–১৬৭৪):
+• প্রথম পর্ব: L'Allegro, Il Penseroso, Comus, Lycidas; মাঝের পর্ব: গদ্য, Areopagitica ১৬৪৪
+• শেষ পর্ব (অন্ধ অবস্থায়): Paradise Lost ১৬৬৭, Paradise Regained ও Samson Agonistes ১৬৭১
+• Cromwell সরকারের Latin Secretary; Puritan যুগের সেরা কবি, মহাকাব্য প্রকাশ Restoration যুগে
+%%NC
+Neoclassical যুগ (1660–1798):
+• প্রাচীন গ্রিক ও রোমান সাহিত্যের নিয়ম অনুসরণ; মূল কথা যুক্তি, শৃঙ্খলা, পরিমিতি, শুদ্ধতা
+• প্রধান ধারা: ব্যঙ্গ (satire), heroic couplet, প্রবন্ধ, উপন্যাস; অন্য নাম Age of Reason, Enlightenment
+• ভাগ: Restoration 1660–1700, Augustan 1700–1745, Sensibility (Johnson) 1745–1798
+%%RS
+Restoration যুগ (1660–1700):
+• Charles II-এর সিংহাসনে ফেরা দিয়ে শুরু; থিয়েটার আবার খোলে, নারী অভিনেত্রী মঞ্চে আসেন
+• ধারা: Comedy of Manners, Heroic drama, ব্যঙ্গ কবিতা, আধুনিক গদ্য; অন্য নাম Age of Dryden
+• ঘটনা: Royal Society ১৬৬০, Great Plague ১৬৬৫, Great Fire ১৬৬৬, Glorious Revolution ১৬৮৮
+• লেখক: Dryden, Bunyan, Congreve, Wycherley, Etherege, Aphra Behn, Samuel Pepys, John Locke
+%%DRY
+John Dryden (১৬৩১–১৭০০):
+• প্রথম সরকারি Poet Laureate, ১৬৬৮; Samuel Johnson তাঁকে বলেন ইংরেজি সমালোচনার জনক
+• Absalom and Achitophel ১৬৮১, Mac Flecknoe ১৬৮২, All for Love ১৬৭৮, Annus Mirabilis ১৬৬৭, An Essay of Dramatic Poesy ১৬৬৮
+%%CM
+Comedy of Manners:
+• বিষয় অভিজাত সমাজের প্রেম, বিয়ে, ভণ্ডামি; ভাষা চতুর সংলাপে ভরা
+• William Congreve: The Way of the World ১৭০০; William Wycherley: The Country Wife ১৬৭৫; George Etherege: The Man of Mode ১৬৭৬
+• পরে ফেরান Oliver Goldsmith ও R. B. Sheridan, তারপর Oscar Wilde
+%%AU
+Augustan যুগ (1700–1745):
+• নাম রোমান সম্রাট Augustus থেকে; তাঁর সময়ে লিখতেন Virgil, Horace ও Ovid; অন্য নাম Age of Pope
+• ধারা: ব্যঙ্গ, heroic couplet, সাময়িকপত্র, উপন্যাসের শুরু; আড্ডার জায়গা কফি হাউস
+• লেখক: Alexander Pope, Jonathan Swift, Joseph Addison, Richard Steele, Daniel Defoe, John Gay
+%%PO
+Alexander Pope (১৬৮৮–১৭৪৪):
+• An Essay on Criticism ১৭১১, The Rape of the Lock ১৭১২ ও ১৭১৪, The Dunciad ১৭২৮, An Essay on Man ১৭৩৩–৩৪
+• heroic couplet-এর সেরা কবি; Homer-এর Iliad ও Odyssey অনুবাদ করেন
+%%PR
+গদ্য ও সাময়িকপত্র:
+• The Tatler ১৭০৯: Richard Steele; The Spectator ১৭১১: Addison ও Steele; The Rambler ১৭৫০: Samuel Johnson
+• Swift: A Tale of a Tub ১৭০৪, Gulliver's Travels ১৭২৬, A Modest Proposal ১৭২৯
+%%NO
+উপন্যাসের শুরু:
+• Daniel Defoe: Robinson Crusoe ১৭১৯, Moll Flanders ১৭২২; Samuel Richardson: Pamela ১৭৪০, Clarissa ১৭৪৮
+• Henry Fielding: Joseph Andrews ১৭৪২, Tom Jones ১৭৪৯; Laurence Sterne: Tristram Shandy ১৭৫৯–৬৭; Tobias Smollett: Roderick Random ১৭৪৮
+• এই চারজন (Richardson, Fielding, Smollett, Sterne) উপন্যাসের চার চাকা
+%%JO
+Age of Sensibility (1745–1798):
+• অন্য নাম Age of Johnson; যুক্তির সঙ্গে আবেগ ও প্রকৃতির দিকে ঝোঁক, Romantic যুগের প্রস্তুতি
+• Samuel Johnson: Dictionary ১৭৫৫, Rasselas ১৭৫৯, Lives of the Poets ১৭৭৯–৮১; জীবনী লেখেন James Boswell, ১৭৯১
+• Goldsmith: The Vicar of Wakefield, She Stoops to Conquer; Sheridan: The Rivals, The School for Scandal
+• Edmund Burke, Edward Gibbon, Edward Young, William Cowper
+%%PRE
+Pre-Romantic কবি:
+• Thomas Gray: Elegy Written in a Country Churchyard, ১৭৫১; James Thomson: The Seasons; William Collins; William Cowper: The Task
+• Robert Burns: স্কটিশ ভাষায় কবিতা, ১৭৮৬; William Blake: Songs of Innocence ১৭৮৯, Songs of Experience ১৭৯৪
+%%GO
+Gothic উপন্যাস:
+• Horace Walpole: The Castle of Otranto, ১৭৬৪, প্রথম Gothic উপন্যাস; Ann Radcliffe: The Mysteries of Udolpho, ১৭৯৪
+• M. G. Lewis: The Monk, ১৭৯৬; Mary Shelley: Frankenstein, ১৮১৮; Bram Stoker: Dracula, ১৮৯৭
+%%RO
+Romantic যুগ (1798–1832):
+• শুরু Lyrical Ballads, ১৭৯৮; শেষ Reform Act ও Sir Walter Scott-এর মৃত্যু, ১৮৩২
+• বৈশিষ্ট্য: প্রকৃতি, কল্পনা, আবেগ, ব্যক্তিসত্তা, সাধারণ মানুষের ভাষা, অতীত ও অলৌকিকতা
+• প্রভাব: ফরাসি বিপ্লব ১৭৮৯, Rousseau; স্লোগান Liberty, Equality, Fraternity
+%%RP
+Romantic কবি:
+• প্রথম প্রজন্ম: William Blake, William Wordsworth ১৭৭০–১৮৫০, S. T. Coleridge ১৭৭২–১৮৩৪, Robert Southey ১৭৭৪–১৮৪৩
+• দ্বিতীয় প্রজন্ম: Lord Byron ১৭৮৮–১৮২৪, P. B. Shelley ১৭৯২–১৮২২, John Keats ১৭৯৫–১৮২১
+• Lake Poets: Wordsworth, Coleridge, Southey
+%%RW
+Romantic যুগের গদ্য:
+• Charles Lamb: Essays of Elia, ১৮২৩; William Hazlitt: The Spirit of the Age, ১৮২৫; Thomas De Quincey: Confessions of an English Opium-Eater, ১৮২১
+• Coleridge: Biographia Literaria, ১৮১৭; Sir Walter Scott: Waverley ১৮১৪, Ivanhoe; Jane Austen: Pride and Prejudice ১৮১৩, Emma; Mary Shelley: Frankenstein ১৮১৮
+%%VI
+Victorian যুগ (1832–1901):
+• রানি Victoria-র শাসন ১৮৩৭–১৯০১; অনেকে যুগের শুরু ধরেন Reform Act, ১৮৩২ থেকে
+• বৈশিষ্ট্য: শিল্পায়ন, বিজ্ঞান ও ধর্মের দ্বন্দ্ব, নৈতিকতা, উপন্যাসের স্বর্ণযুগ, dramatic monologue
+• ঘটনা: Great Exhibition ১৮৫১, Darwin-এর On the Origin of Species ১৮৫৯, Education Act ১৮৭০
+%%VN
+Victorian ঔপন্যাসিক:
+• Charles Dickens: Pickwick Papers, Oliver Twist, Hard Times, Great Expectations; W. M. Thackeray: Vanity Fair ১৮৪৭–৪৮
+• Charlotte Brontë: Jane Eyre ১৮৪৭; Emily Brontë: Wuthering Heights ১৮৪৭; George Eliot: Middlemarch, Silas Marner
+• Thomas Hardy: Tess ১৮৯১, Jude the Obscure ১৮৯৫; Oscar Wilde: The Picture of Dorian Gray
+%%VP
+Victorian কবি:
+• Alfred Tennyson: Poet Laureate ১৮৫০–৯২, In Memoriam, Ulysses; Robert Browning: My Last Duchess, dramatic monologue-এর সেরা কবি
+• Matthew Arnold: Dover Beach; Elizabeth Barrett Browning: Sonnets from the Portuguese; G. M. Hopkins: sprung rhythm
+%%VG
+Victorian গদ্য ও চিন্তা:
+• Thomas Carlyle: Sartor Resartus, Past and Present; John Ruskin: Modern Painters, Unto This Last; Matthew Arnold: Culture and Anarchy ১৮৬৯
+• J. S. Mill: On Liberty ১৮৫৯; Cardinal Newman: Apologia Pro Vita Sua; Walter Pater: The Renaissance ১৮৭৩
+%%PB
+Pre-Raphaelite Brotherhood (১৮৪৮):
+• প্রতিষ্ঠাতা D. G. Rossetti, William Holman Hunt, John Everett Millais; আদর্শ Raphael-এর আগের ইতালীয় শিল্প
+• কবি: D. G. Rossetti: The Blessed Damozel; Christina Rossetti: Goblin Market ১৮৬২; William Morris; A. C. Swinburne
+%%AE
+Aestheticism ও Decadence (1880–1901):
+• মূল কথা শিল্পের জন্য শিল্প (Art for Art's Sake); গুরু Walter Pater
+• Oscar Wilde: The Picture of Dorian Gray, The Importance of Being Earnest; Ernest Dowson; Aubrey Beardsley, The Yellow Book ১৮৯৪–৯৭
+• ১৮৯০-এর দশককে বলা হয় fin de siècle
+%%MO
+Modern যুগ (1901–1939):
+• ভাগ: Edwardian 1901–1910 (Edward VII), Georgian 1910–1936 (George V)
+• বৈশিষ্ট্য: ভাঙা কাঠামো, stream of consciousness, free verse, মিথের ব্যবহার, নগরজীবনের হতাশা
+• প্রভাব: প্রথম বিশ্বযুদ্ধ ১৯১৪–১৮, Freud, Marx, Einstein; সেরা বছর ১৯২২: Ulysses ও The Waste Land
+%%MN
+Modern গদ্য ও নাটক:
+• Joseph Conrad: Heart of Darkness; E. M. Forster: A Passage to India ১৯২৪; D. H. Lawrence: Sons and Lovers ১৯১৩
+• James Joyce: A Portrait of the Artist as a Young Man ১৯১৬, Ulysses ১৯২২; Virginia Woolf: Mrs Dalloway ১৯২৫, To the Lighthouse ১৯২৭
+• G. B. Shaw: Man and Superman, Pygmalion; J. M. Synge: The Playboy of the Western World; Aldous Huxley: Brave New World ১৯৩২
+%%MP
+Modern কবি:
+• W. B. Yeats: The Second Coming, The Tower, নোবেল ১৯২৩; T. S. Eliot: Prufrock ১৯১৫, The Waste Land ১৯২২, Four Quartets, নোবেল ১৯৪৮
+• যুদ্ধের কবি: Rupert Brooke, Wilfred Owen, Siegfried Sassoon, Isaac Rosenberg
+• ১৯৩০-এর দশক: W. H. Auden, Stephen Spender, Louis MacNeice, C. Day Lewis
+%%PM
+Postmodern যুগ (1939/45–বর্তমান):
+• শুরু দ্বিতীয় বিশ্বযুদ্ধের পর; বৈশিষ্ট্য: metafiction, intertextuality, pastiche, বড় আখ্যানে (metanarrative) অবিশ্বাস
+• George Orwell: Animal Farm ১৯৪৫, Nineteen Eighty-Four ১৯৪৯; William Golding: Lord of the Flies ১৯৫৪, নোবেল ১৯৮৩
+• কবি: Philip Larkin, Ted Hughes, Seamus Heaney (নোবেল ১৯৯৫); ঔপন্যাসিক: Salman Rushdie, Doris Lessing, Kazuo Ishiguro
+%%PD
+যুদ্ধোত্তর নাটক:
+• Theatre of the Absurd: নাম দেন Martin Esslin, ১৯৬১; Samuel Beckett: Waiting for Godot, নোবেল ১৯৬৯; Harold Pinter: The Birthday Party, নোবেল ২০০৫
+• Angry Young Men: John Osborne: Look Back in Anger ১৯৫৬; Kingsley Amis: Lucky Jim ১৯৫৪

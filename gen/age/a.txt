@@ -1,0 +1,1337 @@
+## যুগ বিভাজন: সব যুগের সময় ও ক্রম
+Q1 Which is the earliest period of English literature?
+A The Old English Period ~ ৪৫০ থেকে ১০৬৬ সাল; প্রায় ছয় শ বছর।
+W The Middle English Period ~ দ্বিতীয় যুগ, 1066–1500।
+W The Renaissance Period ~ তৃতীয় যুগ, 1500–1660।
+W The Anglo-Norman Period ~ Middle English যুগের প্রথম ভাগ, 1066–1340।
+B TL OE
+Q1 The Old English Period is dated from—
+A 450 to 1066 ~ শুরু Anglo-Saxon-দের আগমনে, শেষ Norman Conquest-এ।
+W 1066 to 1500 ~ Middle English যুগ।
+W 1500 to 1660 ~ Renaissance যুগ।
+W 1340 to 1400 ~ Age of Chaucer।
+B TL OE
+Q1 The Middle English Period covers the years—
+A 1066–1500 ~ Norman Conquest থেকে Renaissance-এর শুরু পর্যন্ত।
+W 450–1066 ~ Old English যুগ।
+W 1500–1660 ~ Renaissance যুগ।
+W 1660–1798 ~ Neoclassical যুগ।
+B TL ME
+Q1 The Renaissance Period in English literature is generally placed between—
+A 1500 and 1660 ~ Tudor আমল থেকে রাজতন্ত্র ফেরা পর্যন্ত।
+W 1066 and 1500 ~ Middle English যুগ।
+W 1660 and 1798 ~ Neoclassical যুগ।
+W 1798 and 1832 ~ Romantic যুগ।
+B REN TL
+Q1 The Neoclassical Period began in the year—
+A 1660 ~ Charles II সিংহাসনে ফেরেন, সঙ্গে শুরু Restoration যুগ।
+W 1649 ~ Charles I-এর শিরশ্ছেদ ও Commonwealth-এর শুরু।
+W 1700 ~ Dryden-এর মৃত্যু ও Augustan যুগের শুরু।
+W 1603 ~ Elizabeth I-এর মৃত্যু ও Jacobean যুগের শুরু।
+B NC TL
+Q1 The Victorian Age in English literature is usually dated—
+A 1832–1901 ~ Reform Act থেকে রানি Victoria-র মৃত্যু পর্যন্ত।
+W 1798–1832 ~ Romantic যুগ।
+W 1901–1939 ~ Modern যুগ।
+W 1848–1860 ~ Pre-Raphaelite আন্দোলনের সময়, Victorian-এর ভেতরের একটি অংশ।
+B VI TL
+Q1 Which of the following is in the correct chronological order?
+A Renaissance – Neoclassical – Romantic – Victorian ~ 1500, 1660, 1798 ও 1832 সাল থেকে শুরু।
+W Neoclassical – Renaissance – Victorian – Romantic ~ Renaissance আগে, আর Romantic আগে Victorian-এর।
+W Renaissance – Romantic – Neoclassical – Victorian ~ Neoclassical যুগ Romantic-এর আগে।
+W Romantic – Renaissance – Neoclassical – Victorian ~ Renaissance সবার আগে।
+B TL TL2
+Q1 Which period came immediately after the Romantic Period?
+A The Victorian Period ~ Romantic শেষ 1832 সালে, তারপর এই যুগ।
+W The Modern Period ~ Victorian-এর পরের যুগ, শুরু 1901।
+W The Neoclassical Period ~ Romantic-এর ঠিক আগের যুগ, 1660–1798।
+W The Edwardian Period ~ Modern যুগের প্রথম ভাগ, 1901–1910।
+B TL VI
+Q2 Which period is the shortest among the major periods of English literature?
+A The Romantic Period ~ মাত্র ৩৪ বছর, 1798–1832।
+W The Old English Period ~ সবচেয়ে দীর্ঘ, প্রায় ৬১৬ বছর।
+W The Victorian Period ~ প্রায় ৬৯ বছর।
+W The Neoclassical Period ~ প্রায় ১৩৮ বছর।
+B TL RO
+Q2 Which is the longest period in the history of English literature?
+A The Old English Period ~ 450–1066, প্রায় ৬১৬ বছর।
+W The Middle English Period ~ দ্বিতীয় দীর্ঘতম, প্রায় ৪৩৪ বছর।
+W The Renaissance Period ~ প্রায় ১৬০ বছর।
+W The Neoclassical Period ~ প্রায় ১৩৮ বছর।
+B TL OE
+Q2 Which of these ages is NOT a part of the Renaissance Period?
+A The Restoration Age ~ Neoclassical যুগের প্রথম ভাগ, 1660–1700।
+W The Elizabethan Age ~ Renaissance-এর ভাগ, 1558–1603।
+W The Caroline Age ~ Renaissance-এর ভাগ, 1625–1649।
+W The Jacobean Age ~ Renaissance-এর ভাগ, 1603–1625।
+B TL2 REN
+Q2 Which of the following is a division of the Neoclassical Period?
+A The Augustan Age ~ 1700–1745; Neoclassical যুগের মাঝের ভাগ।
+W The Caroline Age ~ Renaissance-এর ভাগ, 1625–1649।
+W The Georgian Period ~ Modern যুগের ভাগ, 1910–1936।
+W The Commonwealth Period ~ Renaissance-এর শেষ ভাগ, 1649–1660।
+B NC TL2
+Q2 Arrange chronologically: (i) Caroline (ii) Elizabethan (iii) Commonwealth (iv) Jacobean
+A ii, iv, i, iii ~ 1558, 1603, 1625, 1649 সাল থেকে শুরু।
+W ii, i, iv, iii ~ James I (Jacobean) রাজা হন Charles I (Caroline)-এর আগে।
+W iv, ii, i, iii ~ Elizabeth I ছিলেন James I-এর আগে।
+W ii, iv, iii, i ~ Commonwealth শুরু হয় Charles I-এর মৃত্যুর পর।
+B TL2 REN
+Q2 Arrange chronologically: (i) Augustan (ii) Restoration (iii) Sensibility (iv) Commonwealth
+A iv, ii, i, iii ~ 1649, 1660, 1700, 1745 সাল থেকে শুরু।
+W ii, iv, i, iii ~ Commonwealth শেষ হলে তবেই Restoration।
+W iv, i, ii, iii ~ Augustan যুগ Restoration-এর পরে।
+W iv, ii, iii, i ~ Sensibility বা Johnson-এর যুগ Pope-এর যুগের পরে।
+B TL2 NC
+Q2 Which pair of age and ruler is correctly matched?
+A Caroline – Charles I ~ লাতিন Carolus থেকে নাম; 1625–1649।
+W Jacobean – Charles II ~ Jacobean হলো James I-এর সময়; Charles II-এর সময় Restoration।
+W Edwardian – George V ~ Edwardian হলো Edward VII-এর সময়; George V-এর সময় Georgian।
+W Restoration – James I ~ James I-এর সময় Jacobean; Restoration শুরু Charles II দিয়ে।
+B TL2 CA
+Q3 Which pair of period and starting event is NOT correct?
+A Restoration – execution of Charles I ~ শিরশ্ছেদ (১৬৪৯) দিয়ে শুরু Commonwealth; Restoration শুরু Charles II-এর ফেরায়, ১৬৬০।
+W Middle English – Norman Conquest ~ সঠিক জোড়া; ১০৬৬ সাল।
+W Romantic – publication of Lyrical Ballads ~ সঠিক জোড়া; ১৭৯৮ সাল।
+W Jacobean – accession of James I ~ সঠিক জোড়া; ১৬০৩ সাল।
+B TL TL2
+Q3 'The Age of Dryden', 'The Age of Pope' and 'The Age of Johnson' together make up—
+A the Neoclassical Period ~ যথাক্রমে Restoration, Augustan ও Sensibility।
+W the Renaissance Period ~ এর ভাগ Elizabethan, Jacobean, Caroline ও Commonwealth।
+W the Romantic Period ~ বড় ভাগ নেই; কবিদের দুই প্রজন্ম ধরা হয়।
+W the Victorian Period ~ একে Age of Tennyson বলা হয়।
+B NC TL2
+Q3 Which is the correct sequence of poets by age?
+A Chaucer – Spenser – Donne – Dryden – Pope ~ চতুর্দশ শতক, Elizabethan, Jacobean, Restoration ও Augustan।
+W Chaucer – Donne – Spenser – Pope – Dryden ~ Spenser মারা যান ১৫৯৯ সালে, Donne-এর প্রধান সময়ের আগে; Dryden ছিলেন Pope-এর আগে।
+W Spenser – Chaucer – Donne – Dryden – Pope ~ Chaucer ছিলেন Spenser-এর প্রায় দুই শ বছর আগে।
+W Chaucer – Spenser – Dryden – Donne – Pope ~ Donne মারা যান ১৬৩১ সালে, যে বছর Dryden-এর জন্ম।
+B TL TL2
+Q3 Which work is matched with the WRONG period?
+A The Way of the World – Jacobean ~ Congreve-এর এই নাটক Restoration যুগের, ১৭০০ সাল।
+W The Rape of the Lock – Augustan ~ সঠিক; Pope, ১৭১২।
+W Volpone – Jacobean ~ সঠিক; Ben Jonson, ১৬০৬।
+W The Shepheardes Calender – Elizabethan ~ সঠিক; Spenser, ১৫৭৯।
+B TL2 CM
+Q3 The year 1798 marks the end of one period and the beginning of another. They are respectively—
+A Neoclassical and Romantic ~ Lyrical Ballads প্রকাশের বছর।
+W Romantic and Victorian ~ এ বদল ১৮৩২ সালে।
+W Renaissance and Neoclassical ~ এ বদল ১৬৬০ সালে।
+W Victorian and Modern ~ এ বদল ১৯০১ সালে।
+B TL RO
+Q3 Three English reigns changed in 1603, 1625 and 1901. The ages that began in these years are—
+A Jacobean, Caroline and Edwardian ~ শুরু হয় James I, Charles I ও Edward VII-এর রাজত্ব।
+W Elizabethan, Jacobean and Victorian ~ শুরু ১৫৫৮, ১৬০৩ ও ১৮৩৭/১৮৩২ সালে।
+W Caroline, Commonwealth and Georgian ~ শুরু ১৬২৫, ১৬৪৯ ও ১৯১০ সালে।
+W Jacobean, Commonwealth and Edwardian ~ Commonwealth শুরু ১৬৪৯ সালে, তখন কোনো রাজা ছিল না।
+B TL2
+## যুগ বিভাজন: Old English (450–1066)
+Q1 The Old English Period is also known as—
+A the Anglo-Saxon Period ~ Angles ও Saxons গোত্রের নামে।
+W the Anglo-Norman Period ~ 1066–1340; Norman-দের আসার পরের সময়।
+W the Medieval Period ~ সাধারণত Middle English যুগকে বলা হয়।
+W the Augustan Period ~ Pope-এর যুগ, 1700–1745।
+B OE
+Q1 The Anglo-Saxon Period ended with—
+A the Norman Conquest ~ ১০৬৬ সাল; William the Conqueror হারান রাজা Harold-কে।
+W the Black Death ~ ১৩৪৮ সালের প্লেগ; Middle English যুগের ঘটনা।
+W the death of King Alfred ~ ৮৯৯ সাল; যুগ চলে আরও ১৬৭ বছর।
+W the Wars of the Roses ~ ১৪৫৫–১৪৮৫; Middle English যুগের শেষ দিকের যুদ্ধ।
+B OE ME
+Q1 Who is the first known English poet?
+A Caedmon ~ সপ্তম শতক; পেশায় Whitby মঠের রাখাল।
+W Cynewulf ~ অষ্টম-নবম শতকের কবি, নাম লিখতেন Runic অক্ষরে।
+W Bede ~ ইতিহাসবিদ; তাঁর বই থেকেই প্রথম কবির কথা জানা যায়।
+W Geoffrey Chaucer ~ চতুর্দশ শতক; ইংরেজি কবিতার জনক।
+B OEA OE
+Q1 Beowulf belongs to which period?
+A Old English ~ রচনা আনুমানিক অষ্টম শতক, পাণ্ডুলিপি প্রায় ১০০০ সালের।
+W Middle English ~ এ যুগের বীরকাব্য Sir Gawain and the Green Knight।
+W Renaissance ~ এ যুগের মহাকাব্য The Faerie Queene।
+W Anglo-Norman ~ এ সময়ের রচনা Layamon-এর Brut।
+B BEO OE
+Q1 The Angles, Saxons and Jutes who came to Britain were—
+A Germanic tribes ~ আসে আজকের জার্মানি, ডেনমার্ক ও নেদারল্যান্ডস এলাকা থেকে, পঞ্চম শতকে।
+W Celtic tribes ~ ব্রিটেনের আদি বাসিন্দা; বংশধর Welsh, Irish ও Scots।
+W Norman tribes ~ ফ্রান্সের Normandy থেকে আসে ১০৬৬ সালে।
+W Roman tribes ~ ব্রিটেন শাসন করে ৪৩ থেকে প্রায় ৪১০ সাল।
+B OE
+Q2 The Anglo-Saxon Chronicle was begun under the patronage of—
+A King Alfred ~ Wessex-এর রাজা, ৮৭১–৮৯৯; লেখা শুরু প্রায় ৮৯০ সালে।
+W King Arthur ~ কিংবদন্তির রাজা; তাঁকে নিয়ে Malory-র Le Morte d'Arthur।
+W King Harold ~ শেষ Anglo-Saxon রাজা; Hastings যুদ্ধে নিহত, ১০৬৬।
+W King Canute ~ ডেনিশ রাজা, ইংল্যান্ড শাসন ১০১৬–১০৩৫।
+B OEA OE
+Q2 Bede wrote his 'Ecclesiastical History of the English People' in—
+A Latin ~ শেষ করেন ৭৩১ সালে; পরে Alfred-এর সময় অনুবাদ হয়।
+W Old English ~ অনুবাদটি এই ভাষায়, মূল বই নয়।
+W Norman French ~ ইংল্যান্ডে চালু ১০৬৬ সালের পর।
+W Greek ~ Renaissance যুগে ইংল্যান্ডে এ ভাষার চর্চা বাড়ে।
+B OEA
+Q2 The most common metrical device in Old English poetry is—
+A alliteration ~ একই ধ্বনি দিয়ে শব্দ শুরু; লাইনের মাঝে থাকে বিরতি (caesura)।
+W end rhyme ~ জনপ্রিয় হয় Middle English যুগে, ফরাসি প্রভাবে।
+W blank verse ~ আনেন Earl of Surrey, ষোড়শ শতক।
+W heroic couplet ~ ইংরেজিতে আনেন Chaucer, চতুর্দশ শতক।
+B OE
+Q2 'Whale-road' for the sea is an example of—
+A kenning ~ দুই শব্দের রূপক দিয়ে জিনিসের নাম; যেমন bone-house মানে শরীর।
+W conceit ~ দূরের দুই জিনিসের অদ্ভুত তুলনা; Metaphysical কবিতার বৈশিষ্ট্য।
+W litotes ~ না-বাচক কথায় হ্যাঁ বোঝানো; এটিও Beowulf-এ আছে।
+W refrain ~ কবিতায় ঘুরে ঘুরে আসা লাইন; যেমন Deor কবিতায়।
+B OE BEO
+Q2 The hero of Beowulf belongs to which people?
+A The Geats ~ দক্ষিণ সুইডেনের গোত্র; নায়ক পরে তাদের রাজা হন।
+W The Danes ~ রাজা Hrothgar-এর জাতি; নায়ক তাদের সাহায্যে যান।
+W The Frisians ~ উত্তর সাগর তীরের জাতি; কাব্যে যুদ্ধের কাহিনিতে আছে।
+W The Jutes ~ Britain-এ আসা তিন গোত্রের একটি।
+B BEO
+Q2 Which work is an elegiac poem of the Anglo-Saxon Period?
+A The Wanderer ~ প্রভু ও সঙ্গী হারানো এক নির্বাসিতের বিলাপ; আছে Exeter Book-এ।
+W Pearl ~ মেয়ের মৃত্যুতে লেখা স্বপ্নকাব্য, চতুর্দশ শতক, Middle English।
+W Lycidas ~ Milton-এর শোককাব্য, ১৬৩৭, Caroline যুগ।
+W Adonais ~ Shelley-র শোককাব্য, ১৮২১, Romantic যুগ।
+B OE OEM
+Q3 Which manuscript contains Beowulf?
+A Nowell Codex ~ Cotton Vitellius A.xv-এর অংশ; এখন British Library-তে।
+W Exeter Book ~ আছে The Wanderer, The Seafarer ও ধাঁধা।
+W Vercelli Book ~ আছে The Dream of the Rood; রাখা ইতালিতে।
+W Junius Manuscript ~ আছে Genesis, Exodus ও Daniel; রাখা Oxford-এ।
+B OEM BEO
+Q3 In 'The Dream of the Rood', the speaker who tells the story of the Crucifixion is—
+A the Cross itself ~ Rood মানে ক্রুশ; স্বপ্নে কবিকে নিজের কথা বলে।
+W Christ himself ~ কবিতায় তরুণ বীর হিসেবে আছেন, বক্তা নন।
+W Saint Peter ~ যিশুর শিষ্য; এ কবিতার বক্তা নন।
+W the Virgin Mary ~ যিশুর মা; এ কবিতার বক্তা নন।
+B OEM OE
+Q3 Which Old English poet signed his poems in runic letters?
+A Cynewulf ~ চারটি কবিতায় পাওয়া যায় এ স্বাক্ষর।
+W Caedmon ~ শুধু ৯ লাইনের Hymn নিশ্চিতভাবে তাঁর।
+W Aldhelm ~ লাতিনে ধাঁধা ও কবিতা লিখতেন; Sherborne-এর বিশপ।
+W Ælfric ~ গদ্যলেখক; ধর্মীয় বক্তৃতা Catholic Homilies।
+B OEA
+Q3 'The Battle of Maldon' describes a defeat of the English by—
+A the Vikings ~ ৯৯১ সাল, Essex; নিহত নেতা Byrhtnoth।
+W the Normans ~ ইংরেজদের হারায় ১০৬৬ সালে, Hastings-এ।
+W the Celts ~ Anglo-Saxon-দের হাতে নিজেরাই পশ্চিমে সরে যায়।
+W the Romans ~ ব্রিটেন ছাড়ে প্রায় ৪১০ সালে।
+B OE
+Q3 'Sermo Lupi ad Anglos' (Sermon of the Wolf to the English) was written by—
+A Wulfstan ~ York-এর আর্চবিশপ, ১০১৪ সাল; Viking আক্রমণকে পাপের শাস্তি বলেন।
+W Ælfric ~ Eynsham মঠের প্রধান; Catholic Homilies ও Lives of Saints।
+W Alcuin ~ York-এর পণ্ডিত; সম্রাট Charlemagne-এর দরবারে ছিলেন।
+W Bede ~ Jarrow মঠের সন্ন্যাসী; মৃত্যু ৭৩৫ সালে।
+B OEA OE
+Q3 Most surviving Old English literature is preserved in which dialect?
+A West Saxon ~ King Alfred-এর Wessex রাজ্যের উপভাষা।
+W Northumbrian ~ Caedmon ও Bede-এর এলাকার উপভাষা; লেখা কম টিকে আছে।
+W Mercian ~ মধ্য ইংল্যান্ডের উপভাষা; পরে East Midland-এর ভিত্তি।
+W Kentish ~ Jute-দের এলাকা Kent-এর উপভাষা।
+B OE
+## যুগ বিভাজন: Middle English ও Chaucer-এর যুগ (1066–1500)
+Q1 The Middle English Period began after—
+A the Battle of Hastings ~ ১৪ অক্টোবর ১০৬৬; জয়ী Duke William of Normandy।
+W the Battle of Maldon ~ ৯৯১ সাল; Viking-দের সঙ্গে, Old English যুগ।
+W the Battle of Bosworth ~ ১৪৮৫ সাল; Tudor বংশের শুরু।
+W the Battle of Agincourt ~ ১৪১৫ সাল; Hundred Years' War-এর অংশ।
+B ME
+Q1 The second half of the 14th century is known as—
+A the Age of Chaucer ~ সাধারণ হিসাবে 1340–1400।
+W the Barren Age ~ পঞ্চদশ শতক, Chaucer-এর মৃত্যুর পর।
+W the Age of Pope ~ অষ্টাদশ শতকের প্রথমার্ধ।
+W the Golden Age ~ Elizabethan যুগ, 1558–1603।
+B CH CHA
+Q1 The 15th century is called the 'Barren Age' of English literature because—
+A no major writer appeared ~ Chaucer-এর পর তাঁর মানের কবি আসেননি।
+W printing was banned ~ উল্টো; Caxton ছাপাখানা আনেন ১৪৭৬ সালে।
+W theatres were closed ~ থিয়েটার বন্ধ হয় ১৬৪২ সালে।
+W English was forbidden ~ নিষিদ্ধ ছিল না; ১৩৬২ সালেই আদালতে ইংরেজি চালু হয়।
+B C15 ME
+Q1 Who introduced the printing press in England?
+A William Caxton ~ ১৪৭৬ সাল, Westminster।
+W Johannes Gutenberg ~ ইউরোপে ছাপাখানার উদ্ভাবক, জার্মানি, প্রায় ১৪৫০।
+W William Tyndale ~ New Testament-এর ইংরেজি অনুবাদক, ১৫২৬।
+W Thomas Malory ~ তাঁর Le Morte d'Arthur ছাপা হয় ওই ছাপাখানায়, ১৪৮৫।
+B C15
+Q1 After the Norman Conquest the language of the English court became—
+A French ~ শাসকেরা আসেন Normandy থেকে; ইংরেজি থাকে সাধারণ মানুষের মুখে।
+W German ~ Anglo-Saxon-দের ভাষার উৎস পরিবার; দরবারের ভাষা নয়।
+W Latin ~ গির্জা ও পাণ্ডিত্যের ভাষা ছিল।
+W Danish ~ King Canute-এর সময়ের শাসকদের ভাষা।
+B ME
+Q2 Which work belongs to William Langland?
+A Piers Plowman ~ রূপক স্বপ্নকাব্য; অনুপ্রাসে লেখা, সমাজ ও গির্জার সমালোচনা।
+W Confessio Amantis ~ John Gower-এর; প্রেমিকের স্বীকারোক্তি।
+W Troilus and Criseyde ~ Chaucer-এর; Boccaccio-র কাহিনি থেকে।
+W Le Morte d'Arthur ~ Sir Thomas Malory-র গদ্য।
+B CHA
+Q2 'Sir Gawain and the Green Knight' is a—
+A Middle English romance ~ চতুর্দশ শতকের শেষ; King Arthur-এর নাইটের কাহিনি।
+W Old English epic ~ এ পরিচয় Beowulf-এর।
+W Middle English morality play ~ এ পরিচয় Everyman-এর।
+W Renaissance pastoral ~ যেমন Spenser-এর The Shepheardes Calender।
+B CHA ME
+Q2 'Everyman' is the best known example of a—
+A morality play ~ মৃত্যু ডাকলে সঙ্গে যায় শুধু Good Deeds।
+W miracle play ~ সাধুদের জীবন ও অলৌকিক ঘটনার নাটক।
+W mystery play ~ বাইবেলের কাহিনির নাটক; যেমন The Second Shepherds' Play।
+W comedy of manners ~ Restoration যুগের ধারা।
+B DR C15
+Q2 John Wycliffe is remembered for—
+A the first complete English Bible ~ ১৩৮০-এর দশক; অনুসারীদের বলা হতো Lollards।
+W the King James Bible ~ ৪৭ জন পণ্ডিতের কাজ, ১৬১১।
+W the first printed English New Testament ~ William Tyndale, ১৫২৬।
+W the Great Bible ~ Miles Coverdale, ১৫৩৯।
+B CHA ME
+Q2 Chaucer's literary career is divided into three periods—
+A French, Italian, English ~ যে দেশের সাহিত্যের প্রভাব বেশি ছিল সে অনুযায়ী।
+W Latin, French, Italian ~ লাতিন আলাদা পর্ব নয়; শেষ পর্ব ইংরেজ।
+W Latin, Italian, English ~ প্রথম পর্ব ফরাসি।
+W French, German, English ~ মাঝের পর্ব ইতালীয়; জার্মান প্রভাব নেই।
+B CH
+Q2 Which poem by Chaucer belongs to his French period?
+A The Book of the Duchess ~ John of Gaunt-এর স্ত্রী Blanche-এর মৃত্যুতে লেখা, প্রায় ১৩৬৯।
+W The House of Fame ~ ইতালীয় পর্ব; Dante-র প্রভাব।
+W Troilus and Criseyde ~ ইতালীয় পর্ব; Boccaccio-র প্রভাব।
+W The Canterbury Tales ~ ইংরেজ পর্ব, ১৩৮৭–১৪০০।
+B CH
+Q2 The period from 1066 to about 1340 is specifically called—
+A the Anglo-Norman Period ~ দরবারে ফরাসি সাহিত্যের আধিপত্য।
+W the Anglo-Saxon Period ~ 450–1066।
+W the Age of Chaucer ~ 1340–1400।
+W the Tudor Period ~ 1485–1603।
+B ME
+Q2 Who wrote 'Confessio Amantis'?
+A John Gower ~ Chaucer-এর বন্ধু; তিনি ডাকতেন moral Gower।
+W William Langland ~ Piers Plowman-এর কবি।
+W John Lydgate ~ পঞ্চদশ শতক; Chaucer-এর অনুসারী, The Fall of Princes।
+W Thomas Hoccleve ~ পঞ্চদশ শতক; The Regiment of Princes।
+B CHA
+Q3 Layamon's 'Brut' is important because it is the first English work to—
+A treat King Arthur's story ~ প্রায় ১২০০ সাল; উৎস Wace-এর ফরাসি Roman de Brut।
+W use blank verse ~ প্রথম ব্যবহার Surrey, Aeneid অনুবাদে।
+W translate the Bible ~ পুরো বাইবেল Wycliffe, ১৩৮০-এর দশক।
+W use rhyme royal ~ ইংরেজিতে প্রথম ব্যবহার Chaucer।
+B ME
+Q3 The first known book in English written by a woman is—
+A Revelations of Divine Love ~ Julian of Norwich, প্রায় ১৩৯৫।
+W The Book of Margery Kempe ~ ইংরেজিতে প্রথম আত্মজীবনী ধরা হয়, প্রায় ১৪৩৮।
+W The Paston Letters ~ একটি পরিবারের চিঠি, পঞ্চদশ শতক।
+W Ancrene Wisse ~ সন্ন্যাসিনীদের নিয়মাবলি, ত্রয়োদশ শতক; লেখক অজানা।
+B ME CHA
+Q3 The first book printed in the English language by Caxton was—
+A Recuyell of the Historyes of Troye ~ প্রায় ১৪৭৩–৭৪; ছাপা Bruges শহরে, ইংল্যান্ডে নয়।
+W The Canterbury Tales ~ ইংল্যান্ডে ছাপেন ১৪৭৬–৭৭ সালে।
+W Le Morte d'Arthur ~ ছাপেন ১৪৮৫ সালে।
+W Dictes and Sayings of the Philosophers ~ ইংল্যান্ডে ছাপা প্রথম তারিখযুক্ত বই, ১৪৭৭।
+B C15
+Q3 By the Statute of Pleading (1362), English became the language of—
+A the law courts ~ আগে মামলার ভাষা ছিল ফরাসি; রাজা Edward III।
+W the Church ~ গির্জায় লাতিন চলে ষোড়শ শতক পর্যন্ত।
+W the universities ~ সেখানে পড়ানো হতো লাতিনে।
+W the royal family ~ প্রথম ইংরেজিভাষী রাজা ধরা হয় Henry IV-কে, ১৩৯৯।
+B ME
+Q3 Who among the following was NOT a Scottish Chaucerian?
+A John Lydgate ~ ইংরেজ Chaucerian; Thomas Hoccleve-ও তাই।
+W Robert Henryson ~ স্কটিশ; The Testament of Cresseid।
+W William Dunbar ~ স্কটিশ; The Thrissill and the Rois।
+W King James I of Scotland ~ স্কটিশ; The Kingis Quair।
+B C15
+Q3 Chaucer helped to establish which dialect as the standard for English?
+A East Midland ~ London, Oxford ও Cambridge এলাকার উপভাষা।
+W West Midland ~ Langland ও Gawain কবির উপভাষা।
+W Northern ~ York এলাকার উপভাষা; Scandinavia-র প্রভাব বেশি।
+W Kentish ~ দক্ষিণ-পূর্বের উপভাষা; Ayenbite of Inwyt এতে লেখা।
+B CH
+Q3 The stanza of seven iambic pentameter lines rhyming ababbcc, first used in English by Chaucer, is—
+A rhyme royal ~ ব্যবহার Troilus and Criseyde-এ; পরে Shakespeare-এর The Rape of Lucrece।
+W ottava rima ~ ৮ লাইন, abababcc; Byron-এর Don Juan।
+W Spenserian stanza ~ ৯ লাইন, ababbcbcc; The Faerie Queene।
+W terza rima ~ ৩ লাইন, aba bcb; Dante, Shelley-র Ode to the West Wind।
+B CH
+## যুগ বিভাজন: Renaissance ও Elizabethan (1500–1603)
+Q1 The word 'Renaissance' means—
+A rebirth ~ ফরাসি শব্দ; পুরোনো গ্রিক-লাতিন জ্ঞানের ফিরে আসা।
+W reform ~ ধর্ম সংস্কারের আন্দোলনকে বলে Reformation।
+W restoration ~ ফিরিয়ে আনা; ১৬৬০ সালে রাজতন্ত্র ফেরার যুগের নাম।
+W revolution ~ বিপ্লব; যেমন ফরাসি বিপ্লব, ১৭৮৯।
+B REN
+Q1 The Renaissance first began in—
+A Italy ~ চতুর্দশ শতক, Florence; পথিকৃৎ Petrarch ও Boccaccio।
+W France ~ ইতালি থেকে পৌঁছায় পঞ্চদশ শতকের শেষে।
+W England ~ পৌঁছায় প্রায় ১৫০০ সালে।
+W Germany ~ পৌঁছায় পঞ্চদশ শতকে; পরে Martin Luther-এর ধর্মসংস্কার, ১৫১৭।
+B REN
+Q1 The Elizabethan Age lasted from—
+A 1558 to 1603 ~ রানির ৪৫ বছরের শাসন; Tudor বংশের শেষ শাসক।
+W 1603 to 1625 ~ Jacobean যুগ।
+W 1500 to 1558 ~ Renaissance-এর প্রস্তুতি পর্ব।
+W 1625 to 1649 ~ Caroline যুগ।
+B EL
+Q1 Queen Elizabeth I belonged to which dynasty?
+A Tudor ~ বাবা Henry VIII, মা Anne Boleyn; বংশের শাসন ১৪৮৫–১৬০৩।
+W Stuart ~ শুরু James I দিয়ে, ১৬০৩।
+W Windsor ~ ১৯১৭ থেকে; রানি Elizabeth II-এর বংশ।
+W Hanover ~ ১৭১৪–১৯০১; George I থেকে Victoria।
+B EL
+Q1 The dominant literary form of the Elizabethan Age was—
+A drama ~ Marlowe, Kyd ও Shakespeare-এর নাটক; স্থায়ী থিয়েটার গড়ে ওঠে।
+W the novel ~ বিকাশ অষ্টাদশ শতকে।
+W the periodical essay ~ অষ্টাদশ শতকের শুরু; The Tatler ও The Spectator।
+W the verse satire ~ সেরা সময় Dryden ও Pope-এর যুগ।
+B EL
+Q1 Who introduced the sonnet into English?
+A Sir Thomas Wyatt ~ Petrarch-এর সনেট অনুবাদ করে, ষোড়শ শতকের প্রথম ভাগ।
+W William Shakespeare ~ ইংরেজ ধাঁচের সনেটের সেরা কবি; ১৫৪টি।
+W Edmund Spenser ~ Amoretti; মিল abab bcbc cdcd ee।
+W Sir Philip Sidney ~ Astrophel and Stella; প্রথম বড় সনেটগুচ্ছ।
+B RE1
+Q1 Who first used blank verse in English?
+A Henry Howard, Earl of Surrey ~ Virgil-এর Aeneid অনুবাদে, প্রায় ১৫৪০।
+W Christopher Marlowe ~ নাটকে একে শক্তিশালী করেন।
+W Thomas Sackville ~ Gorboduc: এ ছন্দে প্রথম ইংরেজি নাটক, সহলেখক।
+W John Milton ~ মহাকাব্যে ব্যবহার করেন, Paradise Lost, ১৬৬৭।
+B RE1 MA
+Q2 'Utopia' by Sir Thomas More was originally written in—
+A Latin ~ ১৫১৬ সাল; ইংরেজি অনুবাদ Ralph Robinson, ১৫৫১।
+W English ~ অনুবাদ আসে লেখকের মৃত্যুর পর।
+W Greek ~ শুধু নামটি গ্রিক শব্দ থেকে, অর্থ কোথাও নেই এমন জায়গা।
+W French ~ এ ভাষায়ও পরে অনুবাদ হয়।
+B RE1 REN
+Q2 The first regular English comedy is—
+A Ralph Roister Doister ~ Nicholas Udall, প্রায় ১৫৫২।
+W Gammer Gurton's Needle ~ দ্বিতীয় কমেডি, প্রায় ১৫৬০।
+W Gorboduc ~ প্রথম ট্র্যাজেডি, ১৫৬১–৬২।
+W The Comedy of Errors ~ Shakespeare-এর সবচেয়ে ছোট নাটক, ১৫৯০-এর দশক।
+B RE1 EL
+Q2 The first regular English tragedy is—
+A Gorboduc ~ Thomas Sackville ও Thomas Norton, ১৫৬১–৬২; অন্য নাম Ferrex and Porrex।
+W The Spanish Tragedy ~ Thomas Kyd, ১৫৮০-এর দশক; প্রথম জনপ্রিয় revenge tragedy।
+W Tamburlaine ~ Marlowe, ১৫৮৭।
+W Titus Andronicus ~ Shakespeare-এর প্রথম ট্র্যাজেডি, ১৫৯০-এর দশক।
+B EL MA
+Q2 Which of the following was a University Wit?
+A Robert Greene ~ Cambridge; Friar Bacon and Friar Bungay।
+W Ben Jonson ~ বিশ্ববিদ্যালয়ে পড়েননি; Jacobean যুগের নাট্যকার।
+W William Shakespeare ~ শুধু Stratford-এর grammar school-এ পড়েন।
+W John Webster ~ Jacobean নাট্যকার; The Duchess of Malfi।
+B UW
+Q2 The University Wits were—
+A Elizabethan playwrights ~ ১৫৮০-এর দশক; Shakespeare-এর ঠিক আগের নাট্যকার দল।
+W Metaphysical poets ~ সপ্তদশ শতক; নেতা John Donne।
+W Cavalier poets ~ Caroline যুগ; রাজার সমর্থক।
+W Restoration playwrights ~ 1660–1700; Congreve ও Wycherley।
+B UW EL
+Q2 Who is called the 'Poet's Poet'?
+A Edmund Spenser ~ পরের বহু কবি তাঁকে গুরু মানেন; উপাধি Charles Lamb-এর।
+W Geoffrey Chaucer ~ ইংরেজি কবিতার জনক।
+W John Milton ~ ইংরেজি ভাষার মহাকবি (Epic Poet)।
+W Philip Sidney ~ কবি ও সৈনিক; আদর্শ Renaissance ভদ্রলোক।
+B SP
+Q2 'Tottel's Miscellany' (1557) is important as—
+A the first printed anthology of English poems ~ আসল নাম Songes and Sonettes; বেশির ভাগ Wyatt ও Surrey-র।
+W the first printed collection of English plays ~ এমন বড় সংকলন First Folio, ১৬২৩।
+W the first English book of essays ~ Bacon-এর Essays, ১৫৯৭।
+W the first English dictionary ~ Robert Cawdrey, ১৬০৪।
+B RE1
+Q2 'The Shepheardes Calender' (1579) is a—
+A pastoral poem ~ ১২ মাসের ১২টি eclogue; উৎসর্গ Sir Philip Sidney-কে।
+W prose romance ~ Sidney-র Arcadia।
+W sonnet sequence ~ Spenser-এর Amoretti।
+W allegorical epic ~ Spenser-এর The Faerie Queene।
+B SP
+Q2 The style known as 'Euphuism' comes from a work by—
+A John Lyly ~ Euphues: The Anatomy of Wit, ১৫৭৮; অলংকারে ভরা গদ্য।
+W Thomas Nashe ~ The Unfortunate Traveller, ১৫৯৪; দুঃসাহসিক গদ্যকাহিনি।
+W Thomas Lodge ~ Rosalynde, ১৫৯০; As You Like It-এর উৎস।
+W Robert Greene ~ Pandosto, ১৫৮৮; The Winter's Tale-এর উৎস।
+B UW EL
+Q2 The first permanent public playhouse in England, built in 1576, was called—
+A The Theatre ~ নির্মাতা James Burbage, Shoreditch, London।
+W The Globe ~ ১৫৯৯; তৈরি হয় ওই প্রথম মঞ্চেরই কাঠ দিয়ে।
+W The Rose ~ ১৫৮৭; মালিক Philip Henslowe।
+W The Swan ~ ১৫৯৫; এর ভেতরের একটি ছবি টিকে আছে।
+B EL
+Q3 The Spenserian stanza consists of—
+A eight pentameters and an alexandrine ~ মোট ৯ লাইন, মিল ababbcbcc; শেষ লাইন ৬ পায়ের।
+W seven pentameters and an alexandrine ~ মোট ৮ লাইন হতো; আসলে ৯।
+W nine iambic pentameters ~ শেষ লাইন pentameter নয়, hexameter।
+W eight iambic pentameters ~ এটি ottava rima।
+B SP
+Q3 Which University Wit did NOT actually study at a university?
+A Thomas Kyd ~ পড়েন Merchant Taylors' School-এ; The Spanish Tragedy।
+W George Peele ~ Oxford; The Old Wives' Tale।
+W Thomas Nashe ~ Cambridge; The Unfortunate Traveller।
+W Thomas Lodge ~ Oxford; Rosalynde।
+B UW
+Q3 Who called Shakespeare an 'upstart crow'?
+A Robert Greene ~ Groats-Worth of Wit, ১৫৯২; অন্যের পালকে সাজা কাক।
+W Thomas Nashe ~ এ লেখার সন্দেহভাজন ছিলেন, অস্বীকার করেন।
+W Ben Jonson ~ প্রশংসা করেন Sweet Swan of Avon বলে।
+W Francis Meres ~ Palladis Tamia, ১৫৯৮; Shakespeare-এর প্রশংসা ও নাটকের তালিকা।
+B UW SH
+Q3 Sidney's 'An Apology for Poetry' was written in reply to—
+A Stephen Gosson ~ The School of Abuse, ১৫৭৯; তাতে কবিতা ও নাটককে আক্রমণ।
+W Jeremy Collier ~ Restoration নাটকের অশ্লীলতার সমালোচক, ১৬৯৮।
+W Thomas Love Peacock ~ The Four Ages of Poetry; জবাব দেন Shelley, ১৮২১।
+W George Puttenham ~ The Arte of English Poesie, ১৫৮৯; কবিতার পক্ষেই লেখা।
+B SI
+Q3 Which work is NOT Elizabethan?
+A The Duchess of Malfi ~ John Webster, প্রায় ১৬১৩; Jacobean যুগ।
+W Doctor Faustus ~ Marlowe, প্রায় ১৫৯২; Elizabethan।
+W Astrophel and Stella ~ Sidney, ছাপা ১৫৯১; Elizabethan।
+W The Spanish Tragedy ~ Kyd, ১৫৮০-এর দশক; Elizabethan।
+B EL JA
+Q3 Richard Hooker's 'Of the Laws of Ecclesiastical Polity' defends—
+A the Church of England ~ ১৫৯৩ থেকে; Elizabethan যুগের বড় গদ্য।
+W the Puritan movement ~ এদের বিরুদ্ধেই লেখা।
+W the Roman Catholic Church ~ Elizabeth-এর ইংল্যান্ডে নিষিদ্ধ ছিল।
+W the Presbyterian system ~ বিশপ ছাড়া গির্জা; লেখক এর বিরোধী।
+B EL
+Q3 In 'The Faerie Queene', the Redcrosse Knight stands for—
+A Holiness ~ প্রথম খণ্ডের নায়ক; প্রতীক St George ও ইংল্যান্ড।
+W Temperance ~ দ্বিতীয় খণ্ড, Sir Guyon।
+W Chastity ~ তৃতীয় খণ্ড, Britomart।
+W Justice ~ পঞ্চম খণ্ড, Artegall।
+B SP
+Q3 The first ten essays of Francis Bacon appeared in 1597, that is, in the—
+A Elizabethan Age ~ রানির শেষ দিকের শাসনে; পরের দুই সংস্করণ Jacobean ও Caroline যুগে।
+W Jacobean Age ~ দ্বিতীয় সংস্করণের সময়, ১৬১২।
+W Caroline Age ~ তৃতীয় সংস্করণের বছরে শুরু, ১৬২৫।
+W Commonwealth Period ~ 1649–1660; লেখক মারা যান ১৬২৬ সালে।
+B BAC EL
+## যুগ বিভাজন: Jacobean, Caroline ও Commonwealth (1603–1660)
+Q1 The Jacobean Age is named after—
+A King James I ~ লাতিন Jacobus থেকে; আগে ছিলেন Scotland-এর James VI।
+W King James II ~ শাসন ১৬৮৫–৮৮; Restoration যুগের রাজা।
+W King Charles I ~ তাঁর নামে Caroline যুগ।
+W King Jacob ~ এ নামে ইংল্যান্ডে রাজা ছিলেন না।
+B JA
+Q1 The Caroline Age covers the reign of—
+A Charles I ~ 1625–1649; লাতিন Carolus থেকে নাম।
+W Charles II ~ 1660–1685; তাঁর সময়ে Restoration যুগ।
+W Queen Caroline ~ George II-এর স্ত্রী, অষ্টাদশ শতক; যুগের নাম তাঁর নামে নয়।
+W James I ~ 1603–1625; Jacobean যুগ।
+B CA
+Q1 The Commonwealth Period (1649–1660) is also called—
+A the Puritan Interregnum ~ দুই রাজার মাঝের রাজাহীন সময়।
+W the Glorious Revolution ~ ১৬৮৮ সাল; James II-এর পতন।
+W the Restoration ~ রাজতন্ত্র ফেরা, ১৬৬০।
+W the Reformation ~ ষোড়শ শতকের ধর্মসংস্কার।
+B CO
+Q1 The King James Bible was published in—
+A 1611 ~ James I-এর নির্দেশে, ৪৭ জন পণ্ডিত; নাম Authorized Version।
+W 1623 ~ Shakespeare-এর First Folio।
+W 1526 ~ Tyndale-এর New Testament।
+W 1603 ~ James I রাজা হন; কাজের সিদ্ধান্ত পরের বছর।
+B JA
+Q1 The leader of England during the Commonwealth was—
+A Oliver Cromwell ~ Lord Protector, ১৬৫৩–৫৮; Puritan সেনানায়ক।
+W Thomas Cromwell ~ Henry VIII-এর মন্ত্রী, ষোড়শ শতক।
+W Charles II ~ তখন নির্বাসনে; রাজা হন ১৬৬০ সালে।
+W William of Orange ~ রাজা হন ১৬৮৯ সালে।
+B CO
+Q2 The theatres in England were closed by Parliament in—
+A 1642 ~ গৃহযুদ্ধ শুরুর বছর; Puritan-রা নাটককে পাপ ভাবতেন।
+W 1649 ~ Charles I-এর শিরশ্ছেদ; তখন আগে থেকেই বন্ধ।
+W 1660 ~ আবার খোলার বছর।
+W 1625 ~ Charles I রাজা হওয়ার বছর।
+B CO CA
+Q2 Which group belongs to the Cavalier poets?
+A Herrick, Carew, Suckling, Lovelace ~ Caroline যুগ; Charles I-এর সমর্থক, Ben Jonson-এর অনুসারী।
+W Donne, Herbert, Vaughan, Crashaw ~ Metaphysical কবি।
+W Wyatt, Surrey, Sidney, Spenser ~ ষোড়শ শতকের কবি।
+W Gray, Young, Blair, Parnell ~ অষ্টাদশ শতকের Graveyard কবি।
+B CA MET
+Q2 'Gather ye rosebuds while ye may' was written by which Caroline poet?
+A Robert Herrick ~ To the Virgins, to Make Much of Time; বই Hesperides, ১৬৪৮।
+W Richard Lovelace ~ To Althea, from Prison ও To Lucasta।
+W Thomas Carew ~ An Elegy upon the Death of Dr Donne।
+W Andrew Marvell ~ To His Coy Mistress; একই carpe diem ভাব।
+B CA
+Q2 Which tragedy of Shakespeare belongs to the Jacobean Age?
+A King Lear ~ প্রায় ১৬০৫–০৬; James I-এর সময়।
+W Hamlet ~ প্রায় ১৬০০–০১; Elizabethan।
+W Julius Caesar ~ ১৫৯৯; Elizabethan।
+W Romeo and Juliet ~ প্রায় ১৫৯৫; Elizabethan।
+B SH JA
+Q2 'Comedy of Humours' is associated with—
+A Ben Jonson ~ শরীরের চার রসের (রক্ত, কফ, হলুদ ও কালো পিত্ত) একটির আধিক্যে চরিত্র।
+W John Lyly ~ দরবারি কমেডি; Endymion, Campaspe।
+W William Congreve ~ Comedy of Manners।
+W Oliver Goldsmith ~ Sentimental কমেডির বিরোধী; She Stoops to Conquer।
+B BJ JA
+Q2 'Leviathan' by Thomas Hobbes appeared in 1651, during the—
+A Commonwealth Period ~ প্রস্তাব: শান্তির জন্য শক্তিশালী শাসক দরকার।
+W Caroline Age ~ শেষ ১৬৪৯ সালে।
+W Restoration Age ~ শুরু ১৬৬০ সালে।
+W Jacobean Age ~ শেষ ১৬২৫ সালে।
+B CO
+Q2 George Herbert's 'The Temple' was published in 1633, that is, in the—
+A Caroline Age ~ কবির মৃত্যুর পর; আছে The Collar, Easter Wings, The Pulley।
+W Jacobean Age ~ শেষ ১৬২৫ সালে।
+W Commonwealth Period ~ শুরু ১৬৪৯ সালে।
+W Elizabethan Age ~ শেষ ১৬০৩ সালে।
+B MET CA
+Q2 Which work by Milton was written during the Caroline Age?
+A Lycidas ~ ১৬৩৭; বন্ধু Edward King-এর মৃত্যুতে।
+W Paradise Lost ~ ১৬৬৭; Restoration।
+W Samson Agonistes ~ ১৬৭১; Restoration।
+W Paradise Regained ~ ১৬৭১; Restoration।
+B MI CA
+Q2 John Webster is famous for his—
+A Jacobean revenge tragedies ~ The White Devil, ১৬১২ ও The Duchess of Malfi, প্রায় ১৬১৩।
+W Elizabethan court comedies ~ John Lyly।
+W Restoration heroic plays ~ John Dryden: The Conquest of Granada।
+W Caroline masques ~ Thomas Carew: Coelum Britannicum।
+B JA
+Q3 Who popularised the term 'metaphysical poets'?
+A Samuel Johnson ~ Lives of the Poets-এর Life of Cowley, ১৭৭৯।
+W John Dryden ~ আগেই বলেন, Donne affects the metaphysics, ১৬৯৩।
+W T. S. Eliot ~ ১৯২১ সালের প্রবন্ধে এঁদের মর্যাদা ফেরান।
+W Ben Jonson ~ Donne-এর ছন্দের সমালোচনা করেন; এ নাম দেননি।
+B MET
+Q3 Which sequence of Bacon's works is in correct chronological order?
+A Essays – The Advancement of Learning – Novum Organum – New Atlantis ~ ১৫৯৭, ১৬০৫, ১৬২০, ১৬২৭।
+W The Advancement of Learning – Essays – New Atlantis – Novum Organum ~ Essays সবার আগে।
+W Essays – Novum Organum – The Advancement of Learning – New Atlantis ~ Novum Organum ১৬২০ সালের, পরে।
+W Novum Organum – Essays – The Advancement of Learning – New Atlantis ~ Novum Organum তৃতীয়।
+B BAC
+Q3 'Areopagitica' (1644) appeared in which age?
+A Caroline ~ Charles I তখনো রাজা, গৃহযুদ্ধ চলছে; ছাপার স্বাধীনতার পক্ষে।
+W Commonwealth ~ শুরু ১৬৪৯; তখন Milton লেখেন Eikonoklastes।
+W Restoration ~ শুরু ১৬৬০; তখন মহাকাব্যগুলো প্রকাশ।
+W Jacobean ~ শেষ ১৬২৫; Milton তখন ছাত্র।
+B MI CA
+Q3 'The Anatomy of Melancholy' (1621), a famous Jacobean prose work, was written by—
+A Robert Burton ~ ছদ্মনাম Democritus Junior; বিষাদের কারণ ও চিকিৎসা।
+W Sir Thomas Browne ~ Religio Medici, ১৬৪২ ও Urn Burial, ১৬৫৮।
+W Izaak Walton ~ The Compleat Angler, ১৬৫৩; Donne-এর জীবনী।
+W Jeremy Taylor ~ Holy Living, ১৬৫০ ও Holy Dying, ১৬৫১।
+B JA
+Q3 The First Folio of Shakespeare (1623) contained how many plays?
+A 36 ~ ১৮টি আগে কখনো ছাপা হয়নি, যেমন Macbeth ও The Tempest।
+W 37 ~ সাধারণভাবে মানা মোট নাটক; Pericles যোগ করে।
+W 38 ~ The Two Noble Kinsmen ধরলে মোট।
+W 18 ~ শুধু প্রথমবার ছাপা নাটকের সংখ্যা।
+B SH
+Q3 Andrew Marvell's 'An Horatian Ode' was written on the return of Cromwell from—
+A Ireland ~ ১৬৫০ সাল; কবিতায় Charles I-এর মৃত্যুর বর্ণনাও আছে।
+W Scotland ~ Cromwell সেখানে যান এর পরপরই।
+W France ~ Charles II নির্বাসনে ছিলেন।
+W Holland ~ ১৬৫২–৫৪ সালে ইংল্যান্ডের সঙ্গে নৌযুদ্ধ।
+B CO MET
+Q3 Which metaphysical poet died before the end of the Caroline Age (1649)?
+A George Herbert ~ মৃত্যু ১৬৩৩, Caroline যুগ।
+W Andrew Marvell ~ মৃত্যু ১৬৭৮, Restoration যুগ।
+W Henry Vaughan ~ মৃত্যু ১৬৯৫, Restoration যুগ।
+W Abraham Cowley ~ মৃত্যু ১৬৬৭, Restoration যুগ।
+B MET
+## যুগ বিভাজন: Restoration (1660–1700)
+Q1 The Restoration Period is so called because of the restoration of—
+A the monarchy ~ ১৬৬০ সালে নির্বাসন থেকে ফেরেন Charles II।
+W the theatre ~ এটিও ওই বছর আবার খোলে, তবে নামের কারণ নয়।
+W the parliament ~ আগে থেকেই ছিল; রাজাকে ডেকে আনে এটিই।
+W the Catholic Church ~ ফেরেনি; ইংল্যান্ডের গির্জা Anglican থাকে।
+B RS
+Q1 Which king was restored to the English throne in 1660?
+A Charles II ~ Charles I-এর ছেলে; শাসন ১৬৬০–৮৫।
+W Charles I ~ শিরশ্ছেদ ১৬৪৯ সালে।
+W James II ~ ভাইয়ের পর রাজা হন ১৬৮৫ সালে।
+W William III ~ রাজা হন ১৬৮৯ সালে, Glorious Revolution-এর পর।
+B RS
+Q1 The Restoration Age is also known as—
+A the Age of Dryden ~ কবিতা, নাটক ও সমালোচনা তিনটিতেই তিনি প্রধান।
+W the Age of Pope ~ Augustan যুগ, 1700–1745।
+W the Age of Milton ~ Puritan যুগ, সপ্তদশ শতকের মাঝামাঝি।
+W the Age of Johnson ~ Age of Sensibility, 1745–1798।
+B RS DRY
+Q1 'The Pilgrim's Progress' (1678) was written by—
+A John Bunyan ~ রূপক কাহিনি; নায়ক Christian, গন্তব্য Celestial City।
+W John Milton ~ Puritan কবি; Paradise Lost।
+W John Dryden ~ Absalom and Achitophel।
+W John Locke ~ দার্শনিক; An Essay Concerning Human Understanding।
+B RS
+Q1 The most typical dramatic form of the Restoration was—
+A comedy of manners ~ অভিজাত সমাজের চতুর হাস্যরস।
+W comedy of humours ~ Jacobean যুগ, Ben Jonson।
+W tragedy of revenge ~ Elizabethan ও Jacobean; Kyd ও Webster।
+W sentimental comedy ~ অষ্টাদশ শতক; Steele-এর The Conscious Lovers।
+B CM RS
+Q2 Who was the first official Poet Laureate of England?
+A John Dryden ~ নিয়োগ ১৬৬৮; ১৬৮৮ সালের বিপ্লবের পর পদ হারান।
+W Ben Jonson ~ ১৬১৬ সালে রাজার ভাতা পান; সরকারি পদ ছিল না।
+W Thomas Shadwell ~ দ্বিতীয় জন, ১৬৮৯; Mac Flecknoe-তে তাঁকেই ব্যঙ্গ।
+W William Davenant ~ ১৬৩৮ থেকে ভাতা পেতেন; সরকারি নিয়োগ ছিল না।
+B DRY
+Q2 'The Way of the World' (1700) was written by—
+A William Congreve ~ চরিত্র Mirabell ও Millamant; ধারার সেরা নাটক।
+W William Wycherley ~ The Country Wife ও The Plain Dealer।
+W George Etherege ~ The Man of Mode ও She Would If She Could।
+W George Farquhar ~ The Beaux' Stratagem, ১৭০৭।
+B CM
+Q2 Although a Puritan epic, 'Paradise Lost' was published in the—
+A Restoration Age ~ ১৬৬৭ সাল, ১০ খণ্ডে; ১৬৭৪ সালে ১২ খণ্ড।
+W Commonwealth Period ~ লেখা শুরু এ সময়ের শেষ দিকে।
+W Caroline Age ~ তখন প্রকাশ Comus ও Lycidas।
+W Augustan Age ~ তখন Addison The Spectator-এ এর প্রশংসা করেন।
+B MI RS
+Q2 The famous diary of the Restoration Age (1660–69) was kept by—
+A Samuel Pepys ~ নৌ দপ্তরের কর্মকর্তা; লেখা সংকেতলিপিতে, আছে প্লেগ ও আগুনের বর্ণনা।
+W John Evelyn ~ একই সময়ের আরেক দিনলিপি, তবে ১৬৪০–১৭০৬ জুড়ে।
+W James Boswell ~ অষ্টাদশ শতক; Johnson-এর জীবনীকার।
+W Daniel Defoe ~ A Journal of the Plague Year, ১৭২২; কল্পিত দিনলিপি।
+B RS
+Q2 'Absalom and Achitophel' is a—
+A political satire ~ ১৬৮১; Absalom মানে Duke of Monmouth, Achitophel মানে Earl of Shaftesbury।
+W heroic tragedy ~ Dryden-এর The Conquest of Granada।
+W religious allegory ~ Bunyan-এর The Pilgrim's Progress।
+W pastoral elegy ~ Milton-এর Lycidas।
+B DRY
+Q2 Dryden's 'All for Love' retells the story of—
+A Antony and Cleopatra ~ ১৬৭৮ সাল; blank verse-এ, তিন ঐক্য মেনে।
+W Troilus and Cressida ~ Dryden এটিও নতুন করে লেখেন, ১৬৭৯, নাম একই।
+W Dido and Aeneas ~ Marlowe-এর Dido, Queen of Carthage।
+W Hero and Leander ~ Marlowe-এর কবিতা, ১৫৯৮।
+B DRY
+Q2 Which institution was founded in 1660 and influenced plain prose style?
+A The Royal Society ~ বিজ্ঞানচর্চার প্রতিষ্ঠান; ইতিহাস লেখেন Thomas Sprat, ১৬৬৭।
+W The Royal Academy ~ শিল্পকলার প্রতিষ্ঠান, ১৭৬৮।
+W The Literary Club ~ Johnson ও Reynolds, ১৭৬৪।
+W The Scriblerus Club ~ Pope, Swift ও Gay, ১৭১৪।
+B RS
+Q3 The first Englishwoman to earn her living by writing was—
+A Aphra Behn ~ Oroonoko, ১৬৮৮; নাটক The Rover।
+W Margaret Cavendish ~ অভিজাত লেখক; The Blazing World, ১৬৬৬।
+W Mary Wollstonecraft ~ A Vindication of the Rights of Woman, ১৭৯২।
+W Fanny Burney ~ Evelina, ১৭৭৮।
+B RS
+Q3 Jeremy Collier's 'A Short View' (1698) attacked—
+A the immorality of the English stage ~ এর পর Restoration কমেডির পতন শুরু।
+W the corruption of the English court ~ রাজদরবার মূল লক্ষ্য ছিল না।
+W the errors of Shakespeare's plays ~ এমন সমালোচনা Thomas Rymer, ১৬৯৩।
+W the rise of the English novel ~ উপন্যাস তখনো দাঁড়ায়নি।
+B CM RS
+Q3 'Mac Flecknoe' is a mock-heroic satire on—
+A Thomas Shadwell ~ বোকামির রাজ্যের উত্তরাধিকারী হিসেবে আঁকা।
+W Elkanah Settle ~ Absalom and Achitophel-এর দ্বিতীয় খণ্ডে ব্যঙ্গ।
+W Richard Flecknoe ~ আইরিশ কবি; কাব্যে তিনি বোকামির বুড়ো রাজা।
+W Colley Cibber ~ Pope-এর The Dunciad-এর নায়ক, ১৭৪৩ সংস্করণে।
+B DRY
+Q3 Samuel Butler's 'Hudibras' (1663) ridicules—
+A the Puritans ~ mock-heroic কবিতা; ধরন Don Quixote-এর মতো।
+W the Catholics ~ Dryden-এর The Hind and the Panther এঁদের পক্ষে।
+W the Cavaliers ~ এঁরাই রচনাটি পছন্দ করতেন।
+W the Quakers ~ ছোট ধর্মীয় দল; মূল লক্ষ্য নয়।
+B RS
+Q3 In 'An Essay of Dramatic Poesy', the character who represents Dryden is—
+A Neander ~ অর্থ নতুন মানুষ; ইংরেজি নাটকের পক্ষে বলেন।
+W Crites ~ Sir Robert Howard; প্রাচীনদের পক্ষে।
+W Eugenius ~ Lord Buckhurst; আধুনিকদের পক্ষে।
+W Lisideius ~ Sir Charles Sedley; ফরাসি নাটকের পক্ষে।
+B DRY
+Q3 Which work does NOT belong to the Restoration Age?
+A The Beggar's Opera ~ John Gay, ১৭২৮; Augustan যুগ।
+W The Country Wife ~ Wycherley, ১৬৭৫; Restoration।
+W The Man of Mode ~ Etherege, ১৬৭৬; Restoration।
+W Oroonoko ~ Aphra Behn, ১৬৮৮; Restoration।
+B RS AU
+## যুগ বিভাজন: Augustan ও Johnson-এর যুগ (1700–1798)
+Q1 The Augustan Age is also known as—
+A the Age of Pope ~ 1700–1745; তাঁর heroic couplet যুগের আদর্শ।
+W the Age of Dryden ~ Restoration যুগ, 1660–1700।
+W the Age of Johnson ~ পরের যুগ, 1745–1798।
+W the Age of Milton ~ Puritan যুগ, সপ্তদশ শতক।
+B AU PO
+Q1 The term 'Augustan' comes from—
+A a Roman emperor ~ খ্রিস্টপূর্ব ২৭ থেকে ১৪ খ্রিস্টাব্দ পর্যন্ত শাসন; রোমান সাহিত্যের স্বর্ণযুগ।
+W a Greek philosopher ~ এ নামে বিখ্যাত গ্রিক দার্শনিক নেই।
+W a Christian saint ~ St Augustine; ইংল্যান্ডে খ্রিস্টধর্ম আনেন ৫৯৭ সালে, আলাদা নাম।
+W an English king ~ George II-এর মাঝের নাম ছিল Augustus; নামের উৎস তিনি নন।
+B AU
+Q1 The Neoclassical writers mainly followed the rules of—
+A ancient Greek and Roman writers ~ যেমন Homer, Aristotle, Virgil ও Horace।
+W medieval French writers ~ এঁদের অনুসরণ Middle English যুগে।
+W Italian Renaissance writers ~ এঁদের অনুসরণ ষোড়শ শতকে; Petrarch।
+W German Romantic writers ~ এঁদের প্রভাব Coleridge ও Carlyle-এর ওপর।
+B NC
+Q1 The eighteenth century in England is called the Age of—
+A Reason ~ অন্য নাম Enlightenment; বিজ্ঞান ও যুক্তির জোর।
+W Faith ~ সাধারণত মধ্যযুগকে বলা হয়।
+W Imagination ~ Romantic যুগের বৈশিষ্ট্য।
+W Anxiety ~ আধুনিক যুগ; W. H. Auden-এর কবিতা, ১৯৪৭।
+B NC
+Q1 The Age of Johnson is also called—
+A the Age of Sensibility ~ যুক্তির পাশে আবেগ ও সহানুভূতি গুরুত্ব পায়।
+W the Age of Satire ~ Dryden, Pope ও Swift-এর সময়।
+W the Age of Romance ~ মধ্যযুগের নাইটদের কাহিনির সময়।
+W the Age of Transition ~ বেশি ব্যবহার উনিশ ও বিশ শতকের মাঝের সময়ে।
+B JO
+Q1 The English novel developed as a major form in the—
+A eighteenth century ~ মধ্যবিত্ত পাঠক ও ছাপাখানা বাড়ায়।
+W seventeenth century ~ আগাম কাজ Oroonoko ও The Pilgrim's Progress।
+W sixteenth century ~ গদ্য রোমান্সের সময়; Arcadia ও Euphues।
+W fifteenth century ~ Malory-র গদ্য রোমান্স Le Morte d'Arthur।
+B NO
+Q2 Who founded 'The Tatler' in 1709?
+A Richard Steele ~ ছদ্মনাম Isaac Bickerstaff; সপ্তাহে তিন দিন বের হতো।
+W Joseph Addison ~ সহলেখক; পরে The Spectator-এ প্রধান, ১৭১১।
+W Daniel Defoe ~ তাঁর পত্রিকা The Review, ১৭০৪।
+W Samuel Johnson ~ তাঁর পত্রিকা The Rambler ও The Idler।
+B PR
+Q2 Which is the usual verse form of the Augustan Age?
+A Heroic couplet ~ মিলযুক্ত দুই লাইনের iambic pentameter।
+W Blank verse ~ মিলছাড়া; Marlowe, Shakespeare ও Milton।
+W Free verse ~ ছন্দের নিয়মছাড়া; আধুনিক যুগ।
+W Sprung rhythm ~ G. M. Hopkins; Victorian যুগ।
+B AU PO
+Q2 'An Essay on Man' by Pope is a—
+A philosophical poem ~ চার পত্রে; বিখ্যাত কথা Whatever is, is right।
+W prose essay ~ নামে Essay হলেও ছন্দে লেখা।
+W mock-heroic poem ~ The Rape of the Lock ও The Dunciad।
+W critical poem ~ An Essay on Criticism, ১৭১১।
+B PO
+Q2 'A Modest Proposal' (1729) by Swift is about the poverty of—
+A Ireland ~ তীব্র ব্যঙ্গ: গরিবের শিশু বিক্রির প্রস্তাব।
+W Scotland ~ ইংল্যান্ডের সঙ্গে এক হয় ১৭০৭ সালে।
+W India ~ তখন মোগল আমল; বিষয় নয়।
+W England ~ এই শাসকদেরই দায়ী করা হয়েছে।
+B PR
+Q2 Which novelist is called the 'Father of the English novel' for 'Tom Jones' and 'Joseph Andrews'?
+A Henry Fielding ~ তাঁর ভাষায় গদ্যে লেখা কমিক মহাকাব্য।
+W Samuel Richardson ~ পত্র-উপন্যাস Pamela, ১৭৪০; অনেকে একে প্রথম উপন্যাস বলেন।
+W Daniel Defoe ~ Robinson Crusoe; অনেকে তাঁকেও এ উপাধি দেন।
+W Tobias Smollett ~ Roderick Random, Humphry Clinker।
+B NO
+Q2 Dr Johnson's 'A Dictionary of the English Language' was published in—
+A 1755 ~ ৯ বছরের কাজ; প্রায় ৪২,০০০ শব্দ।
+W 1745 ~ Swift-এর মৃত্যু; যুগের শুরু ধরা হয়।
+W 1791 ~ Boswell-এর The Life of Samuel Johnson।
+W 1709 ~ Johnson-এর জন্ম ও The Tatler।
+B JO
+Q2 Thomas Gray's 'Elegy Written in a Country Churchyard' belongs to—
+A the Graveyard School ~ ১৭৫১; মৃত্যু ও সাধারণ মানুষের জীবন বিষয়।
+W the Metaphysical School ~ সপ্তদশ শতক; John Donne।
+W the Lake School ~ Wordsworth, Coleridge, Southey।
+W the Cockney School ~ Leigh Hunt ও Keats-কে দেওয়া ব্যঙ্গ নাম।
+B PRE
+Q2 Sheridan and Goldsmith revived which form of drama in the 1770s?
+A comedy of manners ~ The School for Scandal ১৭৭৭, She Stoops to Conquer ১৭৭৩।
+W sentimental comedy ~ এ ধারার বিরুদ্ধেই লেখেন তাঁরা।
+W heroic tragedy ~ Dryden-এর সময়ের ধারা।
+W comedy of humours ~ Ben Jonson-এর ধারা।
+B CM JO
+Q2 The first Gothic novel in English is—
+A The Castle of Otranto ~ Horace Walpole, ১৭৬৪; পটভূমি মধ্যযুগের ইতালি।
+W The Mysteries of Udolpho ~ Ann Radcliffe, ১৭৯৪।
+W Frankenstein ~ Mary Shelley, ১৮১৮; Romantic যুগ।
+W The Monk ~ M. G. Lewis, ১৭৯৬।
+B GO JO
+Q3 Who called Richardson, Fielding, Smollett and Sterne the 'four wheels' of the English novel?
+A George Saintsbury ~ ইংরেজ সমালোচক ও সাহিত্যের ইতিহাসকার।
+W Matthew Arnold ~ Victorian সমালোচক; touchstone পদ্ধতি।
+W Ian Watt ~ The Rise of the Novel, ১৯৫৭; Defoe, Richardson ও Fielding নিয়ে।
+W F. R. Leavis ~ The Great Tradition, ১৯৪৮; Austen থেকে শুরু।
+B NO
+Q3 Pope's 'The Dunciad' first appeared in 1728 with which writer as its hero?
+A Lewis Theobald ~ তিনি Pope-এর Shakespeare সংস্করণের ভুল ধরেন।
+W Colley Cibber ~ ১৭৪৩ সালের শেষ সংস্করণে নায়ক; তখনকার Poet Laureate।
+W Thomas Shadwell ~ Dryden-এর Mac Flecknoe-র লক্ষ্য।
+W Joseph Addison ~ Pope-এর Atticus চরিত্র, An Epistle to Dr Arbuthnot।
+B PO
+Q3 The Scriblerus Club included all of the following EXCEPT—
+A Joseph Addison ~ তিনি Whig দলের; তাঁর আড্ডা Kit-Cat Club ও Button's কফি হাউস।
+W John Gay ~ সদস্য; The Beggar's Opera, ১৭২৮।
+W Jonathan Swift ~ সদস্য; Gulliver's Travels-এর ধারণা এখান থেকে।
+W John Arbuthnot ~ সদস্য; রানি Anne-এর চিকিৎসক, John Bull চরিত্রের স্রষ্টা।
+B AU PO
+Q3 James Macpherson is connected with the literary forgery called—
+A the Ossian poems ~ ১৭৬০-এর দশক; প্রাচীন Gaelic কবির নামে নিজের লেখা।
+W the Rowley poems ~ Thomas Chatterton; পঞ্চদশ শতকের সন্ন্যাসীর নামে।
+W the Reliques ~ Thomas Percy, ১৭৬৫; সত্যিকারের পুরোনো ব্যালাডের সংকলন।
+W the Lyrical Ballads ~ Wordsworth ও Coleridge, ১৭৯৮।
+B PRE
+Q3 Edward Gibbon's great historical work of the Age of Johnson is—
+A The Decline and Fall of the Roman Empire ~ ৬ খণ্ড, ১৭৭৬–৮৮।
+W The History of England ~ David Hume, ১৭৫৪–৬২।
+W Reflections on the Revolution in France ~ Edmund Burke, ১৭৯০।
+W The Wealth of Nations ~ Adam Smith, ১৭৭৬; অর্থনীতি।
+B JO
+Q3 Blake's 'Songs of Innocence' (1789) by date belongs to the Age of Sensibility, but in spirit he is called a—
+A precursor of Romanticism ~ কল্পনা, শিশু ও আবেগের কবি; নিজে ছবি খোদাই করতেন।
+W follower of Classicism ~ যুক্তির শাসনকে তিনি আক্রমণ করেন।
+W founder of Imagism ~ ১৯১২ সালের পর; Ezra Pound।
+W member of the Lake School ~ সদস্য Wordsworth, Coleridge ও Southey।
+B PRE RP
+Q3 Which work was published during the Age of Pope (1700–1745)?
+A Pamela ~ Richardson, ১৭৪০; চিঠির আকারে উপন্যাস।
+W Tristram Shandy ~ Sterne, ১৭৫৯–৬৭; Age of Johnson।
+W The Vicar of Wakefield ~ Goldsmith, ১৭৬৬; Age of Johnson।
+W Rasselas ~ Johnson, ১৭৫৯; Age of Johnson।
+B NO TL2
+## যুগ বিভাজন: Romantic (1798–1832)
+Q1 The Romantic Age in English literature began in—
+A 1798 ~ Lyrical Ballads-এর প্রথম সংস্করণ।
+W 1789 ~ ফরাসি বিপ্লবের বছর; যুগের বড় প্রভাব।
+W 1832 ~ যুগের শেষ বছর।
+W 1800 ~ Lyrical Ballads-এর দ্বিতীয় সংস্করণ ও বিখ্যাত Preface।
+B RO
+Q1 Which book marks the beginning of the Romantic Period?
+A Lyrical Ballads ~ Wordsworth ও Coleridge-এর যৌথ বই।
+W Biographia Literaria ~ Coleridge-এর সমালোচনা, ১৮১৭।
+W Songs of Innocence ~ William Blake, ১৭৮৯; আগাম লক্ষণ।
+W The Prelude ~ Wordsworth-এর আত্মজীবনীমূলক কাব্য, প্রকাশ ১৮৫০।
+B RO RP
+Q1 Which revolution greatly influenced the Romantic poets?
+A French Revolution ~ ১৭৮৯; স্বাধীনতা, সাম্য ও ভ্রাতৃত্ব।
+W Glorious Revolution ~ ১৬৮৮; রক্তপাতহীন, James II-এর পতন।
+W Russian Revolution ~ ১৯১৭; আধুনিক যুগ, Animal Farm-এর বিষয়।
+W Green Revolution ~ বিশ শতকের কৃষি বিপ্লব; Norman Borlaug।
+B RO
+Q1 Which of the following is a main feature of Romantic poetry?
+A Love of nature ~ Wordsworth-এর ভাষায় প্রকৃতি শিক্ষক ও অভিভাবক।
+W Rule of reason ~ Neoclassical যুগের বৈশিষ্ট্য।
+W Use of conceit ~ Metaphysical কবিতার বৈশিষ্ট্য।
+W Fragmented form ~ আধুনিক কবিতার বৈশিষ্ট্য।
+B RO
+Q1 Which of these poets belongs to the second generation of Romantics?
+A John Keats ~ ১৭৯৫–১৮২১; মারা যান ২৫ বছরে, রোমে।
+W William Wordsworth ~ প্রথম প্রজন্ম; ১৭৭০–১৮৫০।
+W S. T. Coleridge ~ প্রথম প্রজন্ম; ১৭৭২–১৮৩৪।
+W Robert Southey ~ প্রথম প্রজন্ম; ১৭৭৪–১৮৪৩।
+B RP
+Q1 Jane Austen wrote during which literary period?
+A Romantic ~ উপন্যাস প্রকাশ ১৮১১–১৮; তবে মেজাজ Neoclassical।
+W Victorian ~ শুরু ১৮৩২; তিনি মারা যান ১৮১৭ সালে।
+W Augustan ~ শেষ ১৭৪৫; তাঁর জন্ম ১৭৭৫।
+W Edwardian ~ 1901–1910।
+B RW RO
+Q2 The Romantic Period ended in 1832 with the—
+A First Reform Act and death of Scott ~ ভোটাধিকার বাড়ে; Scott মারা যান ২১ সেপ্টেম্বর।
+W accession of Queen Victoria ~ ১৮৩৭ সাল।
+W death of Wordsworth ~ ১৮৫০ সাল; Victorian যুগ।
+W publication of the Pickwick Papers ~ ১৮৩৬–৩৭ সাল।
+B RO
+Q2 Which three are known as the 'Lake Poets'?
+A Wordsworth, Coleridge, Southey ~ থাকতেন উত্তর-পশ্চিম ইংল্যান্ডের Lake District-এ।
+W Byron, Shelley, Keats ~ দ্বিতীয় প্রজন্ম; কেউ Lake District-এর নন।
+W Wordsworth, Coleridge, Blake ~ Blake থাকতেন London-এ।
+W Gray, Collins, Cowper ~ Pre-Romantic কবি।
+B RP
+Q2 In what year did the famous 'Preface' to Lyrical Ballads first appear?
+A 1800 ~ দ্বিতীয় সংস্করণে; ১৮০২ সালে বাড়ানো হয়।
+W 1798 ~ প্রথম সংস্করণে ছিল শুধু ছোট Advertisement।
+W 1805 ~ The Prelude-এর প্রথম পূর্ণ খসড়া।
+W 1817 ~ Coleridge-এর জবাবি আলোচনা, Biographia Literaria।
+B RP RO
+Q2 Who among the Romantic poets lived longest?
+A William Wordsworth ~ ৮০ বছর; ১৭৭০–১৮৫০।
+W Robert Southey ~ ৬৮ বছর; ১৭৭৪–১৮৪৩।
+W S. T. Coleridge ~ ৬১ বছর; ১৭৭২–১৮৩৪।
+W William Blake ~ ৬৯ বছর; ১৭৫৭–১৮২৭।
+B RP
+Q2 The correct order of death of the younger Romantics is—
+A Keats, Shelley, Byron ~ ১৮২১, ১৮২২, ১৮২৪; রোম, ইতালির উপকূল ও গ্রিস।
+W Byron, Shelley, Keats ~ এটি জন্মের ক্রম; ১৭৮৮, ১৭৯২, ১৭৯৫।
+W Shelley, Keats, Byron ~ Keats-এর মৃত্যুতেই Shelley লেখেন Adonais।
+W Keats, Byron, Shelley ~ Byron মারা যান সবার শেষে।
+B RP
+Q2 'Essays of Elia' was written by which Romantic essayist?
+A Charles Lamb ~ Elia তাঁর ছদ্মনাম; বোন Mary-র সঙ্গে Tales from Shakespeare।
+W William Hazlitt ~ Table-Talk ও The Spirit of the Age।
+W Leigh Hunt ~ পত্রিকা The Examiner-এর সম্পাদক।
+W Thomas De Quincey ~ Confessions of an English Opium-Eater।
+B RW
+Q2 Who is regarded as the father of the historical novel?
+A Sir Walter Scott ~ শুরু Waverley, ১৮১৪; তারপর Rob Roy, Ivanhoe।
+W W. M. Thackeray ~ Victorian; ঐতিহাসিক উপন্যাস Henry Esmond, ১৮৫২।
+W Charles Dickens ~ Victorian; ঐতিহাসিক উপন্যাস A Tale of Two Cities।
+W Horace Walpole ~ Gothic উপন্যাসের প্রবর্তক।
+B RW
+Q2 'Frankenstein' (1818) belongs to which period and type?
+A Romantic, Gothic ~ Mary Shelley; উপনাম The Modern Prometheus।
+W Victorian, Gothic ~ যেমন Dracula, ১৮৯৭।
+W Augustan, satirical ~ যেমন Gulliver's Travels, ১৭২৬।
+W Romantic, historical ~ যেমন Waverley, ১৮১৪।
+B GO RW
+Q3 The name 'Satanic School' was given to Byron and Shelley by—
+A Robert Southey ~ A Vision of Judgement-এর ভূমিকা, ১৮২১; জবাবে Byron লেখেন The Vision of Judgment।
+W J. G. Lockhart ~ Cockney School নাম দিয়ে Hunt ও Keats-কে আক্রমণ করেন।
+W Francis Jeffrey ~ Edinburgh Review-এর সম্পাদক; Lake School-এর সমালোচক।
+W William Hazlitt ~ The Spirit of the Age-এ সমকালীনদের আলোচনা।
+B RP
+Q3 The label 'Cockney School' was used against—
+A Leigh Hunt and John Keats ~ Blackwood's Magazine, ১৮১৭; লেখক J. G. Lockhart।
+W Wordsworth and Coleridge ~ এঁদের নাম Lake School।
+W Byron and Shelley ~ এঁদের নাম Satanic School।
+W Lamb and De Quincey ~ প্রাবন্ধিক; এ নামের লক্ষ্য নন।
+B RP RW
+Q3 In 'Lyrical Ballads', Coleridge was to write about—
+A supernatural subjects ~ তাঁর The Rime of the Ancient Mariner দিয়ে বই শুরু; শব্দবন্ধ willing suspension of disbelief।
+W common rustic life ~ এ দায়িত্ব ছিল Wordsworth-এর।
+W classical myths ~ এ বিষয় বেশি Keats-এর; Endymion, Hyperion।
+W political events ~ এ বিষয় বেশি Shelley-র; The Mask of Anarchy।
+B RP RO
+Q3 Shelley's 'The Mask of Anarchy' was a response to the—
+A Peterloo Massacre ~ Manchester, ১৬ আগস্ট ১৮১৯; ছাপা হয় ১৮৩২ সালে।
+W Battle of Waterloo ~ ১৮১৫; Byron-এর Childe Harold-এ আছে।
+W Reign of Terror ~ ফ্রান্স, ১৭৯৩–৯৪; A Tale of Two Cities-এর পটভূমি।
+W Luddite Riots ~ ১৮১১–১৬; এঁদের পক্ষে সংসদে বলেন Byron।
+B RP
+Q3 Who became Poet Laureate in 1813 during the Romantic Age?
+A Robert Southey ~ মৃত্যু পর্যন্ত, ১৮৪৩; Walter Scott পদটি নেননি।
+W William Wordsworth ~ তাঁর পরে, ১৮৪৩–৫০।
+W Henry James Pye ~ তাঁর আগে, ১৭৯০–১৮১৩।
+W Alfred Tennyson ~ ১৮৫০–৯২; Victorian যুগ।
+B RP
+Q3 The term 'Negative Capability' was coined by which Romantic writer?
+A John Keats ~ ভাইদের কাছে চিঠি, ডিসেম্বর ১৮১৭; সংশয়ের মধ্যে স্থির থাকার ক্ষমতা।
+W S. T. Coleridge ~ তাঁর শব্দ esemplastic ও suspension of disbelief।
+W William Hazlitt ~ তাঁর ধারণা gusto।
+W P. B. Shelley ~ তাঁর কথা: কবিরা পৃথিবীর অস্বীকৃত আইনপ্রণেতা।
+B RP
+Q3 Which of the following was NOT published in the Romantic Period (1798–1832)?
+A The Prelude ~ লেখা এ যুগে, প্রকাশ ১৮৫০ সালে, কবির মৃত্যুর পর।
+W Prometheus Unbound ~ Shelley, ১৮২০।
+W Don Juan ~ Byron, ১৮১৯–২৪।
+W Endymion ~ Keats, ১৮১৮।
+B RP
+Q3 M. H. Abrams' 'The Mirror and the Lamp' uses the lamp as an image of the—
+A Romantic mind ~ মন নিজের আলো ছড়ায়; ১৯৫৩ সালের বই।
+W Neoclassical mind ~ এর ছবি আয়না; মন শুধু প্রতিফলন করে।
+W Medieval mind ~ বইয়ের মূল তুলনায় নেই।
+W Victorian mind ~ বইয়ের মূল তুলনায় নেই।
+B RO NC
+## যুগ বিভাজন: Victorian (1832–1901)
+Q1 The Victorian Age is named after—
+A Queen Victoria ~ শাসন ২০ জুন ১৮৩৭ থেকে ২২ জানুয়ারি ১৯০১।
+W Victoria Falls ~ আফ্রিকার জলপ্রপাত; রানির নামেই নাম।
+W Prince Albert ~ রানির স্বামী; Great Exhibition-এর উদ্যোক্তা।
+W Victor Hugo ~ ফরাসি লেখক; Les Misérables।
+B VI
+Q1 Which literary form was dominant in the Victorian Age?
+A The novel ~ মাসিক কিস্তিতে ছাপা হতো; পাঠক মধ্যবিত্ত পরিবার।
+W The epic ~ বড় সময় Milton-এর যুগ।
+W The drama ~ বড় সময় Elizabethan যুগ; এ যুগের শেষে ফেরে।
+W The verse satire ~ বড় সময় Dryden ও Pope-এর যুগ।
+B VI VN
+Q1 Who was the most representative poet of the Victorian Age?
+A Alfred Tennyson ~ ৪২ বছর Poet Laureate; যুগটিকে Age of Tennyson-ও বলে।
+W John Keats ~ Romantic; মৃত্যু ১৮২১।
+W W. B. Yeats ~ Modern; আইরিশ, নোবেল ১৯২৩।
+W Alexander Pope ~ Augustan; মৃত্যু ১৭৪৪।
+B VP
+Q1 Charles Dickens is a novelist of the—
+A Victorian Age ~ ১৮১২–১৮৭০; গরিব শিশু, কারখানা ও আইনের জটিলতা বিষয়।
+W Romantic Age ~ এ যুগের ঔপন্যাসিক Scott ও Austen।
+W Modern Age ~ এ যুগের ঔপন্যাসিক Joyce ও Woolf।
+W Augustan Age ~ এ যুগের ঔপন্যাসিক Defoe ও Swift।
+B VN
+Q1 Which scientific book deeply shook Victorian religious faith?
+A On the Origin of Species ~ Charles Darwin, ২৪ নভেম্বর ১৮৫৯; প্রাকৃতিক নির্বাচন।
+W Principia Mathematica ~ Isaac Newton, ১৬৮৭; গতি ও মহাকর্ষ।
+W The Interpretation of Dreams ~ Freud, ১৮৯৯; আধুনিক সাহিত্যে প্রভাব।
+W Novum Organum ~ Francis Bacon, ১৬২০; বৈজ্ঞানিক পদ্ধতি।
+B VI
+Q2 The Pre-Raphaelite Brotherhood was founded in—
+A 1848 ~ London; শুরুতে সদস্য ৭ জন, পত্রিকা The Germ।
+W 1832 ~ Reform Act; যুগের শুরু।
+W 1859 ~ Darwin-এর বই ও Mill-এর On Liberty।
+W 1894 ~ The Yellow Book প্রকাশ শুরু।
+B PB
+Q2 The slogan 'Art for Art's Sake' is linked with—
+A the Aesthetic Movement ~ শিল্পের কোনো নৈতিক উদ্দেশ্য লাগে না; ফরাসি l'art pour l'art।
+W the Oxford Movement ~ গির্জার সংস্কার, ১৮৩৩; Newman ও Keble।
+W the Chartist Movement ~ শ্রমিকদের ভোটাধিকার, ১৮৩৮–৪৮।
+W the Imagist Movement ~ আধুনিক কবিতা, ১৯১২ থেকে; Ezra Pound।
+B AE
+Q2 The Oxford Movement (from 1833) was mainly—
+A religious ~ নেতা John Henry Newman, John Keble, Edward Pusey; অন্য নাম Tractarian।
+W political ~ এ সময়ের রাজনৈতিক আন্দোলন Chartism।
+W artistic ~ এ সময়ের শিল্প আন্দোলন Pre-Raphaelite।
+W scientific ~ বিজ্ঞানের বড় ঘটনা Darwin-এর তত্ত্ব।
+B VG
+Q2 Which poetic form did Robert Browning perfect?
+A Dramatic monologue ~ একজন বক্তা, নীরব শ্রোতা, বক্তার চরিত্র প্রকাশ; My Last Duchess।
+W Mock-heroic poem ~ সেরা উদাহরণ Pope-এর The Rape of the Lock।
+W Pastoral elegy ~ সেরা উদাহরণ Milton-এর Lycidas।
+W Conversation poem ~ Coleridge-এর Frost at Midnight।
+B VP
+Q2 Who defined poetry as 'a criticism of life'?
+A Matthew Arnold ~ The Study of Poetry, ১৮৮০; পদ্ধতি touchstone।
+W William Wordsworth ~ তাঁর সংজ্ঞা: প্রবল অনুভূতির স্বতঃস্ফূর্ত প্রকাশ।
+W T. S. Eliot ~ তাঁর কথা: কবিতা আবেগ থেকে মুক্তি।
+W P. B. Shelley ~ তাঁর সংজ্ঞা: কল্পনার প্রকাশ।
+B VG VP
+Q2 Which novel was subtitled 'A Novel without a Hero'?
+A Vanity Fair ~ Thackeray, ১৮৪৭–৪৮; চরিত্র Becky Sharp ও Amelia Sedley।
+W Middlemarch ~ George Eliot; উপনাম A Study of Provincial Life।
+W Tess of the d'Urbervilles ~ Hardy; উপনাম A Pure Woman।
+W Hard Times ~ Dickens; উপনাম For These Times।
+B VN
+Q2 George Eliot was the pen name of—
+A Mary Ann Evans ~ ১৮১৯–১৮৮০; Adam Bede, Middlemarch, Silas Marner।
+W Emily Brontë ~ ছদ্মনাম Ellis Bell।
+W Charlotte Brontë ~ ছদ্মনাম Currer Bell।
+W Elizabeth Gaskell ~ Mrs Gaskell নামে লিখতেন; North and South।
+B VN
+Q2 Which Victorian poet wrote 'Goblin Market' (1862)?
+A Christina Rossetti ~ দুই বোন Laura ও Lizzie-র কাহিনি; ভাই D. G. Rossetti ছবি আঁকেন।
+W Elizabeth Barrett Browning ~ Aurora Leigh ও Sonnets from the Portuguese।
+W Emily Brontë ~ কবিতা No Coward Soul Is Mine।
+W Alice Meynell ~ শেষ Victorian কবি; Renouncement।
+B PB
+Q2 'In Memoriam' was published in 1850, the year in which—
+A Wordsworth died ~ Tennyson তাঁর জায়গায় Poet Laureate হন; প্রকাশ The Prelude-ও।
+W Queen Victoria came to the throne ~ ১৮৩৭ সাল।
+W the Great Exhibition was held ~ ১৮৫১ সাল, Crystal Palace।
+W Darwin published his theory ~ ১৮৫৯ সাল।
+B VP
+Q2 Which writer belongs to the late Victorian Decadence?
+A Oscar Wilde ~ ১৮৫৪–১৯০০; আইরিশ, কারাগারে লেখেন De Profundis।
+W Anthony Trollope ~ মধ্য Victorian; Barsetshire উপন্যাসমালা।
+W Elizabeth Gaskell ~ মধ্য Victorian; Cranford, Mary Barton।
+W Thomas Carlyle ~ প্রথম দিকের Victorian; Sartor Resartus।
+B AE
+Q3 'Condition of England' novels deal with—
+A industrial and social problems ~ শব্দবন্ধ Carlyle-এর; Hard Times, Mary Barton, Sybil।
+W wars of the British Empire ~ এ বিষয় বেশি Kipling-এ।
+W country life of the gentry ~ এ বিষয় Austen ও Trollope-এ।
+W religious doubts of clergymen ~ এ বিষয় Mrs Humphry Ward-এর Robert Elsmere-এ।
+B VG VN
+Q3 G. M. Hopkins was a Victorian, but his poems were first published in—
+A 1918 ~ মৃত্যুর ২৯ বছর পর; সম্পাদক বন্ধু Robert Bridges।
+W 1889 ~ কবির মৃত্যুর বছর।
+W 1901 ~ রানি Victoria-র মৃত্যুর বছর।
+W 1922 ~ The Waste Land ও Ulysses প্রকাশ।
+B VP
+Q3 Robert Buchanan's attack 'The Fleshly School of Poetry' (1871) was aimed at—
+A D. G. Rossetti ~ জবাবে তিনি লেখেন The Stealthy School of Criticism।
+W Robert Browning ~ তাঁর সমালোচনা ছিল দুর্বোধ্যতা নিয়ে।
+W Alfred Tennyson ~ তাঁকে বলা হয় বিশুদ্ধ ও নীতিবান কবি।
+W Matthew Arnold ~ কবি ও সমালোচক; লক্ষ্য ছিলেন না।
+B PB
+Q3 Matthew Arnold's 'Philistines' in 'Culture and Anarchy' refers to—
+A the middle class ~ টাকা ও কাজেই সন্তুষ্ট, সংস্কৃতিতে আগ্রহ কম।
+W the aristocracy ~ তাঁর নাম Barbarians।
+W the working class ~ তাঁর নাম Populace।
+W the clergy ~ আলাদা নাম দেননি।
+B VG
+Q3 The Victorian Age overlapped with the reign of which monarch before Victoria?
+A William IV ~ শাসন ১৮৩০–৩৭; Reform Act তাঁর সময়ে।
+W George IV ~ শাসন ১৮২০–৩০; Romantic যুগ।
+W George III ~ শাসন ১৭৬০–১৮২০; Johnson থেকে Romantic যুগ।
+W Edward VII ~ Victoria-র পরে, ১৯০১–১০।
+B VI
+Q3 Walter Pater's phrase 'to burn always with this hard, gem-like flame' appears in—
+A The Renaissance ~ উপসংহার অংশ, ১৮৭৩; Aestheticism-এর মূল পাঠ।
+W Marius the Epicurean ~ তাঁর উপন্যাস, ১৮৮৫।
+W Modern Painters ~ John Ruskin, ১৮৪৩–৬০।
+W Intentions ~ Oscar Wilde-এর প্রবন্ধ, ১৮৯১।
+B AE VG
+Q3 Which work does NOT belong to the Victorian Age?
+A Sense and Sensibility ~ Jane Austen, ১৮১১; Romantic যুগ।
+W Silas Marner ~ George Eliot, ১৮৬১; Victorian।
+W Sartor Resartus ~ Carlyle, ১৮৩৩–৩৪; Victorian।
+W The Way of All Flesh ~ Samuel Butler; লেখা ১৮৭৩–৮৪, এ যুগেরই সমালোচনা, প্রকাশ ১৯০৩।
+B VI VN
+## যুগ বিভাজন: Modern (1901–1939)
+Q1 The Modern Period in English literature began in the year when—
+A Queen Victoria died ~ ২২ জানুয়ারি ১৯০১; সিংহাসনে বসেন Edward VII।
+W the First World War began ~ ১৯১৪; অনেকে modernism-এর শুরু এখান থেকে ধরেন।
+W Ulysses was published ~ ১৯২২; যুগের সেরা বছর।
+W King Edward VII died ~ ১৯১০; শুরু Georgian পর্ব।
+B MO
+Q1 The Edwardian Period covers the years—
+A 1901–1910 ~ Edward VII-এর শাসন; লেখক Wells, Bennett, Galsworthy, Shaw।
+W 1910–1936 ~ Georgian, George V-এর শাসন।
+W 1837–1901 ~ রানি Victoria-র শাসন।
+W 1936–1939 ~ Edward VIII ও George VI-এর সময়।
+B MO
+Q1 The Georgian Period in modern English literature is named after—
+A George V ~ শাসন ১৯১০–৩৬।
+W George III ~ শাসন ১৭৬০–১৮২০; স্থাপত্যের Georgian যুগের রাজা।
+W George IV ~ শাসন ১৮২০–৩০; Romantic যুগ।
+W George VI ~ শাসন ১৯৩৬–৫২; রানি Elizabeth II-এর বাবা।
+B MO
+Q1 T. S. Eliot is a poet of the—
+A Modern Age ~ ১৮৮৮–১৯৬৫; জন্ম যুক্তরাষ্ট্রে, ব্রিটিশ নাগরিক ১৯২৭।
+W Victorian Age ~ শেষ হওয়ার সময় তাঁর বয়স ১২।
+W Romantic Age ~ এ যুগের বিরুদ্ধেই তাঁর সমালোচনা।
+W Augustan Age ~ Pope ও Swift-এর যুগ।
+B MP MO
+Q1 'Stream of consciousness' is a technique of the—
+A modern novel ~ Joyce, Woolf ও Dorothy Richardson।
+W Victorian novel ~ সাধারণত সব জানা কথক গল্প বলেন।
+W Gothic novel ~ ভয় ও রহস্যের উপন্যাস।
+W picaresque novel ~ ভবঘুরে নায়কের অভিযান; Moll Flanders।
+B MN MO
+Q1 Which event had the greatest effect on modern English literature?
+A First World War ~ ১৯১৪–১৮; পুরোনো বিশ্বাস ভেঙে দেয়।
+W Boer War ~ ১৮৯৯–১৯০২; দক্ষিণ আফ্রিকা।
+W Crimean War ~ ১৮৫৩–৫৬; Tennyson-এর The Charge of the Light Brigade।
+W Napoleonic Wars ~ ১৮০৩–১৫; Romantic যুগ।
+B MO MP
+Q2 Which year is called the 'annus mirabilis' of literary modernism?
+A 1922 ~ প্রকাশ Ulysses, The Waste Land ও Jacob's Room।
+W 1914 ~ যুদ্ধ শুরু ও পত্রিকা Blast।
+W 1910 ~ Woolf-এর মতে মানুষের চরিত্র বদলের বছর।
+W 1939 ~ Finnegans Wake ও Yeats-এর মৃত্যু; যুগের শেষ।
+B MO MN
+Q2 Which group of poets are 'War Poets' of 1914–18?
+A Owen, Sassoon, Brooke, Rosenberg ~ Owen নিহত হন যুদ্ধ শেষের এক সপ্তাহ আগে।
+W Auden, Spender, MacNeice, Day Lewis ~ ১৯৩০-এর দশকের বামপন্থী কবিদল।
+W Larkin, Amis, Gunn, Davie ~ ১৯৫০-এর দশকের The Movement।
+W Pound, Hulme, Aldington, H. D. ~ Imagist কবি।
+B MP
+Q2 The leader of the Imagist movement was—
+A Ezra Pound ~ মার্কিন কবি; কবিতা In a Station of the Metro, সংকলন Des Imagistes ১৯১৪।
+W W. H. Auden ~ ১৯৩০-এর দশকের কবি।
+W W. B. Yeats ~ Irish Literary Revival-এর নেতা।
+W Edward Marsh ~ Georgian Poetry সংকলনের সম্পাদক।
+B MP MO
+Q2 The Abbey Theatre (1904) is associated with the—
+A Irish Literary Revival ~ Dublin; প্রতিষ্ঠাতা Yeats ও Lady Gregory, নাট্যকার Synge।
+W Aesthetic Movement ~ ১৮৮০–৯০-এর দশক, London; Wilde।
+W Theatre of the Absurd ~ ১৯৫০-এর দশক; Beckett ও Ionesco।
+W Bloomsbury Group ~ London; Woolf, Forster, Keynes।
+B MN MP
+Q2 Virginia Woolf was a leading member of—
+A the Bloomsbury Group ~ সঙ্গে E. M. Forster, J. M. Keynes, Lytton Strachey, Clive Bell।
+W the Inklings ~ Oxford; J. R. R. Tolkien ও C. S. Lewis।
+W the Auden Group ~ ১৯৩০-এর দশকের কবিদল।
+W the Rhymers' Club ~ ১৮৯০, London; Yeats ও Ernest Dowson।
+B MN
+Q2 Which novel by E. M. Forster is set in British India?
+A A Passage to India ~ ১৯২৪; শহর Chandrapore, চরিত্র Dr Aziz ও Adela Quested।
+W Howards End ~ ১৯১০; স্লোগান Only connect।
+W A Room with a View ~ ১৯০৮; Florence ও ইংল্যান্ড।
+W Where Angels Fear to Tread ~ ১৯০৫; ইতালি।
+B MN
+Q2 G. B. Shaw's plays are best described as—
+A drama of ideas ~ সমাজের সমস্যা নিয়ে তর্ক; প্রভাব নরওয়ের Henrik Ibsen-এর।
+W drama of the absurd ~ অর্থহীন সংলাপ; Beckett, ১৯৫০-এর দশক।
+W poetic drama ~ কবিতায় লেখা নাটক; T. S. Eliot ও Yeats।
+W heroic drama ~ Restoration যুগ; Dryden।
+B MN
+Q2 Which one is a dystopian novel published in the Modern Period (1901–1939)?
+A Brave New World ~ Aldous Huxley, ১৯৩২; নাম The Tempest থেকে নেওয়া।
+W Nineteen Eighty-Four ~ Orwell, ১৯৪৯; যুদ্ধের পরের যুগ।
+W A Clockwork Orange ~ Anthony Burgess, ১৯৬২।
+W Lord of the Flies ~ William Golding, ১৯৫৪।
+B MN
+Q2 'Heart of Darkness' by Joseph Conrad is set mainly in—
+A the Congo ~ কথক Marlow, খোঁজেন Kurtz-কে; প্রথম ছাপা ১৮৯৯, বই ১৯০২।
+W the Nile ~ মিসর ও সুদানের নদী; কাহিনির স্থান নয়।
+W the Niger ~ Chinua Achebe-র এলাকার নদী; তিনি এ বইয়ের সমালোচক।
+W the Amazon ~ দক্ষিণ আমেরিকা; Conrad-এর Nostromo ওই মহাদেশের কাহিনি।
+B MN
+Q3 Who said that 'on or about December 1910 human character changed'?
+A Virginia Woolf ~ প্রবন্ধ Mr Bennett and Mrs Brown, ১৯২৪।
+W D. H. Lawrence ~ তাঁর কথা: পুরোনো পৃথিবী শেষ হয় ১৯১৫ সালে।
+W Ezra Pound ~ তাঁর স্লোগান Make it new।
+W T. S. Eliot ~ তাঁর ধারণা objective correlative ও dissociation of sensibility।
+B MN MO
+Q3 The phrase 'stream of consciousness' was coined by—
+A William James ~ The Principles of Psychology, ১৮৯০; ঔপন্যাসিক Henry James-এর ভাই।
+W May Sinclair ~ সাহিত্যে প্রথম ব্যবহার করেন, ১৯১৮, Dorothy Richardson-এর আলোচনায়।
+W Sigmund Freud ~ তাঁর ধারণা অবচেতন মন।
+W Henri Bergson ~ তাঁর ধারণা durée বা অনুভবের সময়।
+B MN
+Q3 The 'Georgian Poetry' anthologies (1912–22) were edited by—
+A Edward Marsh ~ মোট পাঁচ খণ্ড; কবি Rupert Brooke, Walter de la Mare, W. H. Davies।
+W Robert Conquest ~ New Lines, ১৯৫৬; The Movement-এর সংকলন।
+W Ezra Pound ~ Des Imagistes, ১৯১৪।
+W W. B. Yeats ~ The Oxford Book of Modern Verse, ১৯৩৬।
+B MO MP
+Q3 The Vorticist magazine 'Blast' (1914) was edited by—
+A Wyndham Lewis ~ শিল্পী ও লেখক; উপন্যাস Tarr।
+W T. S. Eliot ~ তাঁর পত্রিকা The Criterion, ১৯২২–৩৯।
+W Ford Madox Ford ~ তাঁর পত্রিকা The English Review, ১৯০৮।
+W John Middleton Murry ~ তাঁর পত্রিকা Rhythm ও The Adelphi।
+B MO
+Q3 The nickname 'MacSpaunday' refers to a group of poets of the—
+A 1930s ~ MacNeice, Spender, Auden ও Day Lewis-এর নাম মিলিয়ে; বানান Roy Campbell।
+W 1890s ~ Decadent কবিদের দশক।
+W 1910s ~ Georgian, Imagist ও যুদ্ধের কবিদের দশক।
+W 1950s ~ The Movement-এর দশক।
+B MP
+Q3 Which pair of writer and Nobel Prize year is NOT correct?
+A T. S. Eliot – 1922 ~ পান ১৯৪৮ সালে; ১৯২২ হলো The Waste Land-এর বছর।
+W W. B. Yeats – 1923 ~ সঠিক; প্রথম আইরিশ বিজয়ী।
+W G. B. Shaw – 1925 ~ সঠিক; অস্কারও পান, ১৯৩৯।
+W Rudyard Kipling – 1907 ~ সঠিক; ইংরেজি ভাষার প্রথম ও সবচেয়ে কম বয়সী বিজয়ী।
+B MP
+## যুগ বিভাজন: Postmodern (1939/45–বর্তমান)
+Q1 The Postmodern Period is generally said to begin after—
+A World War II ~ ১৯৪৫; অনেকে ধরেন যুদ্ধ শুরুর বছর ১৯৩৯ থেকে।
+W World War I ~ ১৯১৮; তখন modernism-এর সেরা সময়।
+W the Cold War ~ শেষ ১৯৯১; তার অনেক আগেই যুগ শুরু।
+W the Boer War ~ ১৯০২; Edwardian পর্ব।
+B PM
+Q1 'Nineteen Eighty-Four' was published in—
+A 1949 ~ Orwell-এর শেষ উপন্যাস; নায়ক Winston Smith, শাসক Big Brother।
+W 1984 ~ কাহিনির বছর, প্রকাশের নয়।
+W 1945 ~ প্রকাশ Animal Farm।
+W 1932 ~ প্রকাশ Huxley-র Brave New World।
+B PM
+Q1 'Waiting for Godot' belongs to—
+A the Theatre of the Absurd ~ প্রথম মঞ্চ Paris, ১৯৫৩; চরিত্র Vladimir ও Estragon।
+W the Comedy of Manners ~ Restoration যুগ; Congreve।
+W the Kitchen Sink drama ~ শ্রমিক পরিবারের বাস্তব জীবন; Osborne ও Wesker।
+W the Irish Revival ~ বিশ শতকের শুরু; Synge ও Yeats।
+B PD
+Q2 The term 'Theatre of the Absurd' was coined by—
+A Martin Esslin ~ একই নামের বই, ১৯৬১।
+W Albert Camus ~ দর্শনে absurd ধারণা, The Myth of Sisyphus, ১৯৪২।
+W Samuel Beckett ~ নাট্যকার; নামটি তাঁর দেওয়া নয়।
+W Eugene Ionesco ~ নাট্যকার; The Bald Soprano, Rhinoceros।
+B PD
+Q2 The 'Angry Young Men' movement started with which play?
+A Look Back in Anger ~ John Osborne, ১৯৫৬; নায়ক Jimmy Porter।
+W The Birthday Party ~ Harold Pinter, ১৯৫৭; Comedy of Menace।
+W Rosencrantz and Guildenstern Are Dead ~ Tom Stoppard, ১৯৬৬।
+W The Cocktail Party ~ T. S. Eliot, ১৯৪৯; কবিতায় নাটক।
+B PD
+Q2 Philip Larkin was a leading poet of—
+A The Movement ~ ১৯৫০-এর দশক; সহজ ভাষা, আবেগে সংযম; বই The Whitsun Weddings।
+W The Group ~ ১৯৫৫–৬৫; Philip Hobsbaum-এর কবিতার আড্ডা।
+W The Apocalypse ~ ১৯৪০-এর দশক; Dylan Thomas-এর প্রভাবের আবেগী কবিতা।
+W The Beat Generation ~ ১৯৫০-এর দশকের যুক্তরাষ্ট্র; Allen Ginsberg।
+B PM
+Q2 Which is a postmodern novel using magic realism?
+A Midnight's Children ~ Salman Rushdie, ১৯৮১; নায়ক Saleem Sinai, জন্ম ভারতের স্বাধীনতার রাতে।
+W A Passage to India ~ Forster, ১৯২৪; আধুনিক যুগ, বাস্তবধর্মী।
+W Lucky Jim ~ Kingsley Amis, ১৯৫৪; ক্যাম্পাস কমেডি।
+W Kim ~ Kipling, ১৯০১; ভারতে গুপ্তচরের কাহিনি।
+B PM
+Q2 William Golding won the Nobel Prize in—
+A 1983 ~ Lord of the Flies, ১৯৫৪; দ্বীপে আটকা পড়া ছেলেদের কাহিনি।
+W 1995 ~ পান Seamus Heaney।
+W 2005 ~ পান Harold Pinter।
+W 2007 ~ পান Doris Lessing।
+B PM PD
+Q3 Who defined the postmodern as 'incredulity toward metanarratives'?
+A Jean-François Lyotard ~ The Postmodern Condition, ১৯৭৯।
+W Jacques Derrida ~ তাঁর তত্ত্ব Deconstruction; Of Grammatology, ১৯৬৭।
+W Fredric Jameson ~ Postmodernism, or, the Cultural Logic of Late Capitalism, ১৯৯১।
+W Roland Barthes ~ প্রবন্ধ The Death of the Author, ১৯৬৭।
+B PM
+Q3 Fiction that openly draws attention to its own fictional nature is called—
+A metafiction ~ শব্দটি William H. Gass-এর, ১৯৭০; উদাহরণ The French Lieutenant's Woman।
+W pastiche ~ আগের লেখার ভঙ্গি জোড়া দিয়ে লেখা।
+W intertextuality ~ এক লেখায় অন্য লেখার উপস্থিতি; শব্দটি Julia Kristeva-র, ১৯৬৬।
+W faction ~ বাস্তব ঘটনা ও কল্পনার মিশ্রণ।
+B PM
+Q3 The anthology 'New Lines' (1956), which presented The Movement, was edited by—
+A Robert Conquest ~ কবি ৯ জন: Larkin, Amis, Gunn, Davie, Elizabeth Jennings প্রমুখ।
+W Al Alvarez ~ The New Poetry, ১৯৬২; Movement-এর ভদ্রতার সমালোচনা।
+W Edward Marsh ~ Georgian Poetry, ১৯১২–২২।
+W Michael Roberts ~ New Signatures, ১৯৩২; Auden-দের কবিতা।
+B PM
+Q3 Which British writer won the Nobel Prize in Literature in 2017?
+A Kazuo Ishiguro ~ জন্ম Nagasaki, ১৯৫৪; The Remains of the Day, Never Let Me Go।
+W Doris Lessing ~ ২০০৭ সালে; The Golden Notebook।
+W Harold Pinter ~ ২০০৫ সালে; Comedy of Menace।
+W V. S. Naipaul ~ ২০০১ সালে; A House for Mr Biswas।
+B PM
