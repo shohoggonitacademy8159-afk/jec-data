@@ -1,0 +1,1022 @@
+#0
+traffic uncountable; অতিরিক্ত অর্থে too much; অর্থ: আজ রাস্তায় যানজট বেশি।
+@QUA
+1=many countable-এ।
+2=very much হ্যাঁ-বাচকে noun-এর আগে চলে না; a lot of হয়।
+4=few countable-এ।
+#1
+marbles countable, than আছে, তাই fewer।
+@QUA
+1=less uncountable-এ।
+2=lower উচ্চতা বা মানে।
+4=few positive; than-এর সঙ্গে comparative লাগে।
+#2
+হ্যাঁ-বাচক, uncountable milk।
+@QUA
+2=few countable-এ।
+3=any প্রশ্ন ও না-বাচকে।
+4=many countable-এ।
+#3
+help uncountable; অল্প হলেও কাজে লাগবে।
+@FEW QUA
+2=a few countable-এ।
+3=few countable-এ, না-বাচক।
+4=many countable-এ।
+#4
+advice uncountable; article বা many বসে না।
+@UNC QUA
+1=many countable-এ।
+2=a few countable-এ।
+4=an uncountable-এ বসে না; a piece of advice।
+#5
+শুদ্ধ What date is it?; সরাসরি প্রশ্নে verb আগে।
+@V_Q SPO
+1=শুদ্ধ; did + subject + V1।
+2=শুদ্ধ; is + subject + V-ing।
+4=শুদ্ধ; does + subject + V1।
+#6
+likes present ও হ্যাঁ-বাচক, তাই doesn't he।
+@TAG
+1=he-র সঙ্গে do বসে না।
+2=subject He, it নয়।
+4=হ্যাঁ-বাচক বাক্যে tag না-বাচক।
+#7
+is হ্যাঁ-বাচক, তাই isn't she।
+@TAG
+1=মূল বাক্যে is, does নয়।
+3=was past।
+4=subject She, it নয়।
+#8
+sort of শেষে আলাদা করে জোড়া; একেবারে কথ্য ভঙ্গি।
+@SPO
+1=a sort of joke মান্য রূপ।
+2=sort of a joke কিছুটা কথ্য।
+3=some sort of joke মান্য রূপ।
+#9
+is-এর subject দরকার, ব্যক্তি, তাই who; অর্থ: সৎ মানুষকে সবাই বিশ্বাস করে।
+@PCASE CLA
+1=whom object রূপ।
+3=what-এর আগে noun বসে না।
+4=whose মালিকানা।
+#10
+না-বাচক কথায় একমত; আনুষ্ঠানিক রূপ Neither will I বা Nor will I।
+@SPO
+1=So বসে হ্যাঁ-বাচকে; do-ও মেলে না।
+3=I too হ্যাঁ-বাচকে।
+4=মূল কথায় will, তাই Nor will I।
+#11
+finite verb একটিই (cannot go); being participle।
+@SEN
+1=and, but, or নেই।
+2=As the weather is hot লিখলে complex।
+4=তিনটি clause নেই।
+#12
+উপদেশ; subject You উহ্য।
+@SEN2
+1=বিবৃতি নয়।
+2=প্রশ্ন নয়।
+4=ইচ্ছা বা দোয়া নয়।
+#13
+avail oneself of = সুযোগ নেওয়া।
+@OF
+2=on নয়, of।
+3=myself ও of বাদ গেছে।
+4=for বসে না; myself নেই।
+#14
+আদেশ; চুপ করো।
+@SEN2
+1=interrogative।
+3=assertive, future।
+4=assertive, continuous।
+#15
+lest দিয়ে subordinate clause।
+@SEN CONJ
+1=প্রশ্ন নেই।
+2=and, but, or নেই।
+3=clause দুটি।
+#16
+or দিয়ে দুই স্বাধীন clause।
+@SEN TRF
+1=simple; একটি finite verb।
+2=simple; for doing it phrase।
+3=complex; if আছে।
+#17
+What subject, তাই did লাগে না; happened to।
+@V_Q
+2=agree verb; Do you agree with me?
+3=Where did you tell him?
+4=If you came হলে I would go।
+#18
+Hardly + had + subject + V3 … when।
+@INV
+1=Hardly শুরুতে, তাই had আগে।
+2=has rang past-এর সঙ্গে মেলে না; ক্রমও ভুল।
+4=has rang past-এর সঙ্গে মেলে না।
+#19
+How + adjective দিয়ে বিস্ময়; assertive রূপ The sight is very charming।
+@SEN2
+1=সাধারণ বিবৃতি নয়।
+2=ইচ্ছা বা দোয়া নয়।
+3=প্রশ্ন নয়; শেষে বিস্ময়চিহ্ন।
+#20
+look forward to + V-ing।
+@GVI2
+1=to-এর পরে meeting।
+2=have looking ভুল; meet-ও ভুল।
+3=am ও to বাদ গেছে।
+#21
+clouds বহুবচন, cover সরাসরি object নেয়।
+@NOP
+1=cloud একবচনে are; into বাড়তি।
+3=sorrounded ভুল বানান; শুদ্ধ surrounded।
+4=cloud একবচনে have ভুল।
+#22
+Never শুরুতে, তাই have আগে।
+@INV
+1=ক্রম উল্টায়নি।
+3=did-এর পরে V1 see।
+4=ক্রম উল্টায়নি।
+#23
+As soon as থেকে No sooner had … than।
+@INV TRF
+1=than বাদ গেছে।
+3=had subject-এর আগে বসেনি।
+4=অর্থ বদলে গেছে।
+#24
+if clause আছে।
+@SEN
+1=clause দুটি।
+2=না-বাচক শব্দ নেই।
+4=and, but, or নেই।
+#25
+জিনিসে only থেকে nothing but।
+@TRF
+1=অর্থ উল্টো।
+3=none but মানুষে: None but Allah can help।
+4=অর্থ বদলে যায়: শুধু মিষ্টি নয়, আরও কিছু।
+#26
+দোয়া; May দিয়ে শুরু।
+@SEN2
+1=বিবৃতি নয়।
+2=আদেশ নয়।
+3=বিস্ময় নয়।
+#27
+or দিয়ে দুই স্বাধীন clause; করো নইলে মরো; গান্ধীর ডাক, ১৯৪২।
+@SEN
+1=দুটি finite verb।
+2=subordinate clause নেই।
+4=না-বাচক শব্দ নেই।
+#28
+ইংরেজি ক্রম subject + verb + object; বাংলায় verb শেষে।
+@SEN
+1=object বসে verb-এর পরে।
+2=subject সব সময় ব্যক্তি নয়।
+4=predicate বসে subject-এর পরে।
+#29
+In case of + noun phrase; একটি finite verb।
+@TRF SEN
+1=অর্থহীন গঠন।
+3=unless clause জোড়ে; অর্থও উল্টো।
+4=শব্দের ক্রম ভুল।
+#30
+insisted that + subject + V1।
+@A_SUB
+1=foreign adjective; a foreigner হওয়া উচিত, উত্তরমালায় শুদ্ধ নয়।
+2=importance that নয়; the importance of being।
+3=as it was agreed নয়; as agreed।
+#31
+be happy for someone to do something।
+@SPO
+1=feel মত অর্থে continuous হয় না।
+3=May I বা Can everybody apply; may everybody দোয়ার মতো শোনায়।
+4=probable-এর পরে that clause: It is probable that।
+#32
+or দিয়ে দুই clause।
+@SEN
+2=দুটি finite verb।
+3=subordinate clause নেই।
+4=সঠিক উত্তর অপশনে আছে।
+#33
+What a + adjective + noun দিয়ে বিস্ময়।
+@SEN2
+1=প্রশ্ন নয়, What a।
+2=assertive রূপ It is a very beautiful flower।
+3=আদেশ নয়।
+#34
+সম্ভাব্য সব চেষ্টা করেছে; অর্থ একই, গঠনে না-বাচক।
+@TRF I_WORK
+1=আবেগে নড়েনি এমন নয়; আলাদা অর্থ।
+2=idiom-এর ভুল রূপ; leave no stone unturned।
+3=চেষ্টা করেনি; অর্থ উল্টো।
+#35
+Move or die = না নড়লে মরবে; failure to move।
+@TRF SEN
+1=অর্থ উল্টো: নড়লে মরবে।
+2=compound; অর্থও উল্টো।
+4=দুই clause; অর্থও উল্টো।
+#36
+বয়স জানতে How old + is + subject।
+@SPO
+2=ব্যাকরণে ঠিক, তবে চালু মান্য রূপ How old।
+3=is subject-এর পরে; ক্রম ভুল।
+4=How many years হয় না।
+#37
+আদেশ; উঠে দাঁড়াও।
+@SEN2
+1=assertive, future।
+3=assertive, present perfect continuous।
+4=assertive, continuous।
+#38
+the + adjective = ধনীরা, বহুবচন।
+@A_PL COM
+2=the বাদ।
+3=is একবচন।
+4=is একবচন; অর্থও আলাদা।
+#39
+দূরত্বের মোট পরিমাণ একবচন, তবে miles বহুবচন।
+@A_ONE
+1=mile-এ s লাগবে।
+3=moles মানে ছুঁচো; a-ও বাদ।
+4=মোট দূরত্বে are নয়।
+#40
+Oil uncountable একবচন; শুদ্ধ Oil has nearly doubled in price।
+@A_ONE
+1=শুদ্ধ; বড় সহায়।
+2=শুদ্ধ; walk the dog: কুকুর হাঁটানো।
+3=শুদ্ধ; দুই object: me, the salt।
+#41
+Each of the + বহুবচন + একবচন verb।
+@A_ONE
+1=student-এ s লাগবে।
+2=Each-এর পরে একবচন student।
+4=a book হবে।
+#42
+প্রথম পরিচয়ের সম্ভাষণ।
+@SPO
+1=শেষে do বাদ গেছে।
+3=প্রথম do বাদ গেছে।
+4=are ও do একসঙ্গে বসে না।
+#43
+of the two হলে the + comparative।
+@DEG
+1=until নিজেই না-বাচক; do not বসে না।
+2=best-এর আগে the লাগে।
+4=do not ও nothing দুই না-বাচক।
+#44
+await-এর পরে সরাসরি object; await = wait for।
+@NOP
+1=wait-এর পরে for লাগে।
+2=wait to নয়, wait for।
+3=await-এর পরে for বসে না।
+#45
+present + ব্যক্তি + with + জিনিস।
+@WITH
+1=with বাদ গেছে।
+2=for নয়, present a flower to her।
+3=with বাদ গেছে; was presented with।
+#46
+only বসে যাকে সীমিত করে তার ঠিক আগে: শুধু ভাত।
+@TRF
+1=rise বানান ভুল; to the party-ও ভুল।
+2=eating একা মূল verb হয় না।
+3=Only I মানে শুধু আমি; অর্থ আলাদা, did বাড়তি।
+#47
+let-এর পরে object রূপ; ক্রম you and me।
+@PCASE
+1=I subject রূপ।
+3=ক্রম ভুল; you আগে।
+4=us থাকলে you and I বাড়তি।
+#48
+prefer + V-ing + to + V-ing।
+@THAN PARAL
+2=than নয়, to।
+3=dance ও singing মেলে না; than-ও ভুল।
+4=over ও to একসঙ্গে বসে না।
+#49
+does not + V1।
+@A_ONE
+1=He-র সঙ্গে does; no নয় not।
+3=He-র সঙ্গে doesn't।
+4=doesn't-এর পরে know।
+5=does বাদ গেছে।
+#50
+ভেতরের প্রশ্নে subject + verb।
+@SPO CLA
+1=does ও উল্টো ক্রম বসে না।
+3=whee বানান ভুল; does ও lives একসঙ্গে বসে না।
+4=দুই প্রশ্ন মিশে গেছে।
+#51
+too + adjective + to: এত ব্যস্ত যে কথা বলতে পারছি না।
+@TRF
+1=very … to-তে না-বাচক অর্থ হয় না।
+2=very much adjective-এর আগে বসে না।
+3=so হলে that clause।
+#52
+go for a walk = হাঁটতে যাওয়া।
+@COLL
+2=a বাদ গেছে।
+3=a walking হয় না।
+4=for walking হয় না; go walking হয়।
+#53
+No sooner had + subject + V3; উত্তরমালার বাক্যে bell rang অংশটি বাড়তি, মূল রূপ No sooner had the bell rung than।
+@INV
+2=did + V1-ও চলে, তবে উত্তরমালায় had।
+3=No sooner-এর পরে ক্রম উল্টায়নি।
+4=has past-এর সঙ্গে মেলে না।
+#54
+Have + subject + not; অর্থ: আমার কি বই নেই? মানে আছে।
+@TRF
+2=not subject-এর আগে বসে না; সংক্ষেপে Haven't I।
+3=অপশনটি অসম্পূর্ণ।
+4=not-এর জায়গা ভুল; প্রশ্নচিহ্নও নেই।
+#55
+দোয়া; সে যেন কষ্ট না পায়।
+@SEN2
+1=বিবৃতি নয়।
+3=May দিয়ে শুরু হলেও প্রশ্ন নয়।
+4=আদেশ নয়।
+#56
+আদেশ; চুপ করো।
+@SEN2
+2=assertive।
+3=assertive, future।
+4=interrogative।
+#57
+আদেশ; subject You উহ্য।
+@SEN2
+1=assertive; উচিত বোঝায়।
+3=assertive; অভ্যাস।
+4=optative; শুভকামনা।
+#58
+How + adjective দিয়ে বিস্ময়; assertive রূপ The night is very cold।
+@SEN2
+1=সাধারণ বিবৃতি নয়।
+2=প্রশ্ন হলে How cold is the night?
+3=আদেশ নয়।
+#59
+One একবচন; is being + V3।
+@A_ONE V_T
+1=friends subject নয়।
+2=have being হয় না।
+4=were বহুবচন।
+#60
+It is crucial that + subject + V1; be।
+@A_SUB
+1=is subjunctive নয়।
+3=was past।
+4=were কল্পনায়, এখানে নয়।
+#61
+It is high time + subject + V2।
+@T_WISH
+1=subject থাকলে V1 বসে না।
+3=should-এর পরে V3 বসে না।
+4=have gone বসে না।
+#62
+It's time + subject + V2: এখনই ভুল বোঝা উচিত।
+@T_WISH
+2=realize present; V2 লাগে।
+3=would বসে না।
+4=have realized বসে না।
+#63
+wish-এর পরে were: today were Friday।
+@T_WISH
+2=so that ঠিক; উদ্দেশ্য।
+3=could spend ঠিক।
+4=in the suburbs ঠিক।
+#64
+insists that + subject + V1; hang-এর ফাঁসি অর্থে hanged।
+@A_SUB VFR
+2=is subjunctive নয়।
+3=was past।
+4=were কল্পনায়।
+#65
+as if + were: খোঁড়া নয়, তবু সেভাবে হাঁটে।
+@T_WISH LIKE
+2=has lame অর্থহীন।
+3=is বাস্তব বোঝায়।
+4=was কথ্য; ব্যাকরণে were।
+#66
+is হ্যাঁ-বাচক, তাই isn't it।
+@TAG
+1=has মূলে নেই।
+3=does মূলে নেই।
+4=হ্যাঁ-বাচকে tag না-বাচক।
+#67
+the mother এখানে মাতৃস্নেহ, তাই it; rose past, তাই didn't।
+@TAG COM
+2=she নয়; ব্যক্তি মা নয়।
+3=হ্যাঁ-বাচকে tag না-বাচক।
+4=মূল verb rose, was নয়।
+#68
+Nobody না-বাচক, তাই tag হ্যাঁ-বাচক; pronoun they; phoned past।
+@TAG
+2=দুই দিকেই না-বাচক হয়।
+3=do present।
+4=present ও না-বাচক; দুটিই ভুল।
+#69
+am-এর না-বাচক tag aren't I।
+@TAG
+1=amn't মান্য ইংরেজিতে নেই; কিছু উপভাষায় আছে।
+2=হ্যাঁ-বাচকে tag না-বাচক।
+4=I-এর সঙ্গে is বসে না।
+#70
+will-এর না-বাচক won't।
+@TAG
+1=হ্যাঁ-বাচকে tag না-বাচক।
+3=would মূলে নেই।
+4=is মূলে নেই।
+#71
+প্রথম সাহায্যকারী verb could।
+@TAG
+1=can মূলে নেই।
+2=will মূলে নেই।
+4=did মূলে নেই।
+#72
+should-এর না-বাচক shouldn't; All-এর pronoun they।
+@TAG
+1=are মূলে নেই।
+2=মানুষ বোঝালে it নয়।
+3=হ্যাঁ-বাচকে tag না-বাচক।
+#73
+that he was innocent clause বদলে noun his innocence।
+@TRF
+1=innocent adjective; noun innocence লাগে।
+2=declared himself innocent হলে চলত।
+3=said innocent অর্থহীন।
+#74
+অর্থ ঠিক রাখতে Don't I দরকার; উত্তরমালায় শুধু প্রশ্নবোধক রূপ রাখা হয়েছে।
+@TRF
+1=না-বাচক বিবৃতি, প্রশ্ন নয়; অর্থ উল্টো।
+3=Do not I ক্রম ভুল; Do I not বা Don't I।
+4=অর্থ উল্টো হয়।
+#75
+my advice (noun phrase) বদলে what I had advised (clause)।
+@TRF SEN
+2=and আছে, compound।
+3=অর্থ বদলে গেছে।
+4=simple; clause একটি।
+#76
+অন্যকে দিয়ে করানো: have + জিনিস + V3।
+@CAUS
+1=নিজে করব।
+2=কাজটি করতে হবে; আমি নেই।
+3=করে ফেলব; করিয়ে নেওয়া নয়।
+#77
+কদাচিৎ = seldom, rarely; নিজেই না-বাচক।
+@LYADJ TAG
+1=sometimes: মাঝেমধ্যে।
+3=somewhat: কিছুটা; জায়গাও ভুল।
+4=always: সব সময়।
+#78
+call in = পেশাদার কাউকে ডেকে আনা।
+@P_CALL
+1=call to মানে চেঁচিয়ে ডাকা।
+3=call on মানে দেখা করতে যাওয়া।
+4=a বাদ গেছে।
+#79
+know how to + V1।
+@GVI2 SPO
+1=এখন সাঁতার কাটছে না।
+2=how বাদ গেছে।
+4=does not নেই; গঠন ভুল।
+#80
+কপাল খারাপ; out of luck = দুর্ভাগা।
+@I_STATE
+1=কপাল পুড়ছে মানে সর্বনাশ হচ্ছে; চলমান নয়।
+2=শব্দ ধরে অনুবাদ।
+4=শব্দ ধরে অনুবাদ।
+#81
+call in = ডেকে আনা; doctor-এর আগে a।
+@P_CALL
+1=call to মানে চেঁচিয়ে ডাকা।
+2=a বাদ; Call for a doctor হলে অর্থ কাছাকাছি।
+4=a বাদ গেছে।
+#82
+পেশা জানতে; আধুনিক রূপ What does your father do?
+@SPO
+2=এখন কী করছেন।
+3=শেষে do বাদ গেছে।
+4=is ও does একসঙ্গে বসে না।
+#83
+যে কান্না কেউ শোনে না; নিষ্ফল আবেদন।
+@PRV2 I_WORK
+1=অকারণে ব্যস্ত।
+2=ঋণমুক্ত মানেই বিপদমুক্ত।
+4=অপচয় না করলে অভাব হয় না।
+#84
+lees মানে মদের তলানি; ভালো জিনিসেও খুঁত থাকে।
+@PRV2 PROV
+1=যা রটে তার কিছুটা বটে।
+3=বিন্দু বিন্দু জলে সিন্ধু।
+4=যতক্ষণ শ্বাস, ততক্ষণ আশ।
+#85
+as if + V2: আসলে জানে না।
+@LIKE T_WISH
+1=সব জেনে কথা বলে।
+2=as মানে যেহেতু; সত্যিই জানে।
+3=গঠন ভুল।
+#86
+কলম দিয়ে লেখা কেটে দেওয়া।
+@COLL
+1=cross out হলে চলত; cross the line মানে সীমা ছাড়ানো।
+2=cut off মানে বিচ্ছিন্ন করা।
+3=put off মানে স্থগিত করা।
+#87
+bound for = গন্তব্যমুখী।
+@FOR TRAV
+2=bound at হয় না।
+3=leave for হয়, leave to নয়।
+4=goes to হয়, goes in নয়।
+#88
+If + present, will + V1।
+@COND
+1=go অভ্যাস বা সত্যে; ভবিষ্যতে will go।
+2=came-এর সঙ্গে would।
+3=come-এর সঙ্গে will।
+#89
+resemble-এর পরে preposition বসে না।
+@NOP
+1=to বাড়তি।
+2=at বাড়তি।
+4=for বাড়তি।
+#90
+bear fruit = ফল ধরা; bear-এর V3 borne; not yet: এখনো না।
+@VFR T_CH
+1=ফল নেই; ধরেনি ভাব নেই, on the tree হয়।
+3=born নয়, borne।
+4=অর্থ কাছাকাছি, তবে মান্য অনুবাদ নয়।
+#91
+drizzle: গুঁড়ি গুঁড়ি বৃষ্টি; has been + V-ing + since।
+@T_CH SIN
+2=since-এর সঙ্গে is drizzling বসে না।
+3=raining সাধারণ বৃষ্টি; from-ও ভুল।
+4=from নয়, since; drizzle-ও নেই।
+#92
+will ও way দুটির আগেই a; ব্যঞ্জনধ্বনি।
+@PRV2 AN
+1=there is to way অর্থহীন।
+2=a বাদ; to way ভুল।
+4=will ও way-র আগে an বসে না।
+#93
+একজনেরটা কেড়ে আরেকজনকে দেওয়া।
+@PRV2
+1=বজ্র আঁটুনি ফস্কা গেরো।
+2=অতি ভক্তি চোরের লক্ষণ।
+4=শব্দ ধরে অনুবাদ।
+#94
+Neither নিজেই না-বাচক; did past।
+@BET A_ONE
+1=Neither ও not দুই না-বাচক।
+2=Neither ও not দুই না-বাচক।
+4=do present; ঘটনা অতীত।
+#95
+the + common noun = গুণ; rise-এর past rose।
+@COM VFR
+2=rise-এ tense ভুল।
+3=has risen হয়; rosen নেই।
+4=raise মানে তোলা, object লাগে।
+#96
+guise: ছদ্মবেশ; in the guise of।
+@COLL
+1=colour: রং।
+3=form: আকার; বেশ বোঝায় না।
+4=in view of মানে বিবেচনায়।
+#97
+All একবচন, তাই is ও ends; Shakespeare-এর নাটকের নাম।
+@PRV2 A_ONE
+1=is বাদ; end-এ s নেই।
+2=গঠন ভুল।
+3=ends বদলে are well; অর্থ বদলায়।
+#98
+drizzling ও since; has been + V-ing।
+@T_CH SIN
+1=from ও is দুটিই ভুল।
+2=from ভুল; drizzle নেই।
+4=since-এর সঙ্গে is বসে না।
+#99
+sick of = বিরক্ত, আর সহ্য হয় না।
+@OF
+1=He made me sick।
+3=I know he is sick।
+4=I am sick because of him।
+#100
+know how to + V1।
+@GVI2 SPO
+1=how বাদ গেছে।
+2=know writing মানে লেখা বিষয়টি জানা; পারা নয়।
+3=জানার জন্য লিখছি।
+#101
+সভার আলোচনার তালিকা; একবচন agendum।
+@P_LG
+1=বিষয়।
+3=বিষয় বা কর্তা।
+4=আলোচক।
+#102
+am used to + V-ing: অভ্যস্ত; At present এখনকার কথা।
+@T_VB GVI2
+1=used to live মানে আগে থাকতাম।
+2=to-এর পরে living।
+4=use to living ভুল গঠন।
+#103
+bird-এর গুণ বলে; উড়ন্ত।
+@GVI
+1=noun-এর কাজ করলে: Flying is fun।
+3=হলে the flying of birds।
+4=verb এখানে Look।
+#104
+শোয়া অর্থে lie-lay-lain; was tired past, তাই lay।
+@T_VB
+2=lain V3; had লাগে।
+3=laid মানে রেখেছিল।
+4=lied মানে মিথ্যা বলেছিল।
+#105
+ফাঁসি অর্থে hang-hanged-hanged।
+@VFR
+1=এমন শব্দ নেই।
+2=hung জিনিস ঝোলানোয়।
+3=was hanging মানে ঝুলছিল।
+#106
+The glass broke (object নেই), He broke the glass (object আছে)।
+@VTI
+1=শুধু intransitive (cognate object ছাড়া)।
+2=শুধু intransitive।
+4=শুধু intransitive; arrive at।
+#107
+object নেই; অর্থ একাই পূর্ণ।
+@VTI
+2=be, do, have বা modal।
+3=object থাকত।
+4=অন্যকে হাসানো বোঝাত: makes him laugh।
+#108
+মধু; noun। উত্তরমালায় এটি; অভিধানে মিষ্টি করা অর্থে বিরল verb আছে।
+@POS2
+1=verb: হারানো।
+2=verb: ওঠা।
+4=verb: প্লাবিত করা; noun: বন্যা।
+#109
+since 1998 থেকে এখনো, তাই has been + V-ing।
+@T_CH
+1=since-এর সঙ্গে present indefinite বসে না।
+3=taught শেষ হওয়া কাজ।
+4=had taught; পরে has presented মেলে না।
+#110
+পরের অংশে disagreed past, তাই interpreted।
+@T_2 PARAL
+2=has interpreted disagreed-এর সঙ্গে মেলে না।
+3=is interpreting এখন চলছে।
+4=interprets present।
+#111
+ধ্বংস করা; noun annihilation।
+@POS
+2=noun: প্রকাশনা।
+3=adjective: শিশুসুলভ।
+4=noun: স্থগিতকরণ।
+#112
+object নেই; দরজা নিজে খুলেছে।
+@VTI
+1=object থাকলে: He opened the door।
+3=অবস্থা বোঝায় না; be, seem।
+4=সঠিক উত্তর অপশনে আছে।
+#113
+hanged for + অপরাধ; ফাঁসি অর্থে hanged।
+@VFR FOR
+2=hung জিনিস ঝোলানোয়।
+3=was-এর পরে V3 লাগে।
+4=for বাদ গেছে।
+#114
+তিক্ত করা; em + bitter।
+@TWF PRE
+1=এমন শব্দ নেই।
+3=noun: তিক্ততা।
+4=এমন শব্দ নেই।
+#115
+While + V-ing: হাঁটার সময়; subject একই (I)।
+@GVI T_2
+1=while-এর পরে subject ছাড়া V1 বসে না।
+2=While I walked হতে পারত।
+4=walks I-এর সঙ্গে মেলে না।
+#116
+telecast-এর তিন রূপ একই; টিভিতে সম্প্রচার।
+@VFR
+2=published: বই বা পত্রিকা প্রকাশ।
+3=ed বসে না।
+4=broadcast-এও ed বসে না।
+#117
+sink-sank-sunk: ডোবা।
+@VFR
+1=V1।
+2=V2।
+4=ভুল রূপ।
+#118
+নিখুঁত, দাগহীন; শুধু adjective।
+@POS2
+1=verb: শব্দে প্রকাশ করা।
+2=verb: পানি দেওয়া।
+3=verb: লেখা।
+#119
+used to + V1: আগের অভ্যাস, এখন নেই।
+@T_VB
+2=fell a victim to মানে শিকার হওয়া।
+3=ceased to মানে বন্ধ করা।
+4=belonged to মানে মালিকানা।
+#120
+prohibit + ব্যক্তি + from + V-ing।
+@GVI2 FROM
+1=to do বসে forbid-এর সঙ্গে।
+2=V1 বসে না।
+3=in বসে না।
+#121
+lie (শোয়া)-র V-ing lying; was lying: শুয়ে ছিল।
+@T_VB
+1=was lain হয় না।
+3=lied মানে মিথ্যা বলেছিল।
+4=laid মানে রাখা হয়েছিল।
+#122
+খুনিকে ফাঁসি দেওয়া হয়েছে; passive ও hanged।
+@VFR V_T
+1=active; খুনি কাউকে ফাঁসি দিয়েছে।
+3=hung জিনিস ঝোলানোয়।
+4=hung ভুল।
+#123
+forbid + ব্যক্তি + to + V1; forbid নিজেই না-বাচক।
+@GVI2
+1=forbade ও not দুই না-বাচক।
+3=to বাদ গেছে।
+4=for copying বসে punish-এর সঙ্গে।
+#124
+to-এর পরে V1; স্বাস্থ্য ভালো করতে।
+@POS2
+1=adjective: সুস্থ।
+2=adverb: ভালোভাবে।
+3=noun: গুরুজন।
+#125
+object নেই।
+@VTI
+1=object থাকত: He opened the door।
+2=অবস্থা বোঝায় না।
+4=সঠিক উত্তর অপশনে আছে।
+#126
+object নেই; in separate rooms জায়গা।
+@VTI
+1=object নেই।
+3=অন্যকে ঘুম পাড়ানো নয়।
+4=অবস্থা জোড়ে না; be, seem।
+#127
+run to … and back: দৌড়ে গিয়ে ফেরা।
+@P_GET
+2=run away: পালানো।
+3=get away: পালানো।
+4=gate through হয় না; get through: পার হওয়া।
+#128
+tear-tore-torn: ছেঁড়া।
+@VFR
+1=ভুল রূপ।
+3=ভুল রূপ।
+4=present participle।
+#129
+choose-chose-chosen: বাছাই করা।
+@VFR
+2=V2।
+3=noun: পছন্দ।
+4=ভুল বানান।
+#130
+forbid + ব্যক্তি + to + V1।
+@GVI2
+1=for going বসে না।
+2=মান্য রূপ to go; forbade his going-ও চলে।
+4=দুই না-বাচক; অর্থ উল্টো হয়।
+#131
+have no choice but + to + V1: ছাড়া উপায় ছিল না।
+@GVI2
+1=cannot but-এর পরে V1; এখানে to।
+3=V-ing বসে না।
+4=V2 বসে না।
+#132
+wear-wore-worn: পরা, ক্ষয় হওয়া।
+@VFR
+1=ভুল রূপ।
+2=ভুল বানান।
+4=ভুল বানান।
+#133
+beat-beat-beaten: পেটানো, হারানো।
+@VFR
+1=bite-এর V2: কামড়াল।
+2=V3।
+3=bet: বাজি ধরা; আলাদা verb।
+#134
+শোয়া অর্থে lie-lay-lain; yesterday past।
+@T_VB
+1=present।
+2=lied মানে মিথ্যা বলেছিল।
+4=ভুল বানান; laid।
+#135
+ডিম পাড়া lay-laid-laid; have-এর পরে V3।
+@T_VB
+1=lie (শোয়া)-র V3।
+2=lay-এর V1।
+4=মিথ্যা বলা-র রূপ।
+#136
+lie-lay-lain; yesterday past।
+@T_VB
+1=present।
+2=মিথ্যা বলেছিল।
+4=ভুল বানান; laid।
+#137
+write-wrote-written; t দুটি।
+@VFR
+2=V2।
+3=ভুল রূপ।
+4=ভুল বানান।
+5=present participle।
+#138
+bear-bore-borne: বহন বা সহ্য করা; জন্ম অর্থে born।
+@VFR T_VB
+1=V2।
+2=V1।
+4=দাড়ি; আলাদা শব্দ।
+#139
+It is high time + subject + V2।
+@T_WISH
+1=changing একা বসে না।
+2=has changing ভুল গঠন।
+4=has been changing বসে না।
+#140
+I wish + were: আজ রবিবার নয়।
+@T_WISH
+1=is বাস্তব।
+2=was কথ্য; ব্যাকরণে were।
+4=wish-এর পরে will be বসে না।
+#141
+recommended that + subject + V1, একবচনেও s নেই।
+@A_SUB
+2=has applied subjunctive নয়।
+3=applied past।
+4=will বসে না।
+#142
+recommended that + subject + not + be + V3।
+@A_SUB V_T
+1=are subjunctive নয়।
+3=were subjunctive নয়; কল্পনায় বসে।
+4=being বসে না।
+#143
+would rather + অন্য subject + had + V3: অতীতের কথা (yesterday)।
+@T_WISH
+1=did not present এখন বা ভবিষ্যতের ইচ্ছা।
+3=would বসে না।
+4=have বসে না।
+#144
+Education-এর গুণ বলে, adjective-এর কাজ; শুদ্ধ বানান enlightening।
+@GVI
+1=noun-এর কাজ করলে gerund।
+3=to নেই।
+4=finite verb is।
+#145
+like-এর object, নিজের object novels।
+@GVI
+1=noun-এর গুণ বলে না।
+3=to read হলে infinitive।
+4=verb like।
+#146
+বাক্যের subject, নিজের object books।
+@GVI
+1=verb is।
+2=noun-এর কাজ করে, তবে object থাকায় gerund।
+4=noun-এর গুণ বলে না।
+#147
+preposition in-এর পরে V-ing।
+@GVI
+1=to নেই।
+3=noun-এর গুণ বলে না।
+4=am/is/are নেই; verb is।
+#148
+চলন্ত ট্রেন; train-এর গুণ বলে।
+@GVI
+1=উদ্দেশ্য বা noun-এর কাজ নয়।
+2=to নেই।
+3=হলে the moving of।
+#149
+পড়ন্ত তারা; star-এর গুণ বলে; John Donne-এর কবিতার প্রথম লাইন থেকে।
+@GVI POS
+1=verb-কে বিশেষিত করে না।
+2=object নেয় না।
+4=noun star।
+#150
+পুষ্টিকর; food-এর আগে adjective।
+@TWF
+1=nutrient noun: পুষ্টি উপাদান।
+2=nutritive অর্থ কাছাকাছি, কম চলে।
+4=nutritional: পুষ্টিসংক্রান্ত; nutritional value।
+#151
+সৌন্দর্য; verb beautify।
+@NFORM
+2=adjective, কাব্যিক।
+3=adjective।
+4=adverb।
+#152
+উত্তেজনাকর; an exciting match।
+@TWF
+1=verb।
+3=noun।
+4=adverb।
+#153
+নিশ্চিত করা; en + sure; আরও assure, insure।
+@TWF PRE
+1=adverb: নিশ্চয়ই।
+2=noun: জামিন।
+4=noun: নিশ্চয়তা।
+#154
+অপচয়; waste নিজেও noun ও verb।
+@TWF
+1=participle বা gerund।
+2=adjective: অপচয়ী।
+4=adjective: অপচয়হীন।
+#155
+উৎসাহ দেওয়া; en + courage।
+@TWF PRE
+2=adjective: সাহসী।
+3=এমন শব্দ নেই।
+4=noun: সাহস।
+#156
+পরিচিত করানো; familiarize with।
+@TWF
+2=adjective: পরিচিত।
+3=noun: পরিচিতি।
+4=সঠিক উত্তর অপশনে আছে।
+#157
+সাহসী; -ous adjective-এর চিহ্ন।
+@TWF
+1=এমন শব্দ নেই।
+2=এমন শব্দ নেই।
+4=noun রূপ courageousness, বিরল।
+#158
+a-র পরে noun nation-এর আগে positive adjective।
+@DEG POS
+1=braver-এর সঙ্গে than লাগে।
+3=noun: সাহস।
+4=bravest-এর আগে the লাগে।
+#159
+ভাইয়ের মতো; -ly থাকলেও adjective: brotherly love।
+@LYADJ TWF
+2=noun: ভ্রাতৃত্ব।
+3=noun, বহুবচন।
+4=noun: শ্যালক, দুলাভাই, দেবর।
+#160
+বেঁচে থাকা; survivor: যে বেঁচে যায়।
+@TWF
+1=জরিপ; আলাদা শব্দ।
+2=noun: বেঁচে যাওয়া ব্যক্তি।
+3=সেবা করা; আলাদা শব্দ।
+#161
+সংক্ষিপ্ত; noun brevity।
+@NFORM
+1=সাহসী; আলাদা শব্দ।
+2=সাহস; brave-এর noun।
+4=adverb: সংক্ষেপে।
+#162
+উত্তরমালায় মানসম্মত অর্থে; ভালো ইংরেজি quality products, কারণ qualitative মানে গুণগত (গবেষণায়)।
+@TWF
+1=quantity: পরিমাণ।
+2=এমন শব্দ নেই।
+3=qualified: যোগ্য (ব্যক্তি)।
+#163
+এমন শব্দ নেই; vary-র noun variety, variation।
+@TWF
+1=শুদ্ধ: বিভিন্ন।
+3=শুদ্ধ: পরিবর্তনশীল।
+4=শুদ্ধ: নানা রকম।
+#164
+হাসি; Laughter is the best medicine।
+@TWF
+1=participle বা gerund।
+2=adjective: হাস্যকর।
+4=adverb।
+#165
+তথ্যবহুল; article-এর আগে adjective।
+@TWF
+1=noun: তথ্য।
+2=informed: অবহিত, ব্যক্তির ক্ষেত্রে।
+4=সঠিক উত্তর অপশনে আছে।
+#166
+বিনয় ও অহংকার বিপরীত; বাকি তিনটি একই ভাবের।
+@ANA
+1=distance ও far সম্পর্কিত: দূরত্ব ও দূর।
+2=দুটিই গোলমাল করা অর্থের; সমার্থক।
+4=দুটিই আলোকিত করা; সমার্থক।
+#167
+পুরো রচনার মূল বক্তব্য; সাধারণত ভূমিকার শেষে।
+@WRI
+1=এমন নাম প্রচলিত নয়।
+2=শিরোনাম; বাক্য নয়।
+3=একটি অনুচ্ছেদের মূল ভাব।
+#168
+আনুষ্ঠানিক; ব্রিটিশ রূপ Yours sincerely।
+@LETT
+2=আধা আনুষ্ঠানিক; ইমেইলে।
+3=ব্যক্তিগত চিঠিতে।
+4=পুরোনো আনুষ্ঠানিক রূপ; উত্তরমালায় Sincerely।
+#169
+অনুচ্ছেদের মূল ভাব; সাধারণত প্রথম বাক্য।
+@WRI
+2=পুরো রচনার মূল বক্তব্য।
+3=শিরোনাম।
+4=শেষ বাক্যের নাম concluding sentence।

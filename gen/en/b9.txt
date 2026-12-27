@@ -1,0 +1,140 @@
+%%COND
+Conditional বাক্য:
+• 1st (হতে পারে): If + present, will/can/may + V1: If you come, I will go
+• 2nd (এখনকার কল্পনা): If + V2 বা were, would + V1: If I were you, I would handle it
+• 3rd (অতীতে হয়নি): If + had + V3, would have + V3; If বাদ দিলে: Had I been rich, I would have helped her
+• Zero (চিরন্তন সত্য): If + present, present: If you heat ice, it melts; unless মানে যদি না
+%%CLA
+Clause চেনার উপায়:
+• Principal clause: একা পুরো অর্থ দেয়; Subordinate clause: একা অর্থ দেয় না
+• Noun clause: what, why, that, where দিয়ে; verb-এর subject বা object: Tell me why you did this
+• Adjective বা relative clause: who, which, that দিয়ে; ঠিক আগের noun-এর কথা বলে: the pen which I wanted
+• Adverbial clause: when, till, since, because, if, though দিয়ে; সময়, কারণ, শর্ত বলে
+%%SEN
+গঠন অনুযায়ী বাক্য:
+• Simple: একটি finite verb: The weather being hot, we cannot go out
+• Complex: একটি principal ও এক বা বেশি subordinate clause; if, when, lest, because, who, that
+• Compound: দুই স্বাধীন clause; and, but, or, so, yet দিয়ে জোড়া: Do or die
+• Compound-complex: দুই স্বাধীন ও অন্তত এক subordinate clause
+%%SEN2
+অর্থ অনুযায়ী বাক্য:
+• Assertive: বিবৃতি; Interrogative: প্রশ্ন; Exclamatory: আবেগ: What a beautiful flower! How cold the night is!
+• Imperative: আদেশ, উপদেশ, অনুরোধ, subject you উহ্য: Speak the truth, Shut up
+• Optative: ইচ্ছা ও দোয়া: May Allah help you, Long live Bangladesh
+%%CONJ
+Conjunction ও জোড়া শব্দ:
+• Coordinating (FANBOYS): for, and, nor, but, or, yet, so; Subordinating: because, since, as, if, though, before, lest, so that, as if
+• জোড়া: either … or, neither … nor, not only … but also, both … and, no sooner … than, hardly বা scarcely … when, would rather … than
+• lest + subject + should: lest you should miss the bus; lest নিজেই না-বাচক, not বসে না
+• উদ্দেশ্য: so as to + V1, so as not to + V1, so that + clause
+%%INV
+উল্টো ক্রম (inversion):
+• No sooner had + subject + V3 + than + V2; Hardly বা Scarcely had + subject + V3 + when + V2
+• No sooner did + subject + V1 + than-ও চলে; বাক্যের শুরুতে Never, Seldom, Hardly থাকলে সাহায্যকারী verb আগে: Never have I seen
+%%TAG
+Tag question-এর নিয়ম:
+• হ্যাঁ-বাচক বাক্যে না-বাচক tag, না-বাচকে হ্যাঁ-বাচক; tag-এ pronoun ও n't: He likes, doesn't he?
+• I am: aren't I?; Let us: shall we?; আদেশ: will you?; everybody, nobody, all: they; nothing, everything: it
+• nobody, few, little, hardly, seldom নিজেই না-বাচক: Nobody phoned, did they?
+• মাতৃস্নেহ অর্থে the mother হলে it: The mother rose in her, didn't it?
+%%MOD
+Modal verb:
+• can, could, may, might, shall, should, will, would, must; এরপর V1 বসে, to বসে না; ব্যতিক্রম ought to, used to, have to
+• can: সামর্থ্য; may: সম্ভাবনা ও অনুমতি; must: বাধ্যবাধকতা ও নিশ্চিত অনুমান; should, ought to: উচিত
+• অতীতের কথা: must have + V3 (নিশ্চয়ই করেছি), should have + V3 (উচিত ছিল, করেনি), could have + V3 (পারত, করেনি)
+%%CAUS
+Causative verb (অন্যকে দিয়ে করানো):
+• make, have, let + ব্যক্তি + V1: made the staff work, had him go; get + ব্যক্তি + to + V1: got the assistant to answer
+• have বা get + জিনিস + V3: I got my hair cut, I must have the work done
+• help + ব্যক্তি + V1 বা to + V1; passive-এ made-এর পরে to: was made to work
+%%QUA
+পরিমাণ ও সংখ্যা:
+• Countable বহুবচন: many, few, a few, fewer, several, a number of; Uncountable: much, little, a little, less, a great deal of
+• দুটিতেই: some, any, a lot of, plenty of, enough, more, most, no; any বসে প্রশ্ন ও না-বাচকে
+• each ও every + একবচন noun; each of the + বহুবচন; every of হয় না
+%%GVI
+Gerund, participle ও infinitive:
+• Gerund (V-ing = noun): subject, object বা preposition-এর পরে: Running is good, by working
+• Present participle (V-ing = adjective বা চলমান কাজ): a flying bird, He is running; verbal noun: the + V-ing + of: the reading of books
+• Infinitive: to + V1; bare infinitive: to ছাড়া V1; Past participle: V3: a broken pen
+%%GVI2
+Verb-এর পরে কী বসে:
+• V-ing: enjoy, mind, avoid, finish, suggest, stop, cannot help, it is no good, it is no use, look forward to, be used to, with a view to
+• to + V1: want, decide, hope, agree, refuse, advise + ব্যক্তি, forbid + ব্যক্তি, know how, have no choice but
+• see, hear, watch + object + V1 (পুরো কাজ) বা V-ing (চলতি কাজ); prohibit, prevent + ব্যক্তি + from + V-ing
+%%PCASE
+Pronoun-এর রূপ:
+• Subject: I, he, she, we, they; Object: me, him, her, us, them; let, between ও preposition-এর পরে object রূপ
+• ক্রম: ভালো কথায় 2nd, 3rd, 1st: you, he and I; দোষ স্বীকারে 1st আগে
+• One-এর possessive one's: One should do one's duty; baby ও ছোট প্রাণীর its; it's মানে it is
+• who: subject, whom: object, whose: মালিকানা; whoever answers: clause-এর subject বলে whoever
+%%PKIND
+আরও pronoun:
+• Reflexive: object একই ব্যক্তি: I hurt myself; Emphatic: জোর দেয়, বাদ দিলেও চলে: I myself went
+• Reciprocal: each other, one another; Distributive: each, either, neither; Indefinite: anyone, someone, all, none
+• Possessive pronoun: mine, ours, yours, hers, theirs; বহুবচন reflexive: ourselves, yourselves, themselves
+%%PARAL
+Parallelism (সমান গঠন):
+• and, or, than দিয়ে জোড়া অংশের গঠন এক হয়: fond of reading, learning and knowing; to submit, to check and to follow
+• এক বাক্যে subject একই থাকলে tense-ও মেলে: was designed carefully and yielded
+%%VTI
+Transitive ও intransitive:
+• Transitive: object লাগে: He opened the door; Intransitive: object নেই: The door opened, Mother laughs
+• দুটিই হয়: open, break, ring, stop, grow, run; শুধু intransitive: sleep, die, arrive, laugh, happen, lie
+• Linking বা copulative: subject-এর অবস্থা বলে: be, seem, become, look; Causative: feed, make, show
+%%VFR
+অনিয়মিত verb-এর তিন রূপ:
+• sink-sank-sunk, tear-tore-torn, wear-wore-worn, choose-chose-chosen, write-wrote-written, beat-beat-beaten, bite-bit-bitten, bear-bore-borne
+• hang-hung-hung (ঝোলানো), hang-hanged-hanged (ফাঁসি); lie-lay-lain (শোয়া), lay-laid-laid (রাখা, ডিম পাড়া)
+• তিন রূপ একই: cut, put, hurt, shut, let, cost, bet, broadcast, telecast
+%%TRF
+বাক্য রূপান্তর:
+• only (জিনিস): nothing but; only (ব্যক্তি): none but; As soon as: No sooner had … than; must: cannot but, cannot help + V-ing
+• too … to: so … that … not; হ্যাঁ থেকে প্রশ্ন: অর্থ রাখতে না-বাচক প্রশ্ন: Have I not a book?
+• Complex থেকে simple: clause বদলে noun: that he was innocent থেকে his innocence; If you move থেকে In case of your moving
+%%LETT
+চিঠির অংশ:
+• Salutation: Dear Sir/Madam, Dear Rahim; Closing: আনুষ্ঠানিক: Yours sincerely (নাম জানা), Yours faithfully (নাম অজানা)
+• বন্ধু ও আত্মীয়: Yours affectionately, Yours ever, With love; Yours-এর Y বড় হাতের, apostrophe নেই
+• আরও অংশ: heading (ঠিকানা ও তারিখ), body, signature, superscription (খামের ঠিকানা), PS
+%%WRI
+অনুচ্ছেদ ও রচনা:
+• Paragraph: একটি ভাব; topic sentence (মূল ভাব), supporting sentences, concluding sentence; transition বা linker: However, Moreover
+• Essay: introduction, body, conclusion; পুরো রচনার মূল বক্তব্য thesis statement
+• News report: headline, lead (প্রথম অংশে 5W: who, what, when, where, why ও how), body
+%%FIGU
+Figures of speech:
+• Simile: like বা as দিয়ে তুলনা; Metaphor: ভিন্ন দুই জিনিস সরাসরি এক বলা: Life is a dream; Personification: জড়ে মানুষের গুণ
+• Euphemism: কটু কথা নরম করে: passed away; Dysphemism: উল্টো, নরম কথা কটু করে; Oxymoron: পাশাপাশি বিপরীত শব্দ
+• Apostrophe: অনুপস্থিত বা জড়কে ডাকা; Anaphora: একই শব্দ দিয়ে পর পর শুরু; Malapropism: কাছাকাছি শব্দের হাস্যকর ভুল
+%%ABB
+লাতিন সংক্ষেপ:
+• N.B.: nota bene (ভালো করে লক্ষ করো); e.g.: exempli gratia (যেমন); i.e.: id est (অর্থাৎ); etc.: et cetera (ইত্যাদি)
+• viz.: videlicet (যথা); et al.: et alia (ও অন্যরা); a.m.: ante meridiem; p.m.: post meridiem; PS: postscript
+%%LAWM
+আইনের লাতিন নীতি:
+• Ut res magis valeat quam pereat: দলিল বাতিল না করে কার্যকর রাখার ব্যাখ্যা; Audi alteram partem: অন্য পক্ষের কথা শোনো
+• Nemo judex in causa sua: নিজের মামলায় নিজে বিচারক নয়; Actus non facit reum nisi mens sit rea: দোষী মন ছাড়া অপরাধ নয়
+• Ignorantia juris non excusat: আইন না জানা অজুহাত নয়; Dura lex sed lex: আইন কঠোর হলেও আইন
+%%TWF
+Word formation:
+• courage: encourage (verb), courageous (adj); family: familiarize, familiar; sure: ensure, surety; bitter: embitter, bitterness
+• survive: survival, survivor; excite: exciting (উত্তেজনাকর), excited (উত্তেজিত), excitement; waste: wastage, wasteful; vary: various, variable, varied
+• laugh: laughter, laughable; nutrition: nutritious, nutrient; inform: informative, information; brother: brotherly, brotherhood
+%%SPO
+চালু ইংরেজি বাক্য:
+• How do you do? প্রথম পরিচয়ে, উত্তরও How do you do?; পেশা জানতে What is your father? বা What does your father do?
+• অবস্থান জানা: Do you know where he lives? (ভেতরের প্রশ্নে subject আগে); একমত: So do I, না-বাচকে Neither do I, Me neither
+%%PRV2
+আরও প্রবাদের অনুবাদ:
+• অরণ্যে রোদন: crying in the wilderness; চাঁদেরও কলঙ্ক আছে: There are lees to every wine; গরু মেরে জুতা দান: To rob Peter to pay Paul
+• সব ভালো যার শেষ ভালো তার: All's well that ends well; ইচ্ছা থাকলে উপায় হয়: Where there is a will, there is a way
+• অতি ভক্তি চোরের লক্ষণ: Too much courtesy, too much craft; বজ্র আঁটুনি ফস্কা গেরো: Penny wise, pound foolish
+%%EDU
+শিক্ষা ও যোগাযোগ:
+• শিক্ষাদান পদ্ধতি: lecture, group discussion, demonstration, project, role play; শিক্ষা উপকরণ: multimedia, chart, map
+• যোগাযোগের উপাদান: sender, message, channel, receiver, feedback, noise
+%%CAES
+Julius Caesar (খ্রিস্টপূর্ব ১০০–৪৪):
+• রোমান সেনাপতি ও একনায়ক; নিহত ১৫ মার্চ খ্রিস্টপূর্ব ৪৪ (Ides of March), হত্যাকারী Brutus ও Cassius
+• উক্তি Veni, vidi, vici (এলাম, দেখলাম, জয় করলাম); জুলাই মাস তাঁর নামে; Shakespeare-এর নাটক, ১৫৯৯; পরের সম্রাট Augustus
