@@ -25,7 +25,7 @@ for f in sorted(glob.glob(H+'/n*.txt')):
         e='✅ '+(body[0] if body[0].startswith(op[c]+' (') else op[c]+': '+body[0])+'\n'
         for l in body[1:]:e+=('\n' if not l.startswith('•') and not e.endswith('\n\n') and (e.count('\n')==1 or l[0] in '⚡📝⚠📌' ) else '')+l+'\n'
         e=e.rstrip('\n')
-        if x:e+='\n\n'+'\n'.join(f'❌ {op[z]}: {re.sub("^"+re.escape(op[z])+":? ","",x[z])}' for z in sorted(x))
+        if x:e+='\n\n'+'\n'.join(f'❌ {op[z]}: {re.sub("^"+re.escape(op[z])+"(?:: | (?!(?:ও|এর|এ|দিয়ে|থেকে) ))","",x[z])}' for z in sorted(x))
         pk.append([q,op,c,e,'',SJ[a],tp]);st[a]+=1
         if un or a=='ED':continue
         m=mp(SJ[a],tp)
