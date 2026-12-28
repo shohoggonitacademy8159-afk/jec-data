@@ -21,11 +21,12 @@ def make(q,idea,S,P,X,b):
         n+=1;out.append(f'• ধাপ {bn(n)}: {x}')
     if X:out+=['','⚠️ যেখানে ভুল হয়:']+[f'❌ {lab(q[1][i])}: {X[i]}' for i in sorted(X)]
     return '\n'.join(out+['','📌 মনে রাখুন:']+[x if x[0]=='•' else x for x in b])
-T={};miss=[];used=collections.Counter()
+ALLA={};ALLQ={};T={};miss=[];used=collections.Counter()
 for a in K:
     A={}
     for b in re.split(r'^#(?=\d+$)',open(f'{G}a{a}.txt',encoding='utf8').read(),flags=re.M)[1:]:
         L=[x.strip() for x in b.strip().split('\n') if x.strip()];S=[];P=[];X={};bk=None
+        if len(L)==2 and re.fullmatch(r'=\d+/\d+',L[1]):A[int(L[0])]=L[1];continue
         for l in L[2:]:
             c=l[0]
             if c=='>':S.append(l[1:].strip())
@@ -36,8 +37,21 @@ for a in K:
             else:raise SystemExit(('লাইন',a,L[0],l))
         assert S and P and bk in BL,(a,L[0],bk);assert int(L[0]) not in A,L[0]
         A[int(L[0])]=(L[1],S,P,X,bk)
-    for l in open(f'{G}list{a}.txt',encoding='utf8'):
-        n,c,q=json.loads(l);v=A.get(n) or fam.solve(q)
+    LQ=[json.loads(l) for l in open(f'{G}list{a}.txt',encoding='utf8')]
+    for n,c,q in LQ:
+        ALLQ[a,str(n)]=q
+        if isinstance(A.get(n),tuple):ALLA[a,str(n)]=A[n]
+        elif n not in A:
+            z=fam.solve(q)
+            if z:ALLA[a,str(n)]=z
+    for n,c,q in LQ:
+        v=A.get(n) or fam.solve(q)
+        if isinstance(v,str):
+            r=tuple(v[1:].split('/'));o=ALLA[r];oq=ALLQ[r];X={}
+            for i,t in o[3].items():
+                for j,z in enumerate(q[1]):
+                    if n1(z)==n1(oq[1][i]) and j!=q[2]:X[j]=t
+            v=(o[0],o[1],o[2],X,o[4])
         if not v:miss.append((a,n,q[0][:60]));continue
         assert q[2] not in v[3] and all(i<len(q[1]) for i in v[3]),(a,n)
         used['fam' if n not in A else 'hand']+=1;T[key(q)]=make(q,*v[:4],BL[v[4]])
