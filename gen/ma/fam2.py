@@ -172,6 +172,19 @@ def E2(q,a,sg,c,n):
 def E3(q,a,m,n):
     i,j=pw(a,m),pw(a,n);ck(q,i-j)
     return 'ভাগে সূচক বিয়োগ হয়।',[f'{f(i)} − {f(j)} = {f(i-j)} ({f(m)} = {f(a)}{str(i).translate(SP)}, {f(n)} = {f(a)}{str(j).translate(SP)})'],[f'{f(m)} = {f(a)}{str(i).translate(SP)} এবং {f(n)} = {f(a)}{str(j).translate(SP)}',f'{f(a)}ˣ = {f(a)}{str(i).translate(SP)} ÷ {f(a)}{str(j).translate(SP)} = {f(a)}{str(i-j).translate(SP)}',f'তাই x = {f(i-j)}'],bad(q,[(Fr(i+j),'সূচক যোগ করলে আসে; সেটি গুণের নিয়ম'),(Fr(i),f'এটি {f(m)} এর সূচক'),(Fr(j),f'এটি {f(n)} এর সূচক')]),'EXP'
+def QS(q):
+    m=re.fullmatch(rf'x² ([+−]) {N}?x ([+−]) {N} = 0 সমীকরণের মূলদ্বয়ের যোগফল কত\?',q[0].strip())
+    if not m:return None
+    b=(num(m[2]) if m[2] else Fr(1))*(1 if m[1]=='+' else -1);c=num(m[4])*(1 if m[3]=='+' else -1)
+    d=isqrt(int(b*b-4*c));assert d*d==b*b-4*c;r1,r2=(-b+d)/2,(-b-d)/2
+    sv=lambda o:num(o.replace('−',''))*(-1 if '−' in o else 1);assert sv(q[1][q[2]])==-b
+    X={}
+    for i,o in enumerate(q[1]):
+        if i==q[2]:continue
+        if sv(o)==b:X[i]='b এর চিহ্ন বদলানো হয়নি; যোগফল −b/a'
+        elif sv(o)==c:X[i]='এটি মূল দুটির গুণফল'
+    pr=lambda r:'(x '+('− ' if r>0 else '+ ')+f(abs(r))+')'
+    return 'মাঝের সহগের চিহ্ন বদলালেই যোগফল।',[f'x এর সহগ {f(b)}, চিহ্ন বদলে {f(-b)}'],[f'a = ১, b = {f(b)}; যোগফল = −b/a = {f(-b)}',f'উৎপাদকে ভেঙে: {pr(r1)}{pr(r2)} = ০, মূল {f(r1)} ও {f(r2)}',f'যাচাই: {f(r1)} + ({f(r2)}) = {f(-b)}' if r2<0 else f'যাচাই: {f(r1)} + {f(r2)} = {f(-b)}'],X,'QUAD'
 Z=r'\s*'
 T+=[(rf'x : y = {N} : {N} এবং y : z = {N} : {N} হলে x : y : z = \?',R1),(rf'দুটি সংখ্যার অনুপাত {N} : {N} এবং তাদের যোগফল {N}। প্রত্যেকের সঙ্গে {N} যোগ করলে নতুন অনুপাত কত হবে\?',R2),(rf'{N} টাকা দুইজনের মধ্যে {N} : {N} অনুপাতে ভাগ করলে বড় অংশ কত\?',R3),
 (rf'{N} জন লোক একটি কাজ {N} দিনে করে। কাজটি {N} দিনে শেষ করতে কতজন লোক লাগবে\?',W1),(rf'ক একটি কাজ {N} দিনে এবং খ {N} দিনে করতে পারে। দুজনে একত্রে কত দিনে কাজটি শেষ করবে\?',W2),(rf'একটি নল একটি খালি ট্যাংক {N} ঘণ্টায় পূর্ণ করে, অপর একটি নল পূর্ণ ট্যাংক {N} ঘণ্টায় খালি করে। .*',W3),
@@ -190,6 +203,8 @@ def solve(q):
     v=S0(q)
     if v:return v
     t=q[0].strip()
+    v=QS(q)
+    if v:return v
     m=re.fullmatch(rf'একটি থলিতে {N}টি (\S+) ও {N}টি (\S+) বল আছে। দৈবভাবে একটি বল তুললে সেটি (\S+) হওয়ার সম্ভাবনা কত\?',t)
     if m:return Q1(q,*m.groups())
     m=re.fullmatch(rf'{N}\^\(x ([+−]) {N}\) = {N} হলে x = \?',t)
